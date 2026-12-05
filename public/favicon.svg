@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
   <style>
-    .b { fill: #2a4f8f; }
-    @media (prefers-color-scheme: dark) { .b { fill: #8fb3ff; } }
+    .b { fill: #1f4e8c; }
+    @media (prefers-color-scheme: dark) { .b { fill: #8db2f0; } }
   </style>
   <!-- 一个简化的透镜：两条弧线 + 穿过的光线 -->
   <path class="b" d="M16 3c4.5 3.4 4.5 22.6 0 26-4.5-3.4-4.5-22.6 0-26Z" />

@@ -126,7 +126,8 @@ tags: ["光学设计", "相机DIY", "嵌入式"]
 **已确认（2026-12-05）：**
 - GitHub 仓库尚未创建（用户名待提供；拿到后替换 `astro.config.mjs` 里的 `USERNAME`）。
 - 默认语言：**英文**。英文页面无前缀（`/research`），中文在 `/zh/...` 下。
-- 风格：极简学术风（衬线标题、单栏阅读、留白）。
+- 风格：极简学术风（衬线标题、单栏阅读、留白）。配色选定方案 A「墨蓝纸本」（变量在 `src/styles/global.css` 顶部）。
+- GitHub：用户名 `Elevenle1`，仓库 `Elevenle1/Elevenle1.github.io`，网址 https://elevenle1.github.io （阶段 1 已部署成功）。
 - 简历/科研素材：有，阶段 3 时用户提供。
 
 **阶段 1 的实现约定：**

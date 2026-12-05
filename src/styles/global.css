@@ -3,14 +3,15 @@
  * 深色模式只需要在 [data-theme='dark'] 下换一组变量值。
  */
 
+/* 配色：方案 A「墨蓝纸本 Ink & Paper」—— 暖白纸面 + 墨蓝强调色 */
 :root {
-  --bg: #fdfcfa;
-  --bg-soft: #f4f2ee;
-  --text: #1f2328;
-  --text-muted: #5f6670;
-  --border: #e2dfd8;
-  --accent: #2a4f8f;
-  --accent-hover: #1b3666;
+  --bg: #fbfaf7;
+  --bg-soft: #f1efea;
+  --text: #1c1e21;
+  --text-muted: #6b6f76;
+  --border: #e3e0d9;
+  --accent: #1f4e8c;
+  --accent-hover: #163a6b;
 
   --font-serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Noto Serif SC',
     'Songti SC', 'STSong', serif;
@@ -24,13 +25,13 @@
 }
 
 [data-theme='dark'] {
-  --bg: #15171b;
-  --bg-soft: #1d2026;
-  --text: #e4e6ea;
-  --text-muted: #9aa1ab;
-  --border: #2e323a;
-  --accent: #8fb3ff;
-  --accent-hover: #b8cfff;
+  --bg: #121418;
+  --bg-soft: #1b1e24;
+  --text: #e6e4df;
+  --text-muted: #9a9fa8;
+  --border: #2a2e36;
+  --accent: #8db2f0;
+  --accent-hover: #b5cdf7;
 
   color-scheme: dark;
 }
