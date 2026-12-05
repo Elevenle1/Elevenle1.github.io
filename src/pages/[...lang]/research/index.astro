@@ -1,0 +1,21 @@
+---
+// 科研经历列表：读取 src/content/research/<语言>/*.md
+import ListPage from '../../../components/ListPage.astro';
+import { getPosts } from '../../../lib/content';
+import { getLangStaticPaths, langFromParam, useTranslations } from '../../../i18n/ui';
+
+export const getStaticPaths = getLangStaticPaths;
+
+const lang = langFromParam(Astro.params.lang);
+const t = useTranslations(lang);
+const posts = await getPosts('research', lang);
+---
+
+<ListPage
+  lang={lang}
+  title={t('nav.research')}
+  intro={t('research.desc')}
+  posts={posts}
+  basePath="/research"
+  showDate={false}
+/>

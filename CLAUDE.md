@@ -39,7 +39,7 @@
   - `/digest/ai`：AI 前沿速递（工作日每天一篇）
   - `/digest/github`：开源项目精选（每周四一篇）
 - `/now`：我现在在做什么（/now page）
-- 英文版在 `/en/...` 下（或按用户选定的默认语言反过来）
+- 英文是默认语言（无前缀），中文版在 `/zh/...` 下
 
 ## 5. ⚠️ 内容约定（与云端定时任务共享，非常重要）
 
@@ -83,6 +83,20 @@ tags: ["光学设计", "相机DIY", "嵌入式"]
 
 - 路径：`src/content/camera-log/zh/*.md`、`src/content/camera-log/en/*.md`
 - frontmatter：`title`、`date`、`lang`、`summary`、`tags`，可选 `cover`（图片路径）
+
+### 5.3b 科研经历 / 项目经历（用户手写，不归定时任务管）
+
+- 路径：`src/content/research/{zh,en}/*.md`、`src/content/projects/{zh,en}/*.md`
+- frontmatter：`title`、`date`、`lang`、`summary`、`tags`，可选 `cover`、`order`（数字小的排前面）、`links`（`[{label, url}]`）
+
+### 5.4b 实现细节（阶段 2，已落地）
+
+- schema 定义在 `src/content.config.ts`；读取/排序工具在 `src/lib/content.ts`。
+- **语言以所在文件夹（`zh/` 或 `en/`）为准**，`lang` 字段只做记录（写错也不会让构建失败）。
+- 宽松处理：`summary` 缺省为空字符串；`tags` 缺省为空数组，写成单个字符串也接受。必填只有 `title` 和 `date`。
+- 网址 = 文件名（去掉 `.md`）：`ai-brief/zh/2026-12-07.md` → `/zh/digest/ai/2026-12-07`；英文无 `/en` 前缀。
+- 文件名请用小写字母、数字和连字符（Astro 会把文件名转成小写的网址）。
+- 修改 `content.config.ts` 后需要重启 `npm run dev` 才会生效。
 
 ### 5.4 约定规则
 

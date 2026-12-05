@@ -24,6 +24,17 @@ export const ui = {
     'lang.switch': '中文',
     'placeholder': 'This page is under construction.',
     'footer.built': 'Built with Astro · Hosted on GitHub Pages',
+    'list.empty': 'Nothing here yet.',
+    'list.viewAll': 'View all',
+    'research.desc': 'Femtosecond laser 3D-printed micro-optics.',
+    'projects.desc': 'Simulation projects, tools, and hardware builds.',
+    'camera.desc':
+      'Building a camera and lens from scratch: Raspberry Pi + HQ Camera, a lens designed in Zemax, 3D-printed body and barrel, vintage-style filters, mostly for portraits.',
+    'digest.desc': 'Reading lists, updated automatically.',
+    'digest.ai': 'AI Brief',
+    'digest.ai.desc': 'Frontier AI news, every weekday.',
+    'digest.github': 'Open-source Picks',
+    'digest.github.desc': 'Hand-picked open-source projects, every Thursday.',
   },
   zh: {
     'site.title': '你的名字',
@@ -38,6 +49,17 @@ export const ui = {
     'lang.switch': 'English',
     'placeholder': '这个页面正在建设中。',
     'footer.built': '使用 Astro 构建 · 托管于 GitHub Pages',
+    'list.empty': '还没有内容。',
+    'list.viewAll': '查看全部',
+    'research.desc': '飞秒激光 3D 打印微光学。',
+    'projects.desc': '仿真项目、工具开发和硬件制作。',
+    'camera.desc':
+      '从零自制相机和镜头：树莓派 + HQ Camera，在 Zemax 里设计镜头，3D 打印外壳和镜筒，做复古风格滤镜，主拍人像。',
+    'digest.desc': '自动更新的资讯栏目。',
+    'digest.ai': 'AI 前沿速递',
+    'digest.ai.desc': '工作日每天一篇的 AI 前沿资讯。',
+    'digest.github': '开源项目精选',
+    'digest.github.desc': '每周四一篇的开源项目精选。',
   },
 } as const;
 

@@ -1,29 +1,75 @@
 ---
-// 资讯区入口。阶段 2 会接上 ai-brief 和 github-picks 两个内容集合。
-import Placeholder from '../../../components/Placeholder.astro';
-import { getLangStaticPaths, langFromParam, useTranslations } from '../../../i18n/ui';
+// 资讯区入口：两个栏目各显示最新 5 篇
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PostList from '../../../components/PostList.astro';
+import { getPosts } from '../../../lib/content';
+import { getLangStaticPaths, langFromParam, localizePath, useTranslations } from '../../../i18n/ui';
 
 export const getStaticPaths = getLangStaticPaths;
 
 const lang = langFromParam(Astro.params.lang);
 const t = useTranslations(lang);
-const content = {
-  en: {
-    intro: 'Auto-updated reading lists.',
-    ai: 'AI Brief — every weekday',
-    github: 'Open-source Picks — every Thursday',
+
+const sections = [
+  {
+    title: t('digest.ai'),
+    desc: t('digest.ai.desc'),
+    basePath: '/digest/ai',
+    posts: (await getPosts('ai-brief', lang)).slice(0, 5),
   },
-  zh: {
-    intro: '自动更新的资讯栏目。',
-    ai: 'AI 前沿速递 —— 工作日每天一篇',
-    github: '开源项目精选 —— 每周四一篇',
+  {
+    title: t('digest.github'),
+    desc: t('digest.github.desc'),
+    basePath: '/digest/github',
+    posts: (await getPosts('github-picks', lang)).slice(0, 5),
   },
-}[lang];
+];
 ---
 
-<Placeholder lang={lang} title={t('nav.digest')} intro={content.intro}>
-  <ul>
-    <li>{content.ai}</li>
-    <li>{content.github}</li>
-  </ul>
-</Placeholder>
+<BaseLayout lang={lang} title={t('nav.digest')} description={t('digest.desc')}>
+  <h1>{t('nav.digest')}</h1>
+  <p class="muted">{t('digest.desc')}</p>
+
+  {
+    sections.map((section) => (
+      <section>
+        <div class="section-head">
+          <h2>
+            <a href={localizePath(section.basePath, lang)}>{section.title}</a>
+          </h2>
+          <a class="view-all" href={localizePath(section.basePath, lang)}>
+            {t('list.viewAll')} →
+          </a>
+        </div>
+        <p class="muted desc">{section.desc}</p>
+        <PostList posts={section.posts} lang={lang} basePath={section.basePath} />
+      </section>
+    ))
+  }
+</BaseLayout>
+
+<style>
+  section {
+    margin-top: 2.5rem;
+  }
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+  .section-head h2 {
+    margin: 0;
+  }
+  .section-head h2 a {
+    color: var(--text);
+  }
+  .view-all {
+    font-size: 0.9rem;
+    white-space: nowrap;
+  }
+  .desc {
+    margin: 0.25rem 0 1rem;
+    font-size: 0.95rem;
+  }
+</style>

@@ -1,0 +1,14 @@
+---
+// 项目详情页
+import PostLayout from '../../../layouts/PostLayout.astro';
+import { getPostPaths, type Post } from '../../../lib/content';
+import { langFromParam, useTranslations } from '../../../i18n/ui';
+
+export const getStaticPaths = () => getPostPaths('projects');
+
+const lang = langFromParam(Astro.params.lang);
+const t = useTranslations(lang);
+const { entry } = Astro.props as { entry: Post<'projects'> };
+---
+
+<PostLayout entry={entry} lang={lang} backPath="/projects" backLabel={t('nav.projects')} />

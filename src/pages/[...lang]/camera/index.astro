@@ -1,0 +1,14 @@
+---
+// 相机项目日志列表：读取 src/content/camera-log/<语言>/*.md
+import ListPage from '../../../components/ListPage.astro';
+import { getPosts } from '../../../lib/content';
+import { getLangStaticPaths, langFromParam, useTranslations } from '../../../i18n/ui';
+
+export const getStaticPaths = getLangStaticPaths;
+
+const lang = langFromParam(Astro.params.lang);
+const t = useTranslations(lang);
+const posts = await getPosts('camera-log', lang);
+---
+
+<ListPage lang={lang} title={t('nav.camera')} intro={t('camera.desc')} posts={posts} basePath="/camera" />

@@ -1,0 +1,14 @@
+---
+// AI 前沿速递列表：读取 src/content/ai-brief/<语言>/*.md（云端定时任务写入）
+import ListPage from '../../../../components/ListPage.astro';
+import { getPosts } from '../../../../lib/content';
+import { getLangStaticPaths, langFromParam, useTranslations } from '../../../../i18n/ui';
+
+export const getStaticPaths = getLangStaticPaths;
+
+const lang = langFromParam(Astro.params.lang);
+const t = useTranslations(lang);
+const posts = await getPosts('ai-brief', lang);
+---
+
+<ListPage lang={lang} title={t('digest.ai')} intro={t('digest.ai.desc')} posts={posts} basePath="/digest/ai" />

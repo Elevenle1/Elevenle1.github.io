@@ -126,6 +126,79 @@ main.container {
   color: var(--text-muted);
 }
 
+/* ---------- 文章正文（Markdown 渲染出来的内容） ---------- */
+.prose h2 {
+  margin-top: 2.25rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--border);
+}
+.prose h3 {
+  font-size: 1.15rem;
+}
+.prose ul,
+.prose ol {
+  padding-left: 1.4rem;
+  margin: 0 0 1rem;
+}
+.prose li {
+  margin: 0.25rem 0;
+}
+.prose li > ul,
+.prose li > ol {
+  margin: 0.25rem 0;
+}
+/* 任务列表 - [ ] */
+.prose li:has(> input[type='checkbox']) {
+  list-style: none;
+  margin-left: -1.4rem;
+}
+.prose blockquote {
+  margin: 1.25rem 0;
+  padding: 0.5rem 1rem;
+  border-left: 3px solid var(--accent);
+  background: var(--bg-soft);
+  color: var(--text-muted);
+}
+.prose blockquote p:last-child {
+  margin-bottom: 0;
+}
+.prose a {
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  overflow-wrap: anywhere;
+}
+.prose pre {
+  padding: 1rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+.prose pre code {
+  padding: 0;
+  background: none;
+}
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.25rem 0;
+  font-size: 0.95rem;
+  display: block;
+  overflow-x: auto;
+}
+.prose th,
+.prose td {
+  padding: 0.45rem 0.75rem;
+  border: 1px solid var(--border);
+  text-align: left;
+}
+.prose th {
+  background: var(--bg-soft);
+}
+.prose img {
+  border-radius: 6px;
+}
+
 /* 只给屏幕阅读器看的文字（无障碍） */
 .sr-only {
   position: absolute;

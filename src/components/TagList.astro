@@ -1,0 +1,35 @@
+---
+// 一排标签。阶段 4 会让标签可以点击筛选。
+interface Props {
+  tags: string[];
+}
+const { tags } = Astro.props;
+---
+
+{
+  tags.length > 0 && (
+    <ul class="tags">
+      {tags.map((tag) => (
+        <li>#{tag}</li>
+      ))}
+    </ul>
+  )
+}
+
+<style>
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0.4rem 0 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.8rem;
+  }
+  .tags li {
+    padding: 0.05rem 0.5rem;
+    border-radius: 4px;
+    background: var(--bg-soft);
+    color: var(--text-muted);
+  }
+</style>

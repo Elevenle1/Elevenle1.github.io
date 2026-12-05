@@ -1,0 +1,14 @@
+---
+// 科研经历详情页：每个 .md 文件生成一个页面
+import PostLayout from '../../../layouts/PostLayout.astro';
+import { getPostPaths, type Post } from '../../../lib/content';
+import { langFromParam, useTranslations } from '../../../i18n/ui';
+
+export const getStaticPaths = () => getPostPaths('research');
+
+const lang = langFromParam(Astro.params.lang);
+const t = useTranslations(lang);
+const { entry } = Astro.props as { entry: Post<'research'> };
+---
+
+<PostLayout entry={entry} lang={lang} backPath="/research" backLabel={t('nav.research')} />

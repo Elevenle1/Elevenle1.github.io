@@ -1,0 +1,71 @@
+---
+// 文章列表：日期 + 标题 + 摘要 + 标签。资讯、日志、科研、项目的列表页都用它。
+import TagList from './TagList.astro';
+import { entrySlug, formatDate, type Post } from '../lib/content';
+import { localizePath, useTranslations, type Lang } from '../i18n/ui';
+
+interface Props {
+  posts: Post[];
+  lang: Lang;
+  /** 这个栏目的路径（不带语言前缀），例如 '/digest/ai' */
+  basePath: string;
+  /** 是否显示日期（科研/项目页可以不显示） */
+  showDate?: boolean;
+}
+const { posts, lang, basePath, showDate = true } = Astro.props;
+const t = useTranslations(lang);
+---
+
+{
+  posts.length === 0 ? (
+    <p class="muted">{t('list.empty')}</p>
+  ) : (
+    <ul class="post-list">
+      {posts.map((post) => (
+        <li>
+          {showDate && <time datetime={formatDate(post.data.date)}>{formatDate(post.data.date)}</time>}
+          <a class="post-title" href={localizePath(`${basePath}/${entrySlug(post.id)}`, lang)}>
+            {post.data.title}
+          </a>
+          {post.data.summary && <p class="post-summary">{post.data.summary}</p>}
+          <TagList tags={post.data.tags} />
+        </li>
+      ))}
+    </ul>
+  )
+}
+
+<style>
+  .post-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .post-list li {
+    padding: 1.1rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .post-list li:first-child {
+    padding-top: 0.25rem;
+  }
+  time {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .post-title {
+    font-family: var(--font-serif);
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--text);
+  }
+  .post-title:hover {
+    color: var(--accent);
+  }
+  .post-summary {
+    margin: 0.3rem 0 0;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+  }
+</style>

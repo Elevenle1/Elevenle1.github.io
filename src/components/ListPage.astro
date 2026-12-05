@@ -1,0 +1,29 @@
+---
+// 一个完整的"栏目列表页"：标题 + 简介 + 文章列表。
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostList from './PostList.astro';
+import type { Post } from '../lib/content';
+import type { Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  intro?: string;
+  posts: Post[];
+  basePath: string;
+  showDate?: boolean;
+}
+const { lang, title, intro, posts, basePath, showDate } = Astro.props;
+---
+
+<BaseLayout lang={lang} title={title} description={intro}>
+  <h1>{title}</h1>
+  {intro && <p class="muted intro">{intro}</p>}
+  <PostList posts={posts} lang={lang} basePath={basePath} showDate={showDate} />
+</BaseLayout>
+
+<style>
+  .intro {
+    margin-bottom: 2rem;
+  }
+</style>

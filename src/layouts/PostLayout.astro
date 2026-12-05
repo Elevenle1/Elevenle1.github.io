@@ -1,0 +1,90 @@
+---
+// 文章详情页的布局：标题、日期、标签、（可选）封面和相关链接，然后是 Markdown 正文。
+import BaseLayout from './BaseLayout.astro';
+import TagList from '../components/TagList.astro';
+import { render } from 'astro:content';
+import { formatDate, type Post } from '../lib/content';
+import { localizePath, useTranslations, type Lang } from '../i18n/ui';
+
+interface Props {
+  entry: Post;
+  lang: Lang;
+  /** 返回的列表页路径（不带语言前缀），例如 '/digest/ai' */
+  backPath: string;
+  /** 返回链接上显示的栏目名 */
+  backLabel: string;
+}
+
+const { entry, lang, backPath, backLabel } = Astro.props;
+const t = useTranslations(lang);
+// render() 把 Markdown 正文编译成可以直接放进页面的 <Content /> 组件
+const { Content } = await render(entry);
+
+const data = entry.data as typeof entry.data & {
+  cover?: string;
+  links?: { label: string; url: string }[];
+};
+---
+
+<BaseLayout lang={lang} title={data.title} description={data.summary || undefined}>
+  <article>
+    <a class="back" href={localizePath(backPath, lang)}>← {backLabel}</a>
+
+    <header class="post-header">
+      <h1>{data.title}</h1>
+      <time datetime={formatDate(data.date)}>{formatDate(data.date)}</time>
+      <TagList tags={data.tags} />
+    </header>
+
+    {data.cover && <img class="cover" src={data.cover} alt="" />}
+
+    {
+      data.links && data.links.length > 0 && (
+        <p class="links">
+          {data.links.map((link, i) => (
+            <>
+              {i > 0 && ' · '}
+              <a href={link.url}>{link.label}</a>
+            </>
+          ))}
+        </p>
+      )
+    }
+
+    <div class="prose">
+      <Content />
+    </div>
+  </article>
+</BaseLayout>
+
+<style>
+  .back {
+    display: inline-block;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+  }
+  .back:hover {
+    color: var(--accent);
+  }
+  .post-header {
+    margin-bottom: 2rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .post-header h1 {
+    margin-bottom: 0.4rem;
+  }
+  time {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+  }
+  .cover {
+    display: block;
+    margin: 0 0 2rem;
+    border-radius: 6px;
+  }
+  .links {
+    font-size: 0.95rem;
+  }
+</style>
