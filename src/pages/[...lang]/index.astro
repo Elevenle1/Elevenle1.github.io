@@ -1,0 +1,58 @@
+---
+// 首页。这个文件同时生成 / （英文）和 /zh/ （中文）两个页面。
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getLangStaticPaths, langFromParam, localizePath } from '../../i18n/ui';
+
+export const getStaticPaths = getLangStaticPaths;
+
+const lang = langFromParam(Astro.params.lang);
+
+// 阶段 3 会和你一起把这里换成真实内容
+const content = {
+  en: {
+    greeting: "Hi, I'm Your Name.",
+    intro:
+      'Graduate researcher working on femtosecond-laser 3D-printed micro-optics: periscope micro-lenses on fiber and FA end-faces, freeform surfaces, and CGH holographic elements on fiber tips. Aiming to become a full-stack systems engineer across optics, mechanics, electronics and computing.',
+    interestsTitle: 'Research interests',
+    interests: [
+      'Two-photon polymerization (femtosecond laser 3D printing) of micro-optics',
+      'Fiber-tip and FA end-face periscope micro-lenses',
+      'Freeform optics and computer-generated holograms (CGH)',
+      'Optical simulation: Zemax, Lumerical FDTD, Matlab, Python',
+    ],
+    updatesTitle: 'Recent updates',
+    updates: 'Coming soon — see the',
+    camera: 'camera build log',
+  },
+  zh: {
+    greeting: '你好，我是你的名字。',
+    intro:
+      '研究生，方向是飞秒激光 3D 打印微光学：光纤端面 / FA 端面潜望式微透镜、自由曲面、CGH 与光纤端面全息器件。目标是成为"光、机、电、算"都懂的全栈系统工程师。',
+    interestsTitle: '研究方向',
+    interests: [
+      '飞秒激光双光子聚合 3D 打印微光学器件',
+      '光纤端面与 FA 端面潜望式微透镜',
+      '自由曲面光学与计算全息（CGH）',
+      '光学仿真：Zemax、Lumerical FDTD、Matlab、Python',
+    ],
+    updatesTitle: '近期动态',
+    updates: '即将更新，先看看',
+    camera: '相机制作日志',
+  },
+}[lang];
+---
+
+<BaseLayout lang={lang}>
+  <h1>{content.greeting}</h1>
+  <p>{content.intro}</p>
+
+  <h2>{content.interestsTitle}</h2>
+  <ul>
+    {content.interests.map((item) => <li>{item}</li>)}
+  </ul>
+
+  <h2>{content.updatesTitle}</h2>
+  <p class="muted">
+    {content.updates} <a href={localizePath('/camera', lang)}>{content.camera}</a>{lang === 'zh' ? '。' : '.'}
+  </p>
+</BaseLayout>

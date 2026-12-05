@@ -1,0 +1,124 @@
+---
+// 顶部导航栏：网站名 + 导航链接 + 语言切换 + 深色模式按钮。
+import ThemeToggle from './ThemeToggle.astro';
+import { useTranslations, localizePath, stripLang, type Lang, type UIKey } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+
+// 当前页面"去掉语言前缀"后的路径，用来高亮当前栏目、生成另一种语言的链接
+const currentPath = stripLang(Astro.url.pathname);
+const otherLang: Lang = lang === 'en' ? 'zh' : 'en';
+
+const navItems: { path: string; key: UIKey }[] = [
+  { path: '/research', key: 'nav.research' },
+  { path: '/projects', key: 'nav.projects' },
+  { path: '/camera', key: 'nav.camera' },
+  { path: '/digest', key: 'nav.digest' },
+  { path: '/now', key: 'nav.now' },
+];
+
+const isActive = (path: string) => currentPath === path || currentPath.startsWith(`${path}/`);
+---
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-title" href={localizePath('/', lang)}>{t('site.title')}</a>
+
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        {
+          navItems.map((item) => (
+            <li>
+              <a
+                href={localizePath(item.path, lang)}
+                class:list={[{ active: isActive(item.path) }]}
+                aria-current={isActive(item.path) ? 'page' : undefined}
+              >
+                {t(item.key)}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+
+    <div class="header-tools">
+      <a class="lang-switch" href={localizePath(currentPath, otherLang)} hreflang={otherLang} lang={otherLang}>
+        {t('lang.switch')}
+      </a>
+      <ThemeToggle label={t('theme.toggle')} />
+    </div>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    border-bottom: 1px solid var(--border);
+  }
+  .header-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 1.5rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+  }
+  .site-title {
+    font-family: var(--font-serif);
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text);
+  }
+  .site-title:hover {
+    text-decoration: none;
+    color: var(--accent);
+  }
+  nav {
+    flex: 1;
+  }
+  .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.95rem;
+  }
+  .nav-links a {
+    color: var(--text-muted);
+  }
+  .nav-links a:hover,
+  .nav-links a.active {
+    color: var(--text);
+  }
+  .nav-links a.active {
+    text-decoration: underline;
+    text-decoration-color: var(--accent);
+    text-decoration-thickness: 2px;
+  }
+  .header-tools {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.9rem;
+  }
+  .lang-switch {
+    color: var(--text-muted);
+  }
+
+  /* 手机：导航换到第二行，占满整行 */
+  @media (max-width: 640px) {
+    .header-inner {
+      justify-content: space-between;
+    }
+    nav {
+      order: 3;
+      flex-basis: 100%;
+    }
+  }
+</style>

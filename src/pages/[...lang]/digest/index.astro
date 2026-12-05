@@ -1,0 +1,29 @@
+---
+// 资讯区入口。阶段 2 会接上 ai-brief 和 github-picks 两个内容集合。
+import Placeholder from '../../../components/Placeholder.astro';
+import { getLangStaticPaths, langFromParam, useTranslations } from '../../../i18n/ui';
+
+export const getStaticPaths = getLangStaticPaths;
+
+const lang = langFromParam(Astro.params.lang);
+const t = useTranslations(lang);
+const content = {
+  en: {
+    intro: 'Auto-updated reading lists.',
+    ai: 'AI Brief — every weekday',
+    github: 'Open-source Picks — every Thursday',
+  },
+  zh: {
+    intro: '自动更新的资讯栏目。',
+    ai: 'AI 前沿速递 —— 工作日每天一篇',
+    github: '开源项目精选 —— 每周四一篇',
+  },
+}[lang];
+---
+
+<Placeholder lang={lang} title={t('nav.digest')} intro={content.intro}>
+  <ul>
+    <li>{content.ai}</li>
+    <li>{content.github}</li>
+  </ul>
+</Placeholder>

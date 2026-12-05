@@ -1,0 +1,77 @@
+---
+// 基础布局：每个页面都套在这个"外壳"里（<html>、<head>、导航、页脚）。
+// 页面自己的内容会出现在 <slot /> 的位置。
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import { useTranslations, localizePath, stripLang, languages, type Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+  title?: string;
+  description?: string;
+}
+
+const { lang, title, description } = Astro.props;
+const t = useTranslations(lang);
+
+const siteTitle = t('site.title');
+const pageTitle = title ? `${title} · ${siteTitle}` : siteTitle;
+const pageDescription = description ?? t('site.description');
+const currentPath = stripLang(Astro.url.pathname);
+---
+
+<!doctype html>
+<html lang={lang === 'zh' ? 'zh-CN' : 'en'}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+
+    {/* 告诉搜索引擎：这个页面还有另一种语言的版本 */}
+    {
+      (Object.keys(languages) as Lang[]).map((l) => (
+        <link rel="alternate" hreflang={l} href={new URL(localizePath(currentPath, l), Astro.site)} />
+      ))
+    }
+
+    {/*
+      在页面渲染之前就决定用浅色还是深色，避免"先白一下再变黑"的闪烁。
+      优先用用户上次手动选择的；没有的话跟随系统设置。
+    */}
+    <script is:inline>
+      (function () {
+        var saved = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = saved || (prefersDark ? 'dark' : 'light');
+      })();
+    </script>
+  </head>
+  <body>
+    <Header lang={lang} />
+
+    <main class="container">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p class="muted">
+          © {new Date().getFullYear()} {siteTitle} · {t('footer.built')}
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<style>
+  .site-footer {
+    border-top: 1px solid var(--border);
+    padding: 1.5rem 0;
+    font-size: 0.875rem;
+  }
+  .site-footer p {
+    margin: 0;
+  }
+</style>

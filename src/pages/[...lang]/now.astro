@@ -1,0 +1,15 @@
+---
+import Placeholder from '../../components/Placeholder.astro';
+import { getLangStaticPaths, langFromParam, useTranslations } from '../../i18n/ui';
+
+export const getStaticPaths = getLangStaticPaths;
+
+const lang = langFromParam(Astro.params.lang);
+const t = useTranslations(lang);
+const intro = {
+  en: 'What I am focused on right now.',
+  zh: '我现在在做什么。',
+}[lang];
+---
+
+<Placeholder lang={lang} title={t('nav.now')} intro={intro} />

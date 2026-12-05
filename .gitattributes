@@ -1,0 +1,2 @@
+# 统一使用 LF 换行，避免 Windows 本地和云端定时任务之间出现无意义的换行差异
+* text=auto eol=lf

@@ -1,0 +1,42 @@
+# GitHub Actions：每次 push 到 main 分支，GitHub 的服务器会自动
+# 1) 安装依赖并构建网站（build）  2) 把 dist/ 发布到 GitHub Pages（deploy）
+# 云端定时任务 push 新资讯后，网站也会这样自动更新。
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  # 允许在 GitHub 网页的 Actions 标签页手动点按钮运行
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# 同一时间只跑一次部署；新的 push 进来会排队，不会互相打架
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+      - name: Install, build, and upload site
+        uses: withastro/action@v6
+        with:
+          node-version: 24
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
