@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>Photonic matrix multiply schematic</title>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602b"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f7a55"/></marker></defs>
+<rect width="800" height="420" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">Ceres：用光做矩阵乘法的 AI 推理芯片</text>
+<text x="32" y="70" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">少量调制器把数据「写」进光里，光铺开到光电二极管阵列上并行计算</text>
+<text x="32" y="406" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘，结构为概念示意；数据来自 Semiconductor Today（2026-12-08）。</text>
+<rect x="32" y="150" width="120" height="70" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="92.0" y="181.0" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">输入数据</text>
+<text x="92.0" y="199.0" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">（电信号）</text>
+<path d="M154,185 L182,185" stroke="#6b6f76" stroke-width="1.8" fill="none" marker-end="url(#ag)"/>
+<rect x="186" y="150" width="110" height="70" rx="8" fill="#f7e9df" stroke="#b5602b" stroke-width="1.5"/>
+<text x="241.0" y="181.0" font-size="14" fill="#b5602b" font-weight="700" text-anchor="middle">调制器</text>
+<text x="241.0" y="199.0" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">电 → 光</text>
+<path d="M298,185 L376,104" stroke="#b5602b" stroke-width="1.4" opacity="0.7" fill="none"/>
+<path d="M298,185 L376,138" stroke="#b5602b" stroke-width="1.4" opacity="0.7" fill="none"/>
+<path d="M298,185 L376,172" stroke="#b5602b" stroke-width="1.4" opacity="0.7" fill="none"/>
+<path d="M298,185 L376,206" stroke="#b5602b" stroke-width="1.4" opacity="0.7" fill="none"/>
+<path d="M298,185 L376,240" stroke="#b5602b" stroke-width="1.4" opacity="0.7" fill="none"/>
+<rect x="384" y="96" width="15" height="15" rx="2" fill="#1f4e8c" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="403" y="96" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="422" y="96" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="441" y="96" width="15" height="15" rx="2" fill="#1f4e8c" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="460" y="96" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="479" y="96" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="498" y="96" width="15" height="15" rx="2" fill="#1f4e8c" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="517" y="96" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="384" y="115" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="403" y="115" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="422" y="115" width="15" height="15" rx="2" fill="#1f4e8c" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="441" y="115" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="460" y="115" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="479" y="115" width="15" height="15" rx="2" fill="#1f4e8c" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="498" y="115" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="517" y="115" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="384" y="134" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="403" y="134" width="15" height="15" rx="2" fill="#1f4e8c" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="422" y="134" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="441" y="134" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="460" y="134" width="15" height="15" rx="2" fill="#1f4e8c" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="479" y="134" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="498" y="134" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="517" y="134" width="15" height="15" rx="2" fill="#1f4e8c" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="384" y="153" width="15" height="15" rx="2" fill="#1f4e8c" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="403" y="153" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="422" y="153" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="441" y="153" width="15" height="15" rx="2" fill="#1f4e8c" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="460" y="153" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="479" y="153" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="498" y="153" width="15" height="15" rx="2" fill="#1f4e8c" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="517" y="153" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="384" y="172" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="403" y="172" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="422" y="172" width="15" height="15" rx="2" fill="#1f4e8c" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="441" y="172" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="460" y="172" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="479" y="172" width="15" height="15" rx="2" fill="#1f4e8c" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="498" y="172" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="517" y="172" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="384" y="191" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="403" y="191" width="15" height="15" rx="2" fill="#1f4e8c" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="422" y="191" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="441" y="191" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="460" y="191" width="15" height="15" rx="2" fill="#1f4e8c" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="479" y="191" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="498" y="191" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="517" y="191" width="15" height="15" rx="2" fill="#1f4e8c" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="384" y="210" width="15" height="15" rx="2" fill="#1f4e8c" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="403" y="210" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="422" y="210" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="441" y="210" width="15" height="15" rx="2" fill="#1f4e8c" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="460" y="210" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="479" y="210" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="498" y="210" width="15" height="15" rx="2" fill="#1f4e8c" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="517" y="210" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="384" y="229" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="403" y="229" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="422" y="229" width="15" height="15" rx="2" fill="#1f4e8c" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="441" y="229" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="460" y="229" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="479" y="229" width="15" height="15" rx="2" fill="#1f4e8c" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="498" y="229" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<rect x="517" y="229" width="15" height="15" rx="2" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="0.8"/>
+<text x="458.0" y="266" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="middle">256×256 光电二极管阵列</text>
+<text x="458.0" y="283" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">（图中只画 8×8）</text>
+<path d="M554,185 L586,185" stroke="#1f4e8c" stroke-width="1.8" fill="none" marker-end="url(#ab)"/>
+<rect x="590" y="150" width="178" height="70" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="679.0" y="181.0" font-size="14" fill="#1f4e8c" font-weight="700" text-anchor="middle">并行乘加结果</text>
+<text x="679.0" y="199.0" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">光 → 电，送回芯片</text>
+<rect x="32" y="310" width="236" height="60" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="150" y="334" font-size="17" fill="#2f7a55" font-weight="700" text-anchor="middle">6500 万美元</text>
+<text x="150" y="355" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="middle">融资（红杉、美光等）</text>
+<rect x="282" y="310" width="236" height="60" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="400" y="334" font-size="17" fill="#2f7a55" font-weight="700" text-anchor="middle">100×</text>
+<text x="400" y="355" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="middle">能效，公司宣称</text>
+<rect x="532" y="310" width="236" height="60" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="650" y="334" font-size="17" fill="#2f7a55" font-weight="700" text-anchor="middle">OFC 2027</text>
+<text x="650" y="355" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="middle">现场跑大语言模型</text>
+</svg>

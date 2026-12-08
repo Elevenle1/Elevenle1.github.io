@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>Chronos-3 text steering</title>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602b"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f7a55"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">Chronos-3: nudge a forecast with a sentence</text>
+<text x="32" y="70" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">The LLM only translates the text; the time-series model makes the forecast</text>
+<text x="32" y="426" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">Schematic drawn for this site; data from the Amazon Science blog (2026-12-04), on the authors&#x27; fev-text benchmark.</text>
+<rect x="32" y="96" width="160" height="80" rx="8" fill="#f7e9df" stroke="#b5602b" stroke-width="1.5"/>
+<text x="112.0" y="132.0" font-size="14" fill="#b5602b" font-weight="700" text-anchor="middle">Your note</text>
+<text x="112.0" y="150.0" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="middle">&quot;Monday is Easter&quot;</text>
+<path d="M194,136 L216,136" stroke="#6b6f76" stroke-width="1.8" fill="none" marker-end="url(#ag)"/>
+<rect x="220" y="96" width="150" height="80" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="295.0" y="132.0" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">LLM</text>
+<text x="295.0" y="150.0" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">→ templated text</text>
+<path d="M372,136 L394,136" stroke="#6b6f76" stroke-width="1.8" fill="none" marker-end="url(#ag)"/>
+<rect x="398" y="96" width="160" height="80" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="478.0" y="132.0" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">Text encoder</text>
+<text x="478.0" y="150.0" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">→ prefix tokens</text>
+<path d="M560,136 L582,136" stroke="#1f4e8c" stroke-width="1.8" fill="none" marker-end="url(#ab)"/>
+<rect x="586" y="96" width="182" height="80" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="677.0" y="123.0" font-size="15" fill="#1f4e8c" font-weight="700" text-anchor="middle">Chronos-3</text>
+<text x="677.0" y="141.0" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">+ history + event flags</text>
+<text x="677.0" y="159.0" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">→ forecast bands</text>
+<text x="32" y="224" font-size="15" fill="#1c1e21" font-weight="700" text-anchor="start">Forecast error reduction with text</text>
+<text x="238" y="262" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="end">Average (fev-text)</text>
+<rect x="250" y="244" width="132.0" height="24" rx="4" fill="#1f4e8c" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="390.0" y="261" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">~30%</text>
+<text x="238" y="298" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="end">Easter Monday power load</text>
+<rect x="250" y="280" width="233.2" height="24" rx="4" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.2"/>
+<text x="491.2" y="297" font-size="13" fill="#2f7a55" font-weight="700" text-anchor="start">53%</text>
+<text x="238" y="334" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="end">New supermarket opening</text>
+<rect x="250" y="316" width="347.6" height="24" rx="4" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.2"/>
+<text x="605.6" y="333" font-size="13" fill="#2f7a55" font-weight="700" text-anchor="start">79%</text>
+<text x="238" y="370" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="end">Cloud model migration</text>
+<rect x="250" y="352" width="404.8" height="24" rx="4" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.2"/>
+<text x="662.8" y="369" font-size="13" fill="#2f7a55" font-weight="700" text-anchor="start">92%</text>
+</svg>
