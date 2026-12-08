@@ -43,7 +43,7 @@
 
 ## 5. ⚠️ 内容约定（与云端定时任务共享，非常重要）
 
-云端定时任务**只往下面这些目录添加 Markdown 文件**（AI 速递另外会往 `public/images/ai-brief/` 添加配图），不改动任何代码。网页代码必须能正确读取并展示这些文件。
+云端定时任务**只往下面这些目录添加 Markdown 文件**（另外会往 `public/images/ai-brief/`、`public/images/github-picks/` 添加配图），不改动任何代码。网页代码必须能正确读取并展示这些文件。
 
 ### 5.1 AI 前沿速递（工作日每天一篇）
 
@@ -98,7 +98,28 @@ tags: ["光学设计", "相机DIY", "嵌入式"]
 ---
 ```
 
-- 正文：Markdown，5–8 个项目。每个项目包含：链接、Star 数、语言、简介、为什么适合用户、结合科研或做 Demo 的思路、上手难度。
+- 正文：Markdown，5–8 个项目。每个项目包含：配图、链接、Star 数、语言、简介、为什么适合用户、结合科研或做 Demo 的思路、上手难度。
+- **配图（2026-12-10 起）**：每个项目一张图，放在 `public/images/github-picks/YYYY-MM-DD/`。优先用项目仓库里的截图或演示图（仓库须有开源许可证，从 GitHub 下载到本地，不外链），文件名 `<owner>-<repo>.<扩展名>`，中英文共用一张，图注写「图片来源：owner/repo（许可证）」。没有合适的图就自绘 SVG 示意图（规范同 5.1），中英各一份 `<owner>-<repo>-zh.svg` / `-en.svg`。单张图片不超过 3 MB。
+- 每个项目的 Markdown 结构：
+
+```markdown
+## 1. owner/repo
+
+<figure>
+  <a href="/images/github-picks/YYYY-MM-DD/owner-repo.png"><img src="/images/github-picks/YYYY-MM-DD/owner-repo.png" alt="图里是什么" loading="lazy" /></a>
+  <figcaption>一句话图注。图片来源：owner/repo（MIT）</figcaption>
+</figure>
+
+**链接**：[github.com/owner/repo](https://github.com/owner/repo)　·　⭐ 约 1.2k　·　Python　·　上手难度 ★★☆☆☆
+
+**简介**：……
+
+**为什么适合你**：……
+
+**结合科研或做 Demo**：……
+```
+
+- 文末一段「本周最推荐先看」。
 
 ### 5.3 相机项目日志（用户手写，不归定时任务管）
 
