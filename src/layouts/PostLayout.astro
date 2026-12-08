@@ -3,7 +3,7 @@
 import BaseLayout from './BaseLayout.astro';
 import TagList from '../components/TagList.astro';
 import { render } from 'astro:content';
-import { formatDate, type Post } from '../lib/content';
+import { entrySlug, formatDate, getPosts, type Post } from '../lib/content';
 import { localizePath, useTranslations, type Lang } from '../i18n/ui';
 
 interface Props {
@@ -13,12 +13,36 @@ interface Props {
   backPath: string;
   /** 返回链接上显示的栏目名 */
   backLabel: string;
+  /**
+   * 资讯类文章（AI 速递、开源精选）打开后多三样东西：
+   * 开头的摘要导语、根据二级标题自动生成的「本期速览」目录、文末的上一期/下一期。
+   */
+  digest?: boolean;
 }
 
-const { entry, lang, backPath, backLabel } = Astro.props;
+const { entry, lang, backPath, backLabel, digest = false } = Astro.props;
 const t = useTranslations(lang);
-// render() 把 Markdown 正文编译成可以直接放进页面的 <Content /> 组件
-const { Content } = await render(entry);
+// render() 把 Markdown 正文编译成可以直接放进页面的 <Content /> 组件，
+// 同时返回正文里所有标题（headings），用来自动生成目录
+const { Content, headings } = await render(entry);
+
+// 目录：只取二级标题（## ...），去掉标题开头的「1. 」编号，因为目录本身是有序列表
+const toc = digest
+  ? headings
+      .filter((h) => h.depth === 2)
+      .map((h) => ({ slug: h.slug, text: h.text.replace(/^\d+[.、]\s*/, '') }))
+  : [];
+
+// 上一期 / 下一期：同一栏目、同一语言的文章按日期从新到旧排好，找到当前这篇的前后
+let newer: Post | undefined;
+let older: Post | undefined;
+if (digest) {
+  const all = await getPosts(entry.collection, lang);
+  const i = all.findIndex((p) => p.id === entry.id);
+  newer = i > 0 ? all[i - 1] : undefined;
+  older = i >= 0 ? all[i + 1] : undefined;
+}
+const postHref = (p: Post) => localizePath(`${backPath}/${entrySlug(p.id)}`, lang);
 
 const data = entry.data as typeof entry.data & {
   cover?: string;
@@ -36,6 +60,23 @@ const data = entry.data as typeof entry.data & {
       <TagList tags={data.tags} />
     </header>
 
+    {digest && data.summary && <p class="lead">{data.summary}</p>}
+
+    {
+      toc.length > 1 && (
+        <nav class="toc" aria-label={t('post.toc')}>
+          <p class="toc-title">{t('post.toc')}</p>
+          <ol>
+            {toc.map((h) => (
+              <li>
+                <a href={`#${h.slug}`}>{h.text}</a>
+              </li>
+            ))}
+          </ol>
+        </nav>
+      )
+    }
+
     {data.cover && <img class="cover" src={data.cover} alt="" />}
 
     {
@@ -51,9 +92,30 @@ const data = entry.data as typeof entry.data & {
       )
     }
 
-    <div class="prose">
+    <div class={digest ? 'prose prose-digest' : 'prose'}>
       <Content />
     </div>
+
+    {
+      (newer || older) && (
+        <nav class="issue-nav">
+          {older ? (
+            <a class="older" href={postHref(older)}>
+              <span>← {t('post.older')}</span>
+              {older.data.title}
+            </a>
+          ) : (
+            <span />
+          )}
+          {newer && (
+            <a class="newer" href={postHref(newer)}>
+              <span>{t('post.newer')} →</span>
+              {newer.data.title}
+            </a>
+          )}
+        </nav>
+      )
+    }
   </article>
 </BaseLayout>
 
@@ -86,5 +148,87 @@ const data = entry.data as typeof entry.data & {
   }
   .links {
     font-size: 0.95rem;
+  }
+
+  /* 导语：摘要放大一点，作为文章开头 */
+  .lead {
+    font-size: 1.15rem;
+    line-height: 1.75;
+    color: var(--text);
+    margin-bottom: 1.75rem;
+  }
+
+  /* 本期速览：浅色卡片 + 有序列表 */
+  .toc {
+    margin: 0 0 2.5rem;
+    padding: 1rem 1.25rem 0.75rem;
+    background: var(--bg-soft);
+    border-radius: 8px;
+  }
+  .toc-title {
+    margin: 0 0 0.4rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+  .toc ol {
+    margin: 0;
+    padding-left: 1.4rem;
+  }
+  .toc li {
+    margin: 0.3rem 0;
+    padding-left: 0.2rem;
+  }
+  .toc li::marker {
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .toc a {
+    color: var(--text);
+  }
+  .toc a:hover {
+    color: var(--accent);
+  }
+
+  /* 文末的上一期 / 下一期 */
+  .issue-nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-top: 3.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+  }
+  .issue-nav a {
+    display: block;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text);
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+  .issue-nav a:hover {
+    border-color: var(--accent);
+    text-decoration: none;
+  }
+  .issue-nav span {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+  }
+  .issue-nav .newer {
+    text-align: right;
+    grid-column: 2;
+  }
+  @media (max-width: 560px) {
+    .issue-nav {
+      grid-template-columns: 1fr;
+    }
+    .issue-nav .newer {
+      grid-column: 1;
+    }
   }
 </style>

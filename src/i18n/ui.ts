@@ -35,6 +35,9 @@ export const ui = {
     'digest.ai.desc': 'Frontier AI news, every weekday.',
     'digest.github': 'Open-source Picks',
     'digest.github.desc': 'Hand-picked open-source projects, every Thursday.',
+    'post.toc': 'In this issue',
+    'post.newer': 'Newer',
+    'post.older': 'Older',
   },
   zh: {
     'site.title': '你的名字',
@@ -60,6 +63,9 @@ export const ui = {
     'digest.ai.desc': '工作日每天一篇的 AI 前沿资讯。',
     'digest.github': '开源项目精选',
     'digest.github.desc': '每周四一篇的开源项目精选。',
+    'post.toc': '本期速览',
+    'post.newer': '较新一期',
+    'post.older': '较早一期',
   },
 } as const;
 

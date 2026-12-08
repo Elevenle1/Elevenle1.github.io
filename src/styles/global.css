@@ -199,6 +199,72 @@ main.container {
   border-radius: 6px;
 }
 
+/* 中文正文行距稍大一些，方块字更好读 */
+:lang(zh) .prose {
+  line-height: 1.85;
+}
+.prose p,
+.prose li {
+  text-wrap: pretty; /* 避免段落最后一行只剩一个字 */
+}
+.prose h2,
+.prose h3 {
+  scroll-margin-top: 1.5rem; /* 点目录跳转时，标题上方留点空 */
+}
+
+/* 图片 + 图注：Markdown 里写 <figure><img ...><figcaption>...</figcaption></figure> */
+.prose figure {
+  margin: 1.5rem 0 1.75rem;
+}
+.prose figure img {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.prose figcaption {
+  margin-top: 0.55rem;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+/* 手机上示意图太窄、字太小：允许左右滑动查看（点图片可打开原图） */
+@media (max-width: 600px) {
+  .prose figure > a {
+    display: block;
+    overflow-x: auto;
+  }
+  .prose figure img {
+    min-width: 560px;
+  }
+}
+/* 深色模式下把浅底示意图压暗一点，不刺眼 */
+[data-theme='dark'] .prose figure img {
+  filter: brightness(0.88);
+}
+
+/* ---------- 资讯文章（AI 速递 / 开源精选）专用 ---------- */
+/* 每条资讯是一个"小节"：上方留白 + 细分隔线，而不是标题下划线 */
+.prose-digest h2 {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  padding-bottom: 0;
+  border-top: 1px solid var(--border);
+  border-bottom: none;
+  font-size: 1.4rem;
+  line-height: 1.4;
+}
+.prose-digest > h2:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+}
+/* 段首的粗体小标签（要点 / 为什么值得关注 / 原文）用强调色，扫读时一眼找到 */
+.prose-digest p > strong:first-child {
+  color: var(--accent);
+  font-weight: 600;
+}
+
 /* 只给屏幕阅读器看的文字（无障碍） */
 .sr-only {
   position: absolute;

@@ -43,7 +43,7 @@
 
 ## 5. ⚠️ 内容约定（与云端定时任务共享，非常重要）
 
-云端定时任务**只往下面这些目录添加 Markdown 文件**，不改动任何代码。网页代码必须能正确读取并展示这些文件。
+云端定时任务**只往下面这些目录添加 Markdown 文件**（AI 速递另外会往 `public/images/ai-brief/` 添加配图），不改动任何代码。网页代码必须能正确读取并展示这些文件。
 
 ### 5.1 AI 前沿速递（工作日每天一篇）
 
@@ -60,7 +60,28 @@ tags: ["大模型", "AI工具", "具身智能"]
 ---
 ```
 
-- 正文：Markdown，通常 3–5 条资讯，每条含标题、要点、原文链接。
+- 正文：Markdown，通常 3–5 条资讯，每条含标题、配图、要点、为什么值得关注、原文链接。
+- **配图（2026-12-07 起）**：每条资讯一张图，放在 `public/images/ai-brief/YYYY-MM-DD/<名字>-zh.svg` 和 `<名字>-en.svg`，正文里用绝对路径 `/images/ai-brief/...` 引用。默认是定时任务自绘的 SVG 示意图（800×400 左右、自带浅色底）；只有开源许可的 GitHub 仓库里的图才会下载进来，并在图注里写明来源和许可证。不直接外链新闻网站的图片。
+- 每条资讯的 Markdown 结构：
+
+```markdown
+## 1. 资讯标题
+
+<figure>
+  <a href="/images/ai-brief/YYYY-MM-DD/name-zh.svg"><img src="/images/ai-brief/YYYY-MM-DD/name-zh.svg" alt="图里画了什么" width="800" height="400" loading="lazy" /></a>
+  <figcaption>一句话图注</figcaption>
+</figure>
+
+**要点**：……（短段落，可分两段）
+
+**为什么值得关注**：……
+
+**可以怎么用**：（可选，工具类资讯用列表）
+
+**原文**：[媒体名 · 原文标题](https://...)
+```
+
+- 页面效果（代码在 `src/layouts/PostLayout.astro` 的 `digest` 模式和 `global.css` 的 `.prose-digest`）：摘要作为导语、按二级标题自动生成「本期速览」、段首粗体标签用强调色、图注样式、文末上一期/下一期。
 
 ### 5.2 开源项目精选（每周四一篇）
 
