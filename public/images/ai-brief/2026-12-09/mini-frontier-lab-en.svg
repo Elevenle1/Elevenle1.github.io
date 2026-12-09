@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>Mini-Frontier-Lab results</title>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602b"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f7a55"/></marker></defs>
+<rect width="800" height="420" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">Mini-Frontier-Lab: can agents do AI research?</text>
+<text x="32" y="70" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">29 real tasks from LLM labs; each runs on 8 H100/H200 GPUs for 3–14 hours</text>
+<text x="32" y="406" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">Schematic drawn for this site; data from AI Weekly's report on Meta FAIR's release (2026-12-07).</text>
+<rect x="32" y="94" width="132" height="46" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="98.0" y="122" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">Pretraining</text>
+<path d="M166,117 L183,117" stroke="#1f4e8c" stroke-width="1.8" fill="none" marker-end="url(#ab)"/>
+<rect x="186" y="94" width="132" height="46" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="252.0" y="122" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">Mid-train + SFT</text>
+<path d="M320,117 L337,117" stroke="#1f4e8c" stroke-width="1.8" fill="none" marker-end="url(#ab)"/>
+<rect x="340" y="94" width="132" height="46" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="406.0" y="122" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">RL</text>
+<path d="M474,117 L491,117" stroke="#1f4e8c" stroke-width="1.8" fill="none" marker-end="url(#ab)"/>
+<rect x="494" y="94" width="132" height="46" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="560.0" y="122" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">Agents</text>
+<path d="M628,117 L645,117" stroke="#1f4e8c" stroke-width="1.8" fill="none" marker-end="url(#ab)"/>
+<rect x="648" y="94" width="132" height="46" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="714.0" y="122" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">Align &amp; serve</text>
+<text x="32" y="172" font-size="15" fill="#1c1e21" font-weight="700" text-anchor="start">Two scores (8 agent setups × 29 tasks × 2 runs = 464 trials)</text>
+<rect x="32" y="188" width="360" height="190" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="48" y="212" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">Frontier rate: trials that hit the expert target</text>
+<text x="48" y="232" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">Best result</text>
+<rect x="48" y="248" width="320" height="26" rx="4" fill="#f1efe9" stroke="#cfcac0" stroke-width="1"/>
+<rect x="48" y="248" width="10.88" height="26" rx="2" fill="#b5602b" stroke="#b5602b" stroke-width="1"/>
+<text x="66.88" y="266" font-size="14" fill="#b5602b" font-weight="700" text-anchor="start">3.4% (2 of 58 trials)</text>
+<text x="48" y="296" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Fable 5.2 + Claude Code</text>
+<text x="48" y="322" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">Separate from-scratch test:</text>
+<text x="48" y="342" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">5 working chat models, yet 0 of 2,055</text>
+<text x="48" y="360" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">terminal-work attempts solved</text>
+<rect x="408" y="188" width="360" height="190" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="424" y="212" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">Frontier score: share of gap closed</text>
+<text x="424" y="232" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">between baseline and expert target</text>
+<text x="424" y="256" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">GPT-6.2 Astra + Codex</text>
+<rect x="424" y="264" width="230" height="22" rx="4" fill="#f1efe9" stroke="#cfcac0" stroke-width="1"/>
+<rect x="424" y="264" width="100.51" height="22" rx="4" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="662" y="280" font-size="14" fill="#1f4e8c" font-weight="700" text-anchor="start">43.7%</text>
+<text x="424" y="312" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Fable 5.2 + Claude Code</text>
+<rect x="424" y="320" width="230" height="22" rx="4" fill="#f1efe9" stroke="#cfcac0" stroke-width="1"/>
+<rect x="424" y="320" width="92.92" height="22" rx="4" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="662" y="336" font-size="14" fill="#1f4e8c" font-weight="700" text-anchor="start">40.4%</text>
+<text x="424" y="366" font-size="13" fill="#2f7a55" font-weight="700" text-anchor="start">Halfway there, rarely to the finish</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>Elastic weight consolidation</title>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602b"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f7a55"/></marker></defs>
+<rect width="800" height="420" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">弹性权重巩固（EWC）：学新任务时别忘了旧的</text>
+<text x="32" y="70" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">NeurIPS 2026 Sejnowski-Hinton 奖授予 2017 年 PNAS 论文</text>
+<text x="32" y="406" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；概念来自 NeurIPS 官方博客（2026-12-07）及原论文。</text>
+<path d="M60,370 L460,370" stroke="#6b6f76" stroke-width="1.4" fill="none" marker-end="url(#ag)"/>
+<path d="M60,370 L60,100" stroke="#6b6f76" stroke-width="1.4" fill="none" marker-end="url(#ag)"/>
+<text x="460" y="362" font-size="14" fill="#6b6f76" font-weight="400" text-anchor="end" font-style="italic">w₁</text>
+<text x="70" y="108" font-size="14" fill="#6b6f76" font-weight="400" text-anchor="start" font-style="italic">w₂</text>
+<ellipse cx="220" cy="290" rx="150" ry="30" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5" opacity="0.9"/>
+<ellipse cx="220" cy="290" rx="80" ry="14" fill="none" stroke="#1f4e8c" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="80" y="252" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">任务 A 的低误差区</text>
+<ellipse cx="350" cy="200" rx="34" ry="110" fill="#f7e9df" stroke="#b5602b" stroke-width="1.5" opacity="0.85"/>
+<text x="306" y="112" font-size="13" fill="#b5602b" font-weight="700" text-anchor="end">任务 B 的低误差区</text>
+<circle cx="220" cy="290" r="6" fill="#1f4e8c"/>
+<text x="196" y="320" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">θ*A</text>
+<circle cx="350" cy="170" r="6" fill="#b5602b"/>
+<circle cx="346" cy="288" r="6" fill="#2f7a55"/>
+<path d="M226,284 L342,176" stroke="#b5602b" stroke-width="1.8" fill="none" marker-end="url(#aw)" stroke-dasharray="5 4"/>
+<text x="210" y="196" font-size="12.5" fill="#b5602b" font-weight="700" text-anchor="start">普通训练：</text>
+<text x="210" y="214" font-size="12.5" fill="#b5602b" font-weight="700" text-anchor="start">忘掉 A</text>
+<path d="M228,290 L338,288" stroke="#2f7a55" stroke-width="2.2" fill="none" marker-end="url(#an)"/>
+<text x="270" y="344" font-size="13" fill="#2f7a55" font-weight="700" text-anchor="start">EWC：A、B 都好</text>
+<rect x="520" y="96" width="248" height="280" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="536" y="122" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">核心思想</text>
+<text x="536" y="146" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">给每个权重一根「弹簧」，</text>
+<text x="536" y="166" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">拉回旧任务的最优值。</text>
+<text x="536" y="206" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">弹簧多硬，由 Fisher 信息 F</text>
+<text x="536" y="226" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">决定：对旧任务越重要，越硬。</text>
+<text x="536" y="246" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">不重要的权重可以自由调整。</text>
+<rect x="536" y="272" width="216" height="40" rx="6" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="644" y="297" font-size="12.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">L = L_B + Σ λ/2 · Fᵢ(θᵢ − θ*A,ᵢ)²</text>
+<text x="536" y="338" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">引用超 5 万次，持续学习</text>
+<text x="536" y="358" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">研究的常用基线</text>
+</svg>

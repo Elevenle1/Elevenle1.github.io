@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" height="430" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>Spirit v1.8 results</title>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602b"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f7a55"/></marker></defs>
+<rect width="800" height="430" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">Spirit v1.8: more skill from the same robot data</text>
+<text x="32" y="70" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">Open embodied foundation model, tested on household tasks with the Moz1 robot</text>
+<text x="32" y="416" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">Schematic drawn for this site; company-reported figures via Interesting Engineering (2026-12-07).</text>
+<text x="32" y="108" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">Zero-shot success: 66 new scenarios, 970 trials, no extra training</text>
+<text x="178" y="141" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="end">Spirit v1.8</text>
+<rect x="190" y="126" width="169.68" height="22" rx="4" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="367.68" y="142" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="start">40.4%</text>
+<text x="178" y="173" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="end">Xiaomi-Robotics-1</text>
+<rect x="190" y="158" width="67.2" height="22" rx="4" fill="#ffffff" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="265.2" y="174" font-size="13.5" fill="#6b6f76" font-weight="700" text-anchor="start">16%</text>
+<text x="178" y="205" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="end">π0.5</text>
+<rect x="190" y="190" width="50.400000000000006" height="22" rx="4" fill="#ffffff" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="248.4" y="206" font-size="13.5" fill="#6b6f76" font-weight="700" text-anchor="start">12%</text>
+<text x="32" y="248" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">Other results</text>
+<rect x="32" y="262" width="160" height="100" rx="8" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.5"/>
+<text x="112" y="298" font-size="22" fill="#2f7a55" font-weight="700" text-anchor="middle">62.2%</text>
+<text x="112" y="324" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">after 20 demos</text>
+<text x="112" y="344" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">per task type (Moz1)</text>
+<rect x="206" y="262" width="160" height="100" rx="8" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.5"/>
+<text x="286" y="298" font-size="22" fill="#2f7a55" font-weight="700" text-anchor="middle">66.2%</text>
+<text x="286" y="324" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">Franka single arm,</text>
+<text x="286" y="344" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">24 tasks</text>
+<rect x="380" y="262" width="160" height="100" rx="8" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.5"/>
+<text x="460" y="298" font-size="22" fill="#2f7a55" font-weight="700" text-anchor="middle">52.9%</text>
+<text x="460" y="324" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">Franka, tasks it</text>
+<text x="460" y="344" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">was never trained on</text>
+<rect x="556" y="94" width="212" height="268" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="572" y="120" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">Data efficiency</text>
+<text x="572" y="142" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">Same action-prediction error:</text>
+<text x="572" y="170" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">v1.5</text>
+<rect x="612" y="157" width="140" height="18" rx="3" fill="#f7e9df" stroke="#b5602b" stroke-width="1.2"/>
+<text x="682" y="171" font-size="12.5" fill="#b5602b" font-weight="700" text-anchor="middle">5,000 h</text>
+<text x="572" y="202" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">v1.8</text>
+<rect x="612" y="189" width="14" height="18" rx="3" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="634" y="203" font-size="12.5" fill="#1f4e8c" font-weight="700" text-anchor="start">500 h</text>
+<text x="572" y="240" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">Scaling exponent ~25% higher</text>
+<text x="572" y="264" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">Error still falling at</text>
+<text x="572" y="284" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">100,000 hours of data</text>
+<text x="572" y="318" font-size="12.5" fill="#2f7a55" font-weight="700" text-anchor="start">Weights released</text>
+<text x="572" y="338" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">GitHub · Hugging Face</text>
+</svg>
