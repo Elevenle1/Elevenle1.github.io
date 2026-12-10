@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>MiniMax MFlashKV：把 KV 缓存从 HBM 挪到 NVMe SSD</title>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602b"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f7a55"/></marker></defs>
+<rect width="800" height="420" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">MFlashKV：让 AI 芯片直接读写 SSD，存放大模型的「对话记忆」</text>
+<text x="32" y="70" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">MiniMax 开源，用于 M4 推理服务；靠稀疏注意力提前两层预取需要的数据</text>
+<text x="32" y="406" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；数字为 MiniMax 官方博客公布（2026-12-07），未经第三方复现。</text>
+<rect x="40" y="110" width="200" height="130" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="140" y="136" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">AI 加速器（解码节点）</text>
+<rect x="60" y="152" width="160" height="32" rx="5" fill="#ffffff" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="140" y="173" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">计算第 N 层</text>
+<rect x="60" y="194" width="160" height="32" rx="5" fill="#ffffff" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="140" y="215" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">HBM：小而贵</text>
+<rect x="330" y="110" width="160" height="130" rx="8" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.5"/>
+<text x="410" y="136" font-size="13.5" fill="#2f7a55" font-weight="700" text-anchor="middle">NVMe SSD 池</text>
+<rect x="350" y="150" width="120" height="18" rx="3" fill="#ffffff" stroke="#2f7a55" stroke-width="1"/>
+<text x="410" y="164" font-size="12" fill="#2f7a55" font-weight="400" text-anchor="middle">KV block 1</text>
+<rect x="350" y="176" width="120" height="18" rx="3" fill="#ffffff" stroke="#2f7a55" stroke-width="1"/>
+<text x="410" y="190" font-size="12" fill="#2f7a55" font-weight="400" text-anchor="middle">KV block 2</text>
+<rect x="350" y="202" width="120" height="18" rx="3" fill="#ffffff" stroke="#2f7a55" stroke-width="1"/>
+<text x="410" y="216" font-size="12" fill="#2f7a55" font-weight="400" text-anchor="middle">KV block 3</text>
+<path d="M328,160 L244,160" stroke="#2f7a55" stroke-width="2" fill="none" marker-end="url(#an)"/>
+<path d="M244,214 L328,214" stroke="#6b6f76" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#ag)"/>
+<text x="286" y="150" font-size="12" fill="#2f7a55" font-weight="700" text-anchor="middle">直接读</text>
+<text x="286" y="232" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">写回</text>
+<circle cx="52" cy="269" r="10" fill="#1f4e8c"/>
+<text x="52" y="274" font-size="12" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<text x="72" y="274" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">稀疏注意力 MSA2 提前两层选出要用的 KV 块</text>
+<circle cx="52" cy="301" r="10" fill="#1f4e8c"/>
+<text x="52" y="306" font-size="12" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<text x="72" y="306" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">加速器边计算边从 SSD 批量取数据</text>
+<circle cx="52" cy="333" r="10" fill="#1f4e8c"/>
+<text x="52" y="338" font-size="12" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<text x="72" y="338" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">HBM 占用下降，能同时服务更多请求</text>
+<rect x="530" y="96" width="238" height="276" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="546" y="122" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">每 GB 成本（相对值）</text>
+<text x="546" y="152" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">HBM</text>
+<rect x="546" y="160" width="200" height="20" rx="3" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="546" y="200" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">SSD</text>
+<rect x="546" y="208" width="2" height="20" rx="1" fill="#2f7a55" stroke="#2f7a55" stroke-width="1"/>
+<text x="556" y="223" font-size="13" fill="#2f7a55" font-weight="700" text-anchor="start">约低 99.4%</text>
+<line x1="546" y1="252" x2="752" y2="252" stroke="#cfcac0" stroke-width="1"/>
+<text x="546" y="278" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">M4 实测：每个输出 token</text>
+<text x="546" y="298" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">延迟与全 HBM 基线持平</text>
+<text x="546" y="324" font-size="16" fill="#b5602b" font-weight="700" text-anchor="start">中位数 14.2 ms</text>
+<text x="546" y="350" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">硬件：华为昇腾 950DT</text>
+</svg>

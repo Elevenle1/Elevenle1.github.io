@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>Claude 用 shift-and-stack 找到矮行星候选体</title>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602b"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f7a55"/></marker></defs>
+<rect width="800" height="420" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">Claude 在公开望远镜数据里找到一颗矮行星候选体</text>
+<text x="32" y="70" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">方法：「平移再叠加」（shift-and-stack），把单张图里看不见的暗弱移动目标叠出来</text>
+<text x="32" y="406" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；数据来自 Anthropic 研究博客（2026-12-08）。</text>
+<text x="40" y="104" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">① 多个时间的原始图像</text>
+<rect x="40" y="120" width="100" height="100" rx="4" fill="#ffffff" stroke="#cfcac0" stroke-width="1.4"/>
+<circle cx="78" cy="203" r="2.2" fill="#6b6f76"/>
+<circle cx="117" cy="144" r="2.2" fill="#6b6f76"/>
+<circle cx="95" cy="205" r="2.2" fill="#6b6f76"/>
+<circle cx="108" cy="208" r="2.2" fill="#6b6f76"/>
+<circle cx="122" cy="136" r="2.2" fill="#6b6f76"/>
+<circle cx="125" cy="129" r="2.2" fill="#6b6f76"/>
+<circle cx="108" cy="161" r="2.2" fill="#6b6f76"/>
+<circle cx="70" cy="175" r="2.4" fill="#b5602b" opacity="0.45"/>
+<rect x="90" y="138" width="100" height="100" rx="4" fill="#ffffff" stroke="#cfcac0" stroke-width="1.4"/>
+<circle cx="128" cy="221" r="2.2" fill="#6b6f76"/>
+<circle cx="167" cy="162" r="2.2" fill="#6b6f76"/>
+<circle cx="145" cy="223" r="2.2" fill="#6b6f76"/>
+<circle cx="158" cy="226" r="2.2" fill="#6b6f76"/>
+<circle cx="172" cy="154" r="2.2" fill="#6b6f76"/>
+<circle cx="175" cy="147" r="2.2" fill="#6b6f76"/>
+<circle cx="158" cy="179" r="2.2" fill="#6b6f76"/>
+<circle cx="138" cy="185" r="2.4" fill="#b5602b" opacity="0.45"/>
+<rect x="140" y="156" width="100" height="100" rx="4" fill="#ffffff" stroke="#cfcac0" stroke-width="1.4"/>
+<circle cx="178" cy="239" r="2.2" fill="#6b6f76"/>
+<circle cx="217" cy="180" r="2.2" fill="#6b6f76"/>
+<circle cx="195" cy="241" r="2.2" fill="#6b6f76"/>
+<circle cx="208" cy="244" r="2.2" fill="#6b6f76"/>
+<circle cx="222" cy="172" r="2.2" fill="#6b6f76"/>
+<circle cx="225" cy="165" r="2.2" fill="#6b6f76"/>
+<circle cx="208" cy="197" r="2.2" fill="#6b6f76"/>
+<circle cx="206" cy="195" r="2.4" fill="#b5602b" opacity="0.45"/>
+<text x="40" y="268" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">目标太暗，单张图里淹没在噪声中</text>
+<path d="M252,180 L350,180" stroke="#1f4e8c" stroke-width="2" fill="none" marker-end="url(#ab)"/>
+<text x="301" y="166" font-size="12" fill="#1f4e8c" font-weight="700" text-anchor="middle">沿假设轨迹平移</text>
+<text x="301" y="202" font-size="12" fill="#1f4e8c" font-weight="400" text-anchor="middle">每块天区试</text>
+<text x="301" y="218" font-size="12" fill="#1f4e8c" font-weight="400" text-anchor="middle">≤25,000 条路径</text>
+<text x="360" y="104" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">② 叠加后</text>
+<rect x="360" y="130" width="120" height="120" rx="4" fill="#ffffff" stroke="#cfcac0" stroke-width="1.4"/>
+<circle cx="401.8" cy="221.3" r="1.6" fill="#cfcac0"/>
+<circle cx="444.7" cy="156.4" r="1.6" fill="#cfcac0"/>
+<circle cx="420.5" cy="223.5" r="1.6" fill="#cfcac0"/>
+<circle cx="434.8" cy="226.8" r="1.6" fill="#cfcac0"/>
+<circle cx="420" cy="190" r="7" fill="#b5602b"/>
+<circle cx="420" cy="190" r="13" fill="none" stroke="#b5602b" stroke-width="1.4"/>
+<text x="360" y="268" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">扣除星光后目标显现</text>
+<text x="40" y="304" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">③ 多个档案交叉验证</text>
+<rect x="40" y="318" width="78" height="44" rx="5" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="79" y="336" font-size="12.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">Pan-STARRS</text>
+<text x="79" y="353" font-size="12" fill="#1f4e8c" font-weight="400" text-anchor="middle">2010–14</text>
+<rect x="124" y="318" width="78" height="44" rx="5" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="163" y="336" font-size="12.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">TESS</text>
+<text x="163" y="353" font-size="12" fill="#1f4e8c" font-weight="400" text-anchor="middle">2019</text>
+<rect x="208" y="318" width="78" height="44" rx="5" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="247" y="336" font-size="12.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">Subaru</text>
+<text x="247" y="353" font-size="12" fill="#1f4e8c" font-weight="400" text-anchor="middle">2019-12</text>
+<rect x="292" y="318" width="78" height="44" rx="5" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="331" y="336" font-size="12.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">TESS</text>
+<text x="331" y="353" font-size="12" fill="#1f4e8c" font-weight="400" text-anchor="middle">2022–23</text>
+<rect x="376" y="318" width="78" height="44" rx="5" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="415" y="336" font-size="12.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">ZTF</text>
+<rect x="520" y="96" width="248" height="274" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="536" y="122" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">关键数字</text>
+<text x="536" y="154" font-size="16" fill="#b5602b" font-weight="700" text-anchor="start">约 700–900 km</text>
+<text x="536" y="174" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">直径，约冥王星的 1/3</text>
+<text x="536" y="206" font-size="16" fill="#b5602b" font-weight="700" text-anchor="start">不到 5 小时</text>
+<text x="536" y="226" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">从提问到找到候选体</text>
+<text x="536" y="258" font-size="16" fill="#b5602b" font-weight="700" text-anchor="start">近 2 倍</text>
+<text x="536" y="278" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">远日点距离约为冥王星的两倍</text>
+<text x="536" y="310" font-size="16" fill="#b5602b" font-weight="700" text-anchor="start">约第 20 位</text>
+<text x="536" y="330" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">按大小在已知矮行星及候选中排名</text>
+</svg>

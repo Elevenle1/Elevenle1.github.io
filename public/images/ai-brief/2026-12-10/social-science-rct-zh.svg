@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>编程智能体与社会科学：随机对照试验结果</title>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602b"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f7a55"/></marker></defs>
+<rect width="800" height="420" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">给 400 位社科研究者 Claude Code：项目变多，论文没变多</text>
+<text x="32" y="70" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">随机对照试验：400 人免费用两个月 vs. 560 人对照组，跟踪 6 个月</text>
+<text x="32" y="406" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；数据来自 Anthropic 研究博客「Can coding agents accelerate social science?」（2026-12-07）。</text>
+<text x="32" y="104" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">用 AI 做这些事的比例</text>
+<rect x="240" y="92" width="14" height="14" rx="3" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="260" y="104" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">试验组</text>
+<rect x="320" y="92" width="14" height="14" rx="3" fill="#ffffff" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="340" y="104" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">对照组</text>
+<text x="152" y="146" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="end">数据清洗</text>
+<rect x="164" y="128" width="176.8" height="18" rx="3" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="346.8" y="142" font-size="12.5" fill="#1f4e8c" font-weight="700" text-anchor="start">34%</text>
+<rect x="164" y="148" width="130.0" height="16" rx="3" fill="#ffffff" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="300.0" y="161" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">25%</text>
+<text x="152" y="196" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="end">分析</text>
+<rect x="164" y="178" width="218.4" height="18" rx="3" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="388.4" y="192" font-size="12.5" fill="#1f4e8c" font-weight="700" text-anchor="start">42%</text>
+<rect x="164" y="198" width="182.0" height="16" rx="3" fill="#ffffff" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="352.0" y="211" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">35%</text>
+<text x="152" y="246" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="end">稳健性检验</text>
+<rect x="164" y="228" width="202.8" height="18" rx="3" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="372.8" y="242" font-size="12.5" fill="#1f4e8c" font-weight="700" text-anchor="start">39%</text>
+<rect x="164" y="248" width="145.6" height="16" rx="3" fill="#ffffff" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="315.6" y="261" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">28%</text>
+<text x="152" y="296" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="end">修改论文</text>
+<rect x="164" y="278" width="182.0" height="18" rx="3" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="352.0" y="292" font-size="12.5" fill="#1f4e8c" font-weight="700" text-anchor="start">35%</text>
+<rect x="164" y="298" width="124.80000000000001" height="16" rx="3" fill="#ffffff" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="294.8" y="311" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">24%</text>
+<text x="152" y="346" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="end">构思与研究设计</text>
+<text x="164" y="346" font-size="13" fill="#6b6f76" font-weight="700" text-anchor="start">无差异</text>
+<rect x="496" y="92" width="272" height="280" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="512" y="118" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">6 个月后的产出（相对对照组）</text>
+<text x="512" y="150" font-size="18" fill="#2f7a55" font-weight="700" text-anchor="start">+14%</text>
+<text x="512" y="170" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">开始的实证项目 · 显著</text>
+<text x="512" y="202" font-size="18" fill="#6b6f76" font-weight="700" text-anchor="start">+4%</text>
+<text x="512" y="222" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">投稿或公开的论文 · 不显著</text>
+<text x="512" y="254" font-size="18" fill="#6b6f76" font-weight="700" text-anchor="start">+0.02 SD</text>
+<text x="512" y="274" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">论文质量（AI 评分） · 不显著</text>
+<line x1="512" y1="300" x2="752" y2="300" stroke="#cfcac0" stroke-width="1"/>
+<text x="512" y="322" font-size="12.5" fill="#1c1e21" font-weight="700" text-anchor="start">早期自发使用者（自选样本）：</text>
+<text x="512" y="344" font-size="13" fill="#b5602b" font-weight="700" text-anchor="start">项目 +24%，论文 +27%</text>
+</svg>
