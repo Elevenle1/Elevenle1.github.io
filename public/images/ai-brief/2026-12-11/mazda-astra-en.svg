@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>OpenAI × Mazda: Astra agents optimize car parts in simulation</title>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602b"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f7a55"/></marker></defs>
+<rect width="800" height="420" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">OpenAI × Mazda: AI agents redesign parts and run simulations</text>
+<text x="32" y="70" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">Astra drives engineering software in Codex and uses each result to choose the next change</text>
+<text x="32" y="406" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">Schematic drawn for this site; data from OpenAI's blog (2026-12-09), simulation predictions only.</text>
+<rect x="40" y="110" width="170" height="64" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="125" y="138" font-size="14" fill="#1f4e8c" font-weight="700" text-anchor="middle">Edit geometry</text>
+<text x="125" y="159" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">Siemens NX</text>
+<rect x="250" y="110" width="170" height="64" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="335" y="138" font-size="14" fill="#1f4e8c" font-weight="700" text-anchor="middle">Mesh</text>
+<text x="335" y="159" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">HyperMesh</text>
+<rect x="250" y="230" width="170" height="64" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="335" y="258" font-size="14" fill="#1f4e8c" font-weight="700" text-anchor="middle">Simulate</text>
+<text x="335" y="279" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">OpenFOAM etc.</text>
+<rect x="40" y="230" width="170" height="64" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="125" y="258" font-size="14" fill="#1f4e8c" font-weight="700" text-anchor="middle">Analyze, pick next</text>
+<text x="125" y="279" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">folding / airflow</text>
+<path d="M212,142 L246,142" stroke="#1f4e8c" stroke-width="2" fill="none" marker-end="url(#ab)"/>
+<path d="M335,176 L335,226" stroke="#1f4e8c" stroke-width="2" fill="none" marker-end="url(#ab)"/>
+<path d="M248,262 L214,262" stroke="#1f4e8c" stroke-width="2" fill="none" marker-end="url(#ab)"/>
+<path d="M125,228 L125,178" stroke="#1f4e8c" stroke-width="2" fill="none" marker-end="url(#ab)"/>
+<text x="40" y="328" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">Mazda's design rules → Codex skills; dozens of iterations</text>
+<text x="40" y="350" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">Whole car: 4 teams x 4 agents sharing results on a message board</text>
+<text x="40" y="372" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">Surrogate model: 1,200+ designs in 4 h (0.95% avg drag error)</text>
+<rect x="470" y="96" width="298" height="284" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="486" y="122" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">Simulated results (not physical tests)</text>
+<text x="486" y="150" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">Crash can</text>
+<rect x="486" y="160" width="266" height="30" rx="5" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.2"/>
+<text x="498" y="180" font-size="13.5" fill="#2f7a55" font-weight="700" text-anchor="start">~2x energy, lighter</text>
+<text x="486" y="212" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">Nose panel</text>
+<rect x="486" y="222" width="266" height="30" rx="5" fill="#f7e9df" stroke="#b5602b" stroke-width="1.2"/>
+<text x="498" y="242" font-size="13.5" fill="#b5602b" font-weight="700" text-anchor="start">Local pressure deficit −12.8%</text>
+<text x="498" y="272" font-size="12.5" fill="#b5602b" font-weight="400" text-anchor="start">…but rear drag rose; whole car got worse</text>
+<text x="486" y="304" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">Whole car (2017 CX-5)</text>
+<rect x="486" y="314" width="266" height="30" rx="5" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.2"/>
+<text x="498" y="334" font-size="13.5" fill="#2f7a55" font-weight="700" text-anchor="start">Est. drag −9.3%</text>
+</svg>
