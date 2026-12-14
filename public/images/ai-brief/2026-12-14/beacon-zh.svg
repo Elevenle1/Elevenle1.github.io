@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>Beacon Photonics 芯片级激光系统</title>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602b"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f7a55"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">Beacon Photonics：把一整台激光系统做到一块硅芯片上</text>
+<text x="32" y="70" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">种子轮 2,000 万美元，此前 3 年获 DARPA、DIU 等政府资助超 2,500 万美元</text>
+<text x="32" y="426" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；信息来自 optics.org（2026-12-09），非实际芯片版图。</text>
+<rect x="32" y="96" width="470" height="230" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="48" y="120" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">单芯片上集成（商用硅工艺代工）</text>
+<rect x="94" y="192" width="36" height="36" rx="10.8" fill="none" stroke="#b5602b" stroke-width="1.6"/>
+<rect x="85" y="183" width="54" height="54" rx="16.2" fill="none" stroke="#b5602b" stroke-width="1.6"/>
+<rect x="76" y="174" width="72" height="72" rx="21.6" fill="none" stroke="#b5602b" stroke-width="1.6"/>
+<rect x="67" y="165" width="90" height="90" rx="27.0" fill="none" stroke="#b5602b" stroke-width="1.6"/>
+<rect x="58" y="156" width="108" height="108" rx="32.4" fill="none" stroke="#b5602b" stroke-width="1.6"/>
+<text x="112" y="290" font-size="12.5" fill="#b5602b" font-weight="700" text-anchor="middle">掺稀土波导</text>
+<text x="112" y="308" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">米级长度盘成毫米级</text>
+<line x1="170" y1="210" x2="186" y2="210" stroke="#b5602b" stroke-width="1.8" marker-end="url(#aw)"/>
+<rect x="190" y="188" width="88" height="44" rx="6" fill="#f7e9df" stroke="#b5602b" stroke-width="1.3"/>
+<text x="234" y="215" font-size="12.5" fill="#b5602b" font-weight="700" text-anchor="middle">增益 / 放大</text>
+<line x1="278" y1="210" x2="286" y2="210" stroke="#6b6f76" stroke-width="1.8" marker-end="url(#ag)"/>
+<rect x="288" y="188" width="88" height="44" rx="6" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.3"/>
+<text x="332" y="215" font-size="12.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">波长转换</text>
+<line x1="376" y1="210" x2="384" y2="210" stroke="#6b6f76" stroke-width="1.8" marker-end="url(#ag)"/>
+<rect x="386" y="188" width="88" height="44" rx="6" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.3"/>
+<text x="430" y="215" font-size="12.5" fill="#2f7a55" font-weight="700" text-anchor="middle">电光调制</text>
+<line x1="476" y1="210" x2="522" y2="210" stroke="#1f4e8c" stroke-width="1.8" marker-end="url(#ab)"/>
+<text x="196" y="262" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">· 低噪声、窄线宽输出</text>
+<text x="196" y="282" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">· 超低损耗波导把各部分连起来</text>
+<text x="196" y="302" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">· 可集成数百个有源光学元件</text>
+<rect x="530" y="96" width="238" height="230" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="546" y="120" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">用途</text>
+<circle cx="552" cy="149" r="5" fill="#1f4e8c"/>
+<text x="566" y="154" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="start">AI 数据中心</text>
+<text x="566" y="176" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">短距光互连，替代铜线</text>
+<circle cx="552" cy="207" r="5" fill="#2f7a55"/>
+<text x="566" y="212" font-size="13.5" fill="#2f7a55" font-weight="700" text-anchor="start">量子计算</text>
+<text x="566" y="234" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">离子阱 / 中性原子用激光</text>
+<circle cx="552" cy="265" r="5" fill="#b5602b"/>
+<text x="566" y="270" font-size="13.5" fill="#b5602b" font-weight="700" text-anchor="start">国防与传感</text>
+<text x="566" y="292" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">实验室级性能，轻便可部署</text>
+<text x="32" y="358" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">近期论文：商用氮化硅平台上的克尔微腔，以及绿光、蓝光的波长转换</text>
+<text x="32" y="382" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="start">投资方：Playground Global、DCVC；UCSB 的 John Bowers 加入董事会</text>
+</svg>

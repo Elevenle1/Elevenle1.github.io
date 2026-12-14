@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>Nanolize 用智能体重写代码库的流程</title>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602b"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f7a55"/></marker></defs>
+<rect width="800" height="420" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">Nanolize：让 AI 把臃肿的代码库重写得更短</text>
+<text x="32" y="70" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">NVIDIA 韩松团队等，arXiv 2612.10354；写代码的和出测试的互相看不到对方</text>
+<text x="32" y="406" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；数据来自论文 arXiv 2612.10354（2026-12-07）。</text>
+<rect x="32" y="100" width="166" height="96" rx="8" fill="#ffffff" stroke="#6b6f76" stroke-width="1.5"/>
+<text x="44" y="126" font-size="14" fill="#6b6f76" font-weight="700" text-anchor="start">① 梳理功能</text>
+<text x="44" y="152" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">读原仓库，选要保留的</text>
+<text x="44" y="172" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">功能，写成规格</text>
+<rect x="222" y="100" width="166" height="96" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="234" y="126" font-size="14" fill="#1f4e8c" font-weight="700" text-anchor="start">② 作者重写</text>
+<text x="234" y="152" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">可读原代码，不能复制、</text>
+<text x="234" y="172" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">调用或运行，看不到测试</text>
+<rect x="412" y="100" width="166" height="96" rx="8" fill="#f7e9df" stroke="#b5602b" stroke-width="1.5"/>
+<text x="424" y="126" font-size="14" fill="#b5602b" font-weight="700" text-anchor="start">③ 测试设计</text>
+<text x="424" y="152" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">只看原仓库出测试，</text>
+<text x="424" y="172" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">看不到新代码</text>
+<rect x="602" y="100" width="166" height="96" rx="8" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.5"/>
+<text x="614" y="126" font-size="14" fill="#2f7a55" font-weight="700" text-anchor="start">④ 验证器</text>
+<text x="614" y="152" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">运行冻结的测试，</text>
+<text x="614" y="172" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">只回报失败摘要</text>
+<line x1="200" y1="148" x2="218" y2="148" stroke="#6b6f76" stroke-width="1.8" marker-end="url(#ag)"/>
+<line x1="390" y1="148" x2="408" y2="148" stroke="#6b6f76" stroke-width="1.8" marker-end="url(#ag)"/>
+<line x1="580" y1="148" x2="598" y2="148" stroke="#6b6f76" stroke-width="1.8" marker-end="url(#ag)"/>
+<path d="M685,198 L685,226 L305,226 L305,202" fill="none" stroke="#2f7a55" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#an)"/>
+<text x="495" y="244" font-size="12.5" fill="#2f7a55" font-weight="400" text-anchor="middle">失败摘要（不含测试内容）→ 作者修改，直到全部通过</text>
+<rect x="32" y="270" width="236" height="100" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="48" y="306" font-size="24" fill="#1f4e8c" font-weight="700" text-anchor="start">−45.3%</text>
+<text x="48" y="332" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">代码 token，9 个完整仓库</text>
+<text x="48" y="352" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">715 项检查全部通过</text>
+<rect x="282" y="270" width="236" height="100" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="298" y="306" font-size="24" fill="#1f4e8c" font-weight="700" text-anchor="start">−36.5%</text>
+<text x="298" y="332" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">智能体读懂代码所需 token</text>
+<text x="298" y="352" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">（Detectron2 重写版）</text>
+<rect x="532" y="270" width="236" height="100" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="548" y="306" font-size="24" fill="#1f4e8c" font-weight="700" text-anchor="start">1h15m</text>
+<text x="548" y="332" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">每仓库耗时，对比单智能体</text>
+<text x="548" y="352" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">长时运行 5h28m</text>
+</svg>

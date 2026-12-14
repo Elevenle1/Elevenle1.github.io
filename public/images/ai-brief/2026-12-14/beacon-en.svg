@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>Beacon Photonics chip-scale laser systems</title>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602b"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f7a55"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">Beacon Photonics: a whole laser system on one silicon chip</text>
+<text x="32" y="70" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">$20M seed, after more than $25M in DARPA, DIU and other grants over three years</text>
+<text x="32" y="426" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">Schematic drawn for this site; details from optics.org (2026-12-09). Not an actual chip layout.</text>
+<rect x="32" y="96" width="470" height="230" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="48" y="120" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">Integrated on one chip (commercial silicon foundry)</text>
+<rect x="94" y="192" width="36" height="36" rx="10.8" fill="none" stroke="#b5602b" stroke-width="1.6"/>
+<rect x="85" y="183" width="54" height="54" rx="16.2" fill="none" stroke="#b5602b" stroke-width="1.6"/>
+<rect x="76" y="174" width="72" height="72" rx="21.6" fill="none" stroke="#b5602b" stroke-width="1.6"/>
+<rect x="67" y="165" width="90" height="90" rx="27.0" fill="none" stroke="#b5602b" stroke-width="1.6"/>
+<rect x="58" y="156" width="108" height="108" rx="32.4" fill="none" stroke="#b5602b" stroke-width="1.6"/>
+<text x="112" y="290" font-size="12.5" fill="#b5602b" font-weight="700" text-anchor="middle">Doped waveguide coil</text>
+<text x="112" y="308" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">metres long, mm-sized</text>
+<line x1="170" y1="210" x2="186" y2="210" stroke="#b5602b" stroke-width="1.8" marker-end="url(#aw)"/>
+<rect x="190" y="188" width="88" height="44" rx="6" fill="#f7e9df" stroke="#b5602b" stroke-width="1.3"/>
+<text x="234" y="215" font-size="12" fill="#b5602b" font-weight="700" text-anchor="middle">Gain / amp</text>
+<line x1="278" y1="210" x2="286" y2="210" stroke="#6b6f76" stroke-width="1.8" marker-end="url(#ag)"/>
+<rect x="288" y="188" width="88" height="44" rx="6" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.3"/>
+<text x="332" y="215" font-size="12" fill="#1f4e8c" font-weight="700" text-anchor="middle">λ convert</text>
+<line x1="376" y1="210" x2="384" y2="210" stroke="#6b6f76" stroke-width="1.8" marker-end="url(#ag)"/>
+<rect x="386" y="188" width="88" height="44" rx="6" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.3"/>
+<text x="430" y="215" font-size="12" fill="#2f7a55" font-weight="700" text-anchor="middle">EO modulator</text>
+<line x1="476" y1="210" x2="522" y2="210" stroke="#1f4e8c" stroke-width="1.8" marker-end="url(#ab)"/>
+<text x="196" y="262" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">· Low-noise, narrow-linewidth output</text>
+<text x="196" y="282" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">· Ultra-low-loss waveguides link parts</text>
+<text x="196" y="302" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">· Hundreds of active optical parts</text>
+<rect x="530" y="96" width="238" height="230" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="546" y="120" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">Applications</text>
+<circle cx="552" cy="149" r="5" fill="#1f4e8c"/>
+<text x="566" y="154" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="start">AI data centres</text>
+<text x="566" y="176" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">short-reach optical links</text>
+<circle cx="552" cy="207" r="5" fill="#2f7a55"/>
+<text x="566" y="212" font-size="13.5" fill="#2f7a55" font-weight="700" text-anchor="start">Quantum computing</text>
+<text x="566" y="234" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">lasers for ions &amp; atoms</text>
+<circle cx="552" cy="265" r="5" fill="#b5602b"/>
+<text x="566" y="270" font-size="13.5" fill="#b5602b" font-weight="700" text-anchor="start">Defence &amp; sensing</text>
+<text x="566" y="292" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">lab-grade, field-deployable</text>
+<text x="32" y="358" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Recent papers: Kerr microresonators and green/blue light generation on commercial SiN</text>
+<text x="32" y="382" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="start">Investors: Playground Global, DCVC; John Bowers (UCSB) joins the board</text>
+</svg>
