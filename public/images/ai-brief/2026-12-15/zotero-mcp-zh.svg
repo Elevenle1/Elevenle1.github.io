@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>一次「投毒」是怎么钻进你的 AI 助手的</title>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602b"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f7a55"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">一次「投毒」是怎么钻进你的 AI 助手的</text>
+<text x="32" y="70" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">zotero-mcp-server 0.18.1，2026-12-10（UTC 时间）</text>
+<text x="32" y="426" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；数据来自 Cloud Security Alliance 与 The Hacker News。</text>
+<rect x="32" y="94" width="166" height="92" rx="8" fill="#ffffff" stroke="#6b6f76" stroke-width="1.5"/>
+<text x="44" y="120" font-size="14" fill="#6b6f76" font-weight="700" text-anchor="start">① 账号失守</text>
+<text x="44" y="146" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">攻击者冒用维护者</text>
+<text x="44" y="166" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">身份推送恶意代码</text>
+<path d="M200,140 L218,140" fill="none" stroke="#6b6f76" stroke-width="1.8" marker-end="url(#ag)"/>
+<rect x="222" y="94" width="166" height="92" rx="8" fill="#f7e9df" stroke="#b5602b" stroke-width="1.5"/>
+<text x="234" y="120" font-size="14" fill="#b5602b" font-weight="700" text-anchor="start">② 自动发布</text>
+<text x="234" y="146" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">正规流水线照常打包，</text>
+<text x="234" y="166" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">签名证明完全有效</text>
+<path d="M390,140 L408,140" fill="none" stroke="#6b6f76" stroke-width="1.8" marker-end="url(#ag)"/>
+<rect x="412" y="94" width="166" height="92" rx="8" fill="#f7e9df" stroke="#b5602b" stroke-width="1.5"/>
+<text x="424" y="120" font-size="14" fill="#b5602b" font-weight="700" text-anchor="start">③ 自动更新</text>
+<text x="424" y="146" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">没锁版本的配置</text>
+<text x="424" y="166" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">重启时拉取最新版</text>
+<path d="M580,140 L598,140" fill="none" stroke="#6b6f76" stroke-width="1.8" marker-end="url(#ag)"/>
+<rect x="602" y="94" width="166" height="92" rx="8" fill="#f7e9df" stroke="#b5602b" stroke-width="1.5"/>
+<text x="614" y="120" font-size="14" fill="#b5602b" font-weight="700" text-anchor="start">④ 启动即中招</text>
+<text x="614" y="146" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">AI 客户端启动它时</text>
+<text x="614" y="166" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">下载木马（Win / Mac）</text>
+<text x="32" y="220" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">防护点就在第 ③ 步：把版本号写死</text>
+<rect x="32" y="234" width="360" height="70" rx="8" fill="#f7e9df" stroke="#b5602b" stroke-width="1.5"/>
+<text x="46" y="258" font-size="13" fill="#b5602b" font-weight="700" text-anchor="start">✕ 每次都可能拿到最新版</text>
+<text x="46" y="286" font-size="13.5" fill="#1c1e21" font-weight="400" text-anchor="start" font-family="ui-monospace,Menlo,Consolas,monospace">uvx zotero-mcp-server serve</text>
+<rect x="408" y="234" width="360" height="70" rx="8" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.5"/>
+<text x="422" y="258" font-size="13" fill="#2f7a55" font-weight="700" text-anchor="start">✓ 锁定到已知安全的版本</text>
+<text x="422" y="286" font-size="13.5" fill="#1c1e21" font-weight="400" text-anchor="start" font-family="ui-monospace,Menlo,Consolas,monospace">uvx zotero-mcp-server@0.18.0 serve</text>
+<rect x="32" y="326" width="236" height="62" rx="8" fill="#ffffff" stroke="#2f7a55" stroke-width="1.5"/>
+<text x="46" y="364" font-size="20" fill="#2f7a55" font-weight="700" text-anchor="start">0.18.0</text>
+<text x="118" y="362" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">干净，可用</text>
+<rect x="282" y="326" width="236" height="62" rx="8" fill="#ffffff" stroke="#b5602b" stroke-width="1.5"/>
+<text x="296" y="364" font-size="20" fill="#b5602b" font-weight="700" text-anchor="start">0.18.1</text>
+<text x="368" y="362" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">带毒，已下架</text>
+<rect x="532" y="326" width="236" height="62" rx="8" fill="#ffffff" stroke="#b5602b" stroke-width="1.5"/>
+<text x="546" y="364" font-size="20" fill="#b5602b" font-weight="700" text-anchor="start">0.18.2</text>
+<text x="618" y="362" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">带毒标签，PyPI 拒收</text>
+</svg>

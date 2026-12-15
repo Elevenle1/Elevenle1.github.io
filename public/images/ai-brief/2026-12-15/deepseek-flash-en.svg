@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>DeepSeek V4.1-Flash-1214: same price, stronger agent</title>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602b"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f7a55"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">DeepSeek V4.1-Flash-1214: same price, stronger agent</text>
+<text x="32" y="70" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">Compared with the previous 1017 build; all scores self-reported, higher is better</text>
+<text x="32" y="426" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">Schematic drawn for this site; DeepSeek’s figures via The Decoder and MarkTechPost.</text>
+<rect x="32" y="90" width="12.0" height="12" rx="2" fill="#b9bdc3"/>
+<text x="50" y="101" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">Previous (1017)</text>
+<rect x="170" y="90" width="12.0" height="12" rx="2" fill="#1f4e8c"/>
+<text x="188" y="101" font-size="12.5" fill="#1f4e8c" font-weight="400" text-anchor="start">New (1214)</text>
+<text x="32" y="135" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">Terminal-Bench 4.1</text>
+<text x="32" y="153" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">Terminal coding</text>
+<rect x="204" y="122" width="86.2" height="14" rx="2" fill="#b9bdc3"/>
+<text x="296.24" y="134" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">39.2</text>
+<rect x="204" y="140" width="134.4" height="14" rx="2" fill="#1f4e8c"/>
+<text x="344.42" y="152" font-size="12.5" fill="#1f4e8c" font-weight="700" text-anchor="start">61.1</text>
+<text x="32" y="191" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">Terminal-Bench Science</text>
+<text x="32" y="209" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">Scientific computing</text>
+<rect x="204" y="178" width="24.9" height="14" rx="2" fill="#b9bdc3"/>
+<text x="234.86" y="190" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">11.3</text>
+<rect x="204" y="196" width="102.3" height="14" rx="2" fill="#1f4e8c"/>
+<text x="312.3" y="208" font-size="12.5" fill="#1f4e8c" font-weight="700" text-anchor="start">46.5</text>
+<text x="32" y="247" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">OSWorld V2.1</text>
+<text x="32" y="265" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">Computer use</text>
+<rect x="204" y="234" width="164.8" height="14" rx="2" fill="#b9bdc3"/>
+<text x="374.78000000000003" y="246" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">74.9</text>
+<rect x="204" y="252" width="183.3" height="14" rx="2" fill="#1f4e8c"/>
+<text x="393.26" y="264" font-size="12.5" fill="#1f4e8c" font-weight="700" text-anchor="start">83.3</text>
+<text x="32" y="303" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">SWE-sweep</text>
+<text x="32" y="321" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">Software engineering</text>
+<rect x="204" y="290" width="10.8" height="14" rx="2" fill="#b9bdc3"/>
+<text x="220.78" y="302" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">4.9</text>
+<rect x="204" y="308" width="28.8" height="14" rx="2" fill="#1f4e8c"/>
+<text x="238.82" y="320" font-size="12.5" fill="#1f4e8c" font-weight="700" text-anchor="start">13.1</text>
+<text x="32" y="359" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">THU-ResearchMath</text>
+<text x="32" y="377" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">Research math (private)</text>
+<rect x="204" y="346" width="93.9" height="14" rx="2" fill="#b9bdc3"/>
+<text x="303.94" y="358" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">42.7</text>
+<rect x="204" y="364" width="144.5" height="14" rx="2" fill="#1f4e8c"/>
+<text x="354.54" y="376" font-size="12.5" fill="#1f4e8c" font-weight="700" text-anchor="start">65.7</text>
+<rect x="464" y="90" width="304" height="178" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="480" y="114" font-size="14" fill="#b5602b" font-weight="700" text-anchor="start">Parallel tool calls</text>
+<text x="480" y="138" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">One by one</text>
+<rect x="480" y="146" width="68" height="24" rx="5" fill="#ffffff" stroke="#6b6f76" stroke-width="1.5"/>
+<text x="514" y="162" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">Tool A</text>
+<path d="M549,158 L567,158" fill="none" stroke="#6b6f76" stroke-width="1.8" marker-end="url(#ag)"/>
+<rect x="568" y="146" width="68" height="24" rx="5" fill="#ffffff" stroke="#6b6f76" stroke-width="1.5"/>
+<text x="602" y="162" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">Tool B</text>
+<path d="M637,158 L655,158" fill="none" stroke="#6b6f76" stroke-width="1.8" marker-end="url(#ag)"/>
+<rect x="656" y="146" width="68" height="24" rx="5" fill="#ffffff" stroke="#6b6f76" stroke-width="1.5"/>
+<text x="690" y="162" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">Tool C</text>
+<text x="480" y="194" font-size="12.5" fill="#b5602b" font-weight="400" text-anchor="start">All in one round trip</text>
+<rect x="480" y="202" width="68" height="24" rx="5" fill="#f7e9df" stroke="#b5602b" stroke-width="1.5"/>
+<text x="514" y="218" font-size="12" fill="#b5602b" font-weight="400" text-anchor="middle">Tool A</text>
+<rect x="568" y="202" width="68" height="24" rx="5" fill="#f7e9df" stroke="#b5602b" stroke-width="1.5"/>
+<text x="602" y="218" font-size="12" fill="#b5602b" font-weight="400" text-anchor="middle">Tool B</text>
+<rect x="656" y="202" width="68" height="24" rx="5" fill="#f7e9df" stroke="#b5602b" stroke-width="1.5"/>
+<text x="690" y="218" font-size="12" fill="#b5602b" font-weight="400" text-anchor="middle">Tool C</text>
+<text x="480" y="252" font-size="12" fill="#1c1e21" font-weight="400" text-anchor="start">Terminal task: ~1.45 → 0.97 h (read off chart)</text>
+<rect x="464" y="284" width="304" height="108" rx="8" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.5"/>
+<text x="480" y="308" font-size="13.5" fill="#2f7a55" font-weight="700" text-anchor="start">Open weights, but not for your laptop</text>
+<text x="480" y="332" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">MIT licence; checkpoint about 511 GB</text>
+<text x="480" y="353" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">Self-hosting: about 614 GB VRAM minimum</text>
+<text x="480" y="374" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">API from $0.15 in / $0.60 out per 1M tokens</text>
+</svg>

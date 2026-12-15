@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>Skydive：从「截图、想、点一下」到边看边做</title>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602b"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f7a55"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">Skydive：从「截图、想、点一下」到边看边做</text>
+<text x="32" y="70" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">OpenAI 的实时电脑操作模式，跑在 GPT-6.1 Terra 上</text>
+<text x="32" y="426" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；数据来自 OpenAI 公布的数字（经 The Decoder、VentureBeat 报道）。</text>
+<text x="32" y="106" font-size="14" fill="#6b6f76" font-weight="700" text-anchor="start">以前：一步一步轮流来</text>
+<rect x="32" y="118" width="62" height="36" rx="6" fill="#ffffff" stroke="#6b6f76" stroke-width="1.5"/>
+<text x="63" y="141" font-size="12" fill="#6b6f76" font-weight="700" text-anchor="middle">截图</text>
+<path d="M95,136 L110,136" fill="none" stroke="#6b6f76" stroke-width="1.8" marker-end="url(#ag)"/>
+<rect x="111" y="118" width="62" height="36" rx="6" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="142" y="141" font-size="12" fill="#1f4e8c" font-weight="700" text-anchor="middle">思考</text>
+<path d="M174,136 L189,136" fill="none" stroke="#6b6f76" stroke-width="1.8" marker-end="url(#ag)"/>
+<rect x="190" y="118" width="62" height="36" rx="6" fill="#f7e9df" stroke="#b5602b" stroke-width="1.5"/>
+<text x="221" y="141" font-size="12" fill="#b5602b" font-weight="700" text-anchor="middle">点击</text>
+<path d="M253,136 L268,136" fill="none" stroke="#6b6f76" stroke-width="1.8" marker-end="url(#ag)"/>
+<rect x="269" y="118" width="62" height="36" rx="6" fill="#ffffff" stroke="#6b6f76" stroke-width="1.5"/>
+<text x="300" y="141" font-size="12" fill="#6b6f76" font-weight="700" text-anchor="middle">截图</text>
+<path d="M332,136 L347,136" fill="none" stroke="#6b6f76" stroke-width="1.8" marker-end="url(#ag)"/>
+<rect x="348" y="118" width="62" height="36" rx="6" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="379" y="141" font-size="12" fill="#1f4e8c" font-weight="700" text-anchor="middle">思考</text>
+<path d="M411,136 L426,136" fill="none" stroke="#6b6f76" stroke-width="1.8" marker-end="url(#ag)"/>
+<rect x="427" y="118" width="62" height="36" rx="6" fill="#f7e9df" stroke="#b5602b" stroke-width="1.5"/>
+<text x="458" y="141" font-size="12" fill="#b5602b" font-weight="700" text-anchor="middle">点击</text>
+<text x="32" y="194" font-size="14" fill="#1f4e8c" font-weight="700" text-anchor="start">现在：四条线同时进行</text>
+<text x="32" y="226" font-size="13" fill="#6b6f76" font-weight="700" text-anchor="start">屏幕视频</text>
+<rect x="130" y="220" width="371.0" height="2" rx="2" fill="#cfcac0"/>
+<rect x="130" y="208" width="371" height="26" rx="5" fill="#ffffff" stroke="#6b6f76" stroke-width="1.5"/>
+<text x="32" y="264" font-size="13" fill="#2f7a55" font-weight="700" text-anchor="start">你的语音</text>
+<rect x="130" y="258" width="371.0" height="2" rx="2" fill="#cfcac0"/>
+<rect x="130" y="246" width="170" height="26" rx="5" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.5"/>
+<text x="32" y="302" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">模型思考</text>
+<rect x="130" y="296" width="371.0" height="2" rx="2" fill="#cfcac0"/>
+<rect x="156" y="284" width="345" height="26" rx="5" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="32" y="340" font-size="13" fill="#b5602b" font-weight="700" text-anchor="start">鼠标键盘</text>
+<rect x="130" y="334" width="371.0" height="2" rx="2" fill="#cfcac0"/>
+<rect x="196" y="322" width="305" height="26" rx="5" fill="#f7e9df" stroke="#b5602b" stroke-width="1.5"/>
+<text x="348" y="339" font-size="12.5" fill="#b5602b" font-weight="400" text-anchor="middle">话还没说完就开始动手</text>
+<path d="M530,92 L530,372" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="552" y="106" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">每个任务平均用时</text>
+<text x="552" y="125" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">OSWorld 2.1</text>
+<text x="552" y="156" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="start">以前的电脑操作</text>
+<rect x="552" y="164" width="154.0" height="22" rx="2" fill="#a9adb3"/>
+<text x="714" y="180" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">11 分钟</text>
+<text x="552" y="214" font-size="13" fill="#1f4e8c" font-weight="400" text-anchor="start">Skydive</text>
+<rect x="552" y="222" width="28.0" height="22" rx="2" fill="#1f4e8c"/>
+<text x="588" y="238" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">约 2 分钟</text>
+<rect x="552" y="268" width="216" height="104" rx="8" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.5"/>
+<text x="566" y="292" font-size="13.5" fill="#2f7a55" font-weight="700" text-anchor="start">你随时能接管</text>
+<text x="566" y="315" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">动一下鼠标：立刻归你控制</text>
+<text x="566" y="336" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">连按两次 Esc：结束</text>
+<text x="566" y="357" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">发消息、删文件前会停几秒</text>
+</svg>
