@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>「17 倍」只出现在最快的那一档</title>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b5602b"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f7a55"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">「17 倍」只出现在最快的那一档</text>
+<text x="32" y="69" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">OpenAI Jalapeño 每瓦吞吐量是 NVIDIA Vera Rubin NVL72 的几倍</text>
+<text x="32" y="426" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；数据来自 BigGo Finance 整理的 SemiAnalysis 测试，由 OpenAI 提交。</text>
+<text x="32" y="104" font-size="13" fill="#6b6f76" font-weight="700" text-anchor="start">允许的等待时间（P90）</text>
+<text x="250" y="104" font-size="13" fill="#6b6f76" font-weight="700" text-anchor="start">领先倍数</text>
+<text x="32" y="134" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">约 4.4 秒</text>
+<text x="32" y="152" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">要求回得快</text>
+<rect x="250" y="122" width="384.75000000000006" height="28" rx="3" fill="#b5602b"/>
+<text x="644.75" y="142" font-size="15" fill="#b5602b" font-weight="700" text-anchor="start">17.1×</text>
+<text x="32" y="193" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">约 8 秒</text>
+<rect x="250" y="174" width="72.225" height="28" rx="3" fill="#1f4e8c"/>
+<text x="332.225" y="194" font-size="15" fill="#1f4e8c" font-weight="700" text-anchor="start">3.21×</text>
+<text x="32" y="245" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">约 13 秒</text>
+<rect x="250" y="226" width="31.724999999999998" height="28" rx="3" fill="#1f4e8c"/>
+<text x="291.725" y="246" font-size="15" fill="#1f4e8c" font-weight="700" text-anchor="start">1.41×</text>
+<text x="32" y="290" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">不限时间</text>
+<text x="32" y="308" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">只求总量大</text>
+<rect x="250" y="278" width="22.5" height="28" rx="3" fill="#1f4e8c"/>
+<text x="282.5" y="298" font-size="15" fill="#1f4e8c" font-weight="700" text-anchor="start">约 1×（打平）</text>
+<path d="M272.5,112 L272.5,318" fill="none" stroke="#6b6f76" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="272.5" y="334" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">1× = 一样</text>
+<rect x="32" y="348" width="358" height="58" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="48" y="371" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="start">为什么越急差距越大</text>
+<text x="48" y="393" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">芯片要快速回应，就难以凑满一批再算</text>
+<rect x="410" y="348" width="358" height="58" rx="8" fill="#f7e9df" stroke="#b5602b" stroke-width="1.5"/>
+<text x="426" y="371" font-size="13.5" fill="#b5602b" font-weight="700" text-anchor="start">看数字时要留意</text>
+<text x="426" y="393" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">厂商自己提交，尚无独立复现</text>
+</svg>

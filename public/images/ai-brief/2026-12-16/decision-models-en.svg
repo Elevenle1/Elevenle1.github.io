@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>Decision models: no prose, just a score per option</title>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b5602b"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f7a55"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">Decision models: no prose, just a score per option</text>
+<text x="32" y="69" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">Swap chatting for multiple choice, and answers come back much faster</text>
+<text x="32" y="426" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">Schematic drawn for this site; figures from the NVIDIA and Google blogs (vendor-reported).</text>
+<text x="32" y="106" font-size="14" fill="#6b6f76" font-weight="700" text-anchor="start">Ordinary chat model</text>
+<rect x="32" y="118" width="340" height="96" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="48" y="142" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Q: Is this ticket urgent?</text>
+<rect x="48" y="160" width="46" height="30" rx="5" fill="#f1eee7" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="71" y="180" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">Based</text>
+<rect x="100" y="160" width="46" height="30" rx="5" fill="#f1eee7" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="123" y="180" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">on</text>
+<rect x="152" y="160" width="46" height="30" rx="5" fill="#f1eee7" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="175" y="180" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">the</text>
+<rect x="204" y="160" width="46" height="30" rx="5" fill="#f1eee7" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="227" y="180" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">text</text>
+<rect x="256" y="160" width="46" height="30" rx="5" fill="#f1eee7" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="279" y="180" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">it</text>
+<rect x="308" y="160" width="46" height="30" rx="5" fill="#f1eee7" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="331" y="180" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">…</text>
+<text x="48" y="207" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">Writes one word at a time</text>
+<text x="32" y="246" font-size="14" fill="#1f4e8c" font-weight="700" text-anchor="start">Decision model</text>
+<rect x="32" y="258" width="340" height="134" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="48" y="282" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Q: Is this ticket urgent? Options: yes / no</text>
+<text x="48" y="313" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">yes</text>
+<rect x="84" y="298" width="200" height="20" rx="3" fill="#ffffff"/>
+<rect x="84" y="298" width="196.0" height="20" rx="3" fill="#1f4e8c"/>
+<text x="294" y="313" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">0.98</text>
+<text x="48" y="343" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">no</text>
+<rect x="84" y="328" width="200" height="20" rx="3" fill="#ffffff"/>
+<rect x="84" y="328" width="4.0" height="20" rx="3" fill="#1f4e8c"/>
+<text x="294" y="343" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">0.02</text>
+<text x="48" y="378" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">Scores every option in a single step</text>
+<text x="412" y="106" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">How long one decision takes</text>
+<text x="412" y="136" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">Nemotron 3.5 Decision</text>
+<rect x="412" y="146" width="30.599999999999998" height="20" rx="3" fill="#2f7a55"/>
+<text x="452" y="161" font-size="13" fill="#2f7a55" font-weight="700" text-anchor="start">about 18 ms</text>
+<text x="412" y="184" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">Local, one RTX PRO 6000, median</text>
+<text x="412" y="218" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">Gemini Decision 2</text>
+<rect x="412" y="228" width="204.0" height="20" rx="3" fill="#1f4e8c"/>
+<rect x="616" y="228" width="85" height="20" rx="3" fill="#b9c8de"/>
+<text x="708" y="243" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">120–170 ms</text>
+<text x="412" y="266" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">Cloud API, end to end</text>
+<rect x="412" y="288" width="356" height="104" rx="8" fill="#f7e9df" stroke="#b5602b" stroke-width="1.5"/>
+<text x="428" y="313" font-size="13.5" fill="#b5602b" font-weight="700" text-anchor="start">A score is not the chance of being right</text>
+<text x="428" y="338" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">NVIDIA’s model card: confidence is not calibrated.</text>
+<text x="428" y="360" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Test on your own data before setting a cutoff.</text>
+<text x="428" y="382" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">The two timings were measured differently.</text>
+</svg>

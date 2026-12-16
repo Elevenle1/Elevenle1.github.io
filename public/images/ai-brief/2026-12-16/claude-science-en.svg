@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>Claude Science moves into Claude: workflow and dates</title>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b5602b"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f7a55"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">Claude Science moves into Claude: workflow and dates</text>
+<text x="32" y="69" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">Top: how it handles your data. Bottom: what existing app users need to do</text>
+<text x="32" y="426" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">Schematic drawn for this site; based on the official Claude docs and changelog.</text>
+<rect x="32" y="96" width="160" height="66" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="112" y="124" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">Raw data</text>
+<text x="112" y="146" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">file or folder</text>
+<path d="M195,129 L221,129" fill="none" stroke="#6b6f76" stroke-width="1.8" marker-end="url(#ag)"/>
+<rect x="224" y="96" width="160" height="66" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="304" y="124" font-size="14" fill="#1f4e8c" font-weight="700" text-anchor="middle">Write, run code</text>
+<text x="304" y="146" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">cloud or your machine</text>
+<path d="M387,129 L413,129" fill="none" stroke="#6b6f76" stroke-width="1.8" marker-end="url(#ag)"/>
+<rect x="416" y="96" width="160" height="66" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="496" y="124" font-size="14" fill="#1f4e8c" font-weight="700" text-anchor="middle">Figures, results</text>
+<text x="496" y="146" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">click a part to edit</text>
+<path d="M579,129 L605,129" fill="none" stroke="#6b6f76" stroke-width="1.8" marker-end="url(#ag)"/>
+<rect x="608" y="96" width="160" height="66" rx="8" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.5"/>
+<text x="688" y="124" font-size="14" fill="#2f7a55" font-weight="700" text-anchor="middle">Reviewer check</text>
+<text x="688" y="146" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">does it match the code?</text>
+<path d="M688,165 L688,190 L304,190 L304,166" fill="none" stroke="#2f7a55" stroke-width="1.8" marker-end="url(#an)" stroke-dasharray="5 4"/>
+<text x="496" y="208" font-size="12.5" fill="#2f7a55" font-weight="400" text-anchor="middle">Serious mistakes: fix and rerun (with auto-review on)</text>
+<text x="32" y="246" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">When the standalone app stops working</text>
+<path d="M60,282 L740,282" fill="none" stroke="#cfcac0" stroke-width="3"/>
+<circle cx="200" cy="282" r="7" fill="#b5602b"/>
+<text x="200" y="268" font-size="13.5" fill="#b5602b" font-weight="700" text-anchor="middle">16 Dec 2026</text>
+<text x="200" y="306" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">Pro / Max / Ultra / Team</text>
+<circle cx="600" cy="282" r="7" fill="#1f4e8c"/>
+<text x="600" y="268" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">8 Jan 2027</text>
+<text x="600" y="306" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">Enterprise</text>
+<rect x="32" y="324" width="358" height="76" rx="8" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.5"/>
+<text x="48" y="348" font-size="13.5" fill="#2f7a55" font-weight="700" text-anchor="start">You can choose to move</text>
+<text x="48" y="370" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Chats, saved files, project instructions</text>
+<text x="48" y="390" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">Originals stay on your computer</text>
+<rect x="410" y="324" width="358" height="76" rx="8" fill="#f7e9df" stroke="#b5602b" stroke-width="1.5"/>
+<text x="426" y="348" font-size="13.5" fill="#b5602b" font-weight="700" text-anchor="start">Does not carry over</text>
+<text x="426" y="370" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Connector sign-ins, remote compute, API keys</text>
+<text x="426" y="390" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">Files over 30 MB also stay behind</text>
+</svg>

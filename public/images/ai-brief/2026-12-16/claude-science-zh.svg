@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>Claude Science 搬进 Claude：流程与期限</title>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b5602b"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f7a55"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">Claude Science 搬进 Claude：流程与期限</text>
+<text x="32" y="69" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">上半是它怎么帮你分析数据，下半是老用户要做的事</text>
+<text x="32" y="426" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；内容来自 Claude 官方文档与更新日志。</text>
+<rect x="32" y="96" width="160" height="66" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="112" y="124" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">原始数据</text>
+<text x="112" y="146" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">附件或文件夹</text>
+<path d="M195,129 L221,129" fill="none" stroke="#6b6f76" stroke-width="1.8" marker-end="url(#ag)"/>
+<rect x="224" y="96" width="160" height="66" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="304" y="124" font-size="14" fill="#1f4e8c" font-weight="700" text-anchor="middle">写代码并运行</text>
+<text x="304" y="146" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">云端或自己的机器</text>
+<path d="M387,129 L413,129" fill="none" stroke="#6b6f76" stroke-width="1.8" marker-end="url(#ag)"/>
+<rect x="416" y="96" width="160" height="66" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="496" y="124" font-size="14" fill="#1f4e8c" font-weight="700" text-anchor="middle">图表与结果</text>
+<text x="496" y="146" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">点图上某处提修改</text>
+<path d="M579,129 L605,129" fill="none" stroke="#6b6f76" stroke-width="1.8" marker-end="url(#ag)"/>
+<rect x="608" y="96" width="160" height="66" rx="8" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.5"/>
+<text x="688" y="124" font-size="14" fill="#2f7a55" font-weight="700" text-anchor="middle">Reviewer 检查</text>
+<text x="688" y="146" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">结果与代码对得上吗</text>
+<path d="M688,165 L688,190 L304,190 L304,166" fill="none" stroke="#2f7a55" stroke-width="1.8" marker-end="url(#an)" stroke-dasharray="5 4"/>
+<text x="496" y="208" font-size="12.5" fill="#2f7a55" font-weight="400" text-anchor="middle">发现严重问题就改代码、重跑（开启自动检查时）</text>
+<text x="32" y="246" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">独立桌面 App 的停用日期</text>
+<path d="M60,282 L740,282" fill="none" stroke="#cfcac0" stroke-width="3"/>
+<circle cx="200" cy="282" r="7" fill="#b5602b"/>
+<text x="200" y="268" font-size="13.5" fill="#b5602b" font-weight="700" text-anchor="middle">2026-12-16</text>
+<text x="200" y="306" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">Pro / Max / Ultra / Team</text>
+<circle cx="600" cy="282" r="7" fill="#1f4e8c"/>
+<text x="600" y="268" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">2027-01-08</text>
+<text x="600" y="306" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">Enterprise</text>
+<rect x="32" y="324" width="358" height="76" rx="8" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.5"/>
+<text x="48" y="348" font-size="13.5" fill="#2f7a55" font-weight="700" text-anchor="start">可以选择搬过去</text>
+<text x="48" y="370" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">聊天、保存的文件、项目说明、项目记忆</text>
+<text x="48" y="390" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">原件仍留在本机</text>
+<rect x="410" y="324" width="358" height="76" rx="8" fill="#f7e9df" stroke="#b5602b" stroke-width="1.5"/>
+<text x="426" y="348" font-size="13.5" fill="#b5602b" font-weight="700" text-anchor="start">不会自动带过去</text>
+<text x="426" y="370" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">连接器登录、远程计算设置、API 密钥</text>
+<text x="426" y="390" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">超过 30 MB 的文件也留在原处</text>
+</svg>

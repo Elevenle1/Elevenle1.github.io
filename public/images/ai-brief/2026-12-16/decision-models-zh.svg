@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>决策模型：不写字，只给每个选项打分</title>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b5602b"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f7a55"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">决策模型：不写字，只给每个选项打分</text>
+<text x="32" y="69" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">把「聊天」换成「做选择题」，所以快得多</text>
+<text x="32" y="426" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；数据来自 NVIDIA 与 Google 官方博客，均为厂商自报。</text>
+<text x="32" y="106" font-size="14" fill="#6b6f76" font-weight="700" text-anchor="start">普通聊天模型</text>
+<rect x="32" y="118" width="340" height="96" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="48" y="142" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">问：这张工单紧急吗？</text>
+<rect x="48" y="160" width="46" height="30" rx="5" fill="#f1eee7" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="71" y="180" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">从</text>
+<rect x="100" y="160" width="46" height="30" rx="5" fill="#f1eee7" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="123" y="180" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">描述</text>
+<rect x="152" y="160" width="46" height="30" rx="5" fill="#f1eee7" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="175" y="180" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">来看</text>
+<rect x="204" y="160" width="46" height="30" rx="5" fill="#f1eee7" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="227" y="180" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">，</text>
+<rect x="256" y="160" width="46" height="30" rx="5" fill="#f1eee7" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="279" y="180" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">这张</text>
+<rect x="308" y="160" width="46" height="30" rx="5" fill="#f1eee7" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="331" y="180" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">…</text>
+<text x="48" y="207" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">一个词一个词地写</text>
+<text x="32" y="246" font-size="14" fill="#1f4e8c" font-weight="700" text-anchor="start">决策模型</text>
+<rect x="32" y="258" width="340" height="134" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="48" y="282" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">问：这张工单紧急吗？选项：是 / 否</text>
+<text x="48" y="313" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">是</text>
+<rect x="84" y="298" width="200" height="20" rx="3" fill="#ffffff"/>
+<rect x="84" y="298" width="196.0" height="20" rx="3" fill="#1f4e8c"/>
+<text x="294" y="313" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">0.98</text>
+<text x="48" y="343" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">否</text>
+<rect x="84" y="328" width="200" height="20" rx="3" fill="#ffffff"/>
+<rect x="84" y="328" width="4.0" height="20" rx="3" fill="#1f4e8c"/>
+<text x="294" y="343" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">0.02</text>
+<text x="48" y="378" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">一步算出所有选项的分数</text>
+<text x="412" y="106" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">一次决策要多久</text>
+<text x="412" y="136" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">Nemotron 3.5 Decision</text>
+<rect x="412" y="146" width="30.599999999999998" height="20" rx="3" fill="#2f7a55"/>
+<text x="452" y="161" font-size="13" fill="#2f7a55" font-weight="700" text-anchor="start">约 18 ms</text>
+<text x="412" y="184" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">本地一块 RTX PRO 6000，中位数</text>
+<text x="412" y="218" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">Gemini Decision 2</text>
+<rect x="412" y="228" width="204.0" height="20" rx="3" fill="#1f4e8c"/>
+<rect x="616" y="228" width="85" height="20" rx="3" fill="#b9c8de"/>
+<text x="708" y="243" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">120–170 ms</text>
+<text x="412" y="266" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">云端 API，含网络往返</text>
+<rect x="412" y="288" width="356" height="104" rx="8" fill="#f7e9df" stroke="#b5602b" stroke-width="1.5"/>
+<text x="428" y="313" font-size="13.5" fill="#b5602b" font-weight="700" text-anchor="start">别把分数当成「正确的概率」</text>
+<text x="428" y="338" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">NVIDIA 模型卡说明：置信度没有经过校准。</text>
+<text x="428" y="360" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">先用自己的数据测，再定多少分以上才放行。</text>
+<text x="428" y="382" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">两条时间的测法不同，不能直接比高下。</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>让光在玻璃「里面」拐弯：GRIN 光束整形</title>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b5602b"/></marker><marker id="an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f7a55"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">让光在玻璃「里面」拐弯：GRIN 光束整形</text>
+<text x="32" y="69" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">先定好每条光线要去哪，再反推出折射率分布</text>
+<text x="32" y="426" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘，光路仅示意；厚度数据来自 arXiv 2612.19413 示例 A。</text>
+<text x="32" y="106" font-size="13.5" fill="#6b6f76" font-weight="700" text-anchor="start">普通自由曲面透镜：只在两个表面折射</text>
+<path d="M130,120 C112,150 146,185 128,232 L196,232 C216,195 178,160 198,120 Z" fill="#efece5" stroke="#6b6f76" stroke-width="1.5"/>
+<path d="M40,140 L127,140 L195,143 L340,126" fill="none" stroke="#b5602b" stroke-width="1.6" marker-end="url(#aw)"/>
+<path d="M40,165 L127,165 L195,168 L340,160" fill="none" stroke="#b5602b" stroke-width="1.6" marker-end="url(#aw)"/>
+<path d="M40,190 L127,190 L195,187 L340,196" fill="none" stroke="#b5602b" stroke-width="1.6" marker-end="url(#aw)"/>
+<path d="M40,214 L127,214 L195,209 L340,226" fill="none" stroke="#b5602b" stroke-width="1.6" marker-end="url(#aw)"/>
+<text x="32" y="266" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="start">GRIN 透镜：折射率渐变，光线在内部弯曲</text>
+<defs><linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fadd6"/><stop offset="0.5" stop-color="#e3ebf6"/><stop offset="1" stop-color="#8fadd6"/></linearGradient></defs><rect x="120" y="280" width="90" height="112" fill="url(#gr)" stroke="#1f4e8c" stroke-width="1.5"/>
+<path d="M40,306 L120,306 Q170,306 210,298 L340,280" fill="none" stroke="#b5602b" stroke-width="1.6" marker-end="url(#aw)"/>
+<path d="M40,325 L120,325 Q170,325 210,321 L340,312" fill="none" stroke="#b5602b" stroke-width="1.6" marker-end="url(#aw)"/>
+<path d="M40,347 L120,347 Q170,347 210,351 L340,360" fill="none" stroke="#b5602b" stroke-width="1.6" marker-end="url(#aw)"/>
+<path d="M40,366 L120,366 Q170,366 210,374 L340,392" fill="none" stroke="#b5602b" stroke-width="1.6" marker-end="url(#aw)"/>
+<text x="412" y="106" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">同一个光束整形任务，透镜要多厚（mm）</text>
+<text x="412" y="132" font-size="12.5" fill="#6b6f76" font-weight="700" text-anchor="start">不限制表面倾角</text>
+<text x="412" y="154" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">平板 GRIN</text>
+<rect x="412" y="161" width="266.2" height="18" rx="3" fill="#7f9cc6"/>
+<text x="686.2" y="175" font-size="13" fill="#7f9cc6" font-weight="700" text-anchor="start">6.050</text>
+<text x="412" y="198" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">普通双自由曲面</text>
+<rect x="412" y="205" width="144.49599999999998" height="18" rx="3" fill="#a9a59b"/>
+<text x="564.496" y="219" font-size="13" fill="#6b6f76" font-weight="700" text-anchor="start">3.284</text>
+<text x="412" y="242" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">GRIN + 自由曲面（薄 8.1%）</text>
+<rect x="412" y="249" width="132.836" height="18" rx="3" fill="#1f4e8c"/>
+<text x="552.836" y="263" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">3.019</text>
+<path d="M412,280 L768,280" fill="none" stroke="#cfcac0" stroke-width="1"/>
+<text x="412" y="302" font-size="12.5" fill="#6b6f76" font-weight="700" text-anchor="start">表面倾角限制在 20° 以内</text>
+<text x="412" y="324" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">普通双自由曲面</text>
+<rect x="412" y="331" width="240.372" height="18" rx="3" fill="#a9a59b"/>
+<text x="660.3720000000001" y="345" font-size="13" fill="#6b6f76" font-weight="700" text-anchor="start">5.463</text>
+<text x="412" y="368" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">GRIN + 自由曲面（薄 32.1%）</text>
+<rect x="412" y="375" width="163.108" height="18" rx="3" fill="#1f4e8c"/>
+<text x="583.108" y="389" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">3.707</text>
+</svg>
