@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>MHS：给硬件一份 AI 能读懂的说明书</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<rect x="32" y="130" width="140.0" height="120" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="102" y="180" font-size="16" fill="#1f4e8c" font-weight="700" text-anchor="middle">AI 智能体</text>
+<text x="102" y="204" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="middle">不限哪家模型</text>
+<path d="M172,190 L258,190" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="214" y="148" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">MCP</text>
+<text x="214" y="164" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">命令行</text>
+<text x="214" y="180" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">代码</text>
+<rect x="260" y="96" width="262.0" height="188" rx="8" fill="#fff" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="391" y="122" font-size="16" fill="#1f4e8c" font-weight="700" text-anchor="middle">MHS 驱动</text>
+<text x="391" y="143" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">统一成「读」和「写」两类命令</text>
+<rect x="276" y="156" width="230.0" height="114" rx="8" fill="#e3ebf6" stroke="#e3ebf6" stroke-width="1.5"/>
+<text x="290" y="178" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">设备说明文件</text>
+<text x="290" y="200" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">· 能测什么</text>
+<text x="290" y="222" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">· 能调什么</text>
+<text x="290" y="244" font-size="13" fill="#b5602b" font-weight="700" text-anchor="start">· 安全上限是多少</text>
+<rect x="590" y="96" width="178.0" height="54" rx="8" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.5"/>
+<text x="602" y="119" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">温度传感器</text>
+<text x="602" y="138" font-size="12" fill="#2f7a55" font-weight="400" text-anchor="start">新：直接跑在传感器芯片里</text>
+<path d="M522,190 L552,190 L552,123 L588,123" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="590" y="163" width="178.0" height="54" rx="8" fill="#fff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="602" y="186" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">相机</text>
+<text x="602" y="205" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">可与机器人协同</text>
+<path d="M522,190 L552,190 L552,190 L588,190" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="590" y="230" width="178.0" height="54" rx="8" fill="#fff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="602" y="253" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">机械臂</text>
+<text x="602" y="272" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">保留各自的安全限位</text>
+<path d="M522,190 L552,190 L552,257 L588,257" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="32" y="316" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">现在走到哪一步</text>
+<rect x="32" y="328" width="236.0" height="74" rx="8" fill="#e2f1e8" stroke="#e2f1e8" stroke-width="1.5"/>
+<text x="46" y="350" font-size="13.5" fill="#2f7a55" font-weight="700" text-anchor="start">已经用上</text>
+<text x="46" y="371" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Universal Robots 用它</text>
+<text x="46" y="390" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">让 AI 给机械臂编程</text>
+<rect x="282" y="328" width="236.0" height="74" rx="8" fill="#e3ebf6" stroke="#e3ebf6" stroke-width="1.5"/>
+<text x="296" y="350" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="start">正在做</text>
+<text x="296" y="371" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">英飞凌芯片、AWS 工具包、</text>
+<text x="296" y="390" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">树莓派相机驱动</text>
+<rect x="532" y="328" width="236.0" height="74" rx="8" fill="#f7e9df" stroke="#f7e9df" stroke-width="1.5"/>
+<text x="546" y="350" font-size="13.5" fill="#b5602b" font-weight="700" text-anchor="start">还没有</text>
+<text x="546" y="371" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">完整规范未公开，</text>
+<text x="546" y="390" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">开源日期未定</text>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">MHS：给硬件一份 AI 能读懂的说明书</text>
+<text x="32" y="69" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">同一个接口，从一颗传感器芯片到一群机器人</text>
+<text x="32" y="426" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；数据来自 Anthropic 2026-08-27 与 12-16 公告、Tech Times。</text>
+</svg>

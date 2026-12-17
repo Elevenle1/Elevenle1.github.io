@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>AI 智能体越多越好吗？看瓶颈在哪</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<text x="32" y="106" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">让 AI 操作显微镜（30 分钟实验）</text>
+<text x="32" y="132" font-size="12.5" fill="#6b6f76" font-weight="700" text-anchor="start">一台显微镜，完成同样的观察量</text>
+<text x="32" y="154" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">4 个智能体</text>
+<rect x="32" y="160" width="240.0" height="18" rx="3" fill="#a9a59b"/>
+<text x="280" y="174" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">24 分钟</text>
+<text x="32" y="198" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">16 个智能体</text>
+<rect x="32" y="204" width="100.0" height="18" rx="3" fill="#1f4e8c"/>
+<text x="140" y="218" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">10 分钟</text>
+<rect x="32" y="244" width="340.0" height="72" rx="8" fill="#f7e9df" stroke="#f7e9df" stroke-width="1.5"/>
+<text x="46" y="268" font-size="13.5" fill="#b5602b" font-weight="700" text-anchor="start">再加人：8 个 → 32 个</text>
+<text x="46" y="292" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">观察量只多约 20%，都在排队等设备</text>
+<rect x="32" y="328" width="340.0" height="72" rx="8" fill="#e2f1e8" stroke="#e2f1e8" stroke-width="1.5"/>
+<text x="46" y="352" font-size="13.5" fill="#2f7a55" font-weight="700" text-anchor="start">加一台显微镜（16 个智能体）</text>
+<text x="46" y="376" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">观察量多约三分之二</text>
+<path d="M394,96 L394,400" fill="none" stroke="#cfcac0" stroke-width="1"/>
+<text x="416" y="106" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">团队扩大 10 倍，能快几倍？</text>
+<text x="416" y="136" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">最难拆分的任务（λ = 0.38）</text>
+<rect x="416" y="142" width="69.6" height="18" rx="3" fill="#a9a59b"/>
+<text x="493.5661546515652" y="156" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">2.4 倍</text>
+<text x="416" y="182" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">最好拆分的任务（λ = 0.91）</text>
+<rect x="416" y="188" width="235.7" height="18" rx="3" fill="#1f4e8c"/>
+<text x="659.7208496875888" y="202" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">8.1 倍</text>
+<text x="416" y="228" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">理想情况（λ = 1）</text>
+<rect x="416" y="234" width="290.0" height="18" rx="3" fill="#7f9cc6"/>
+<text x="714" y="248" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">10 倍</text>
+<rect x="416" y="290" width="352.0" height="110" rx="8" fill="#fff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="430" y="314" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">怎么读 λ</text>
+<text x="430" y="338" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">人手变成 k 倍，速度变成 k 的 λ 次方倍</text>
+<text x="430" y="361" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="start">0 = 加人没用</text>
+<text x="430" y="384" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="start">1 = 加多少人就快多少</text>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">AI 智能体越多越好吗？看瓶颈在哪</text>
+<text x="32" y="69" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">任务能拆开就快，卡在一台设备上就白加</text>
+<text x="32" y="426" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；数据来自 Anthropic 内部测试，右图倍数由本站按公式 k^λ 算出。</text>
+</svg>

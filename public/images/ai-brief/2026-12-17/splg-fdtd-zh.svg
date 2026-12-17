@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>粗网格跑得快，神经网络补精度</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<text x="32" y="104" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">网格粗细的取舍</text>
+<rect x="32" y="118" width="104" height="104" fill="#fff" stroke="#6b6f76" stroke-width="1.2"/>
+<circle cx="84.0" cy="170.0" r="34.32" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<path d="M40.7,118 L40.7,222 M32,126.7 L136,126.7" fill="none" stroke="#6b6f76" stroke-width="0.5"/>
+<path d="M49.3,118 L49.3,222 M32,135.3 L136,135.3" fill="none" stroke="#6b6f76" stroke-width="0.5"/>
+<path d="M58.0,118 L58.0,222 M32,144.0 L136,144.0" fill="none" stroke="#6b6f76" stroke-width="0.5"/>
+<path d="M66.7,118 L66.7,222 M32,152.7 L136,152.7" fill="none" stroke="#6b6f76" stroke-width="0.5"/>
+<path d="M75.3,118 L75.3,222 M32,161.3 L136,161.3" fill="none" stroke="#6b6f76" stroke-width="0.5"/>
+<path d="M84.0,118 L84.0,222 M32,170.0 L136,170.0" fill="none" stroke="#6b6f76" stroke-width="0.5"/>
+<path d="M92.7,118 L92.7,222 M32,178.7 L136,178.7" fill="none" stroke="#6b6f76" stroke-width="0.5"/>
+<path d="M101.3,118 L101.3,222 M32,187.3 L136,187.3" fill="none" stroke="#6b6f76" stroke-width="0.5"/>
+<path d="M110.0,118 L110.0,222 M32,196.0 L136,196.0" fill="none" stroke="#6b6f76" stroke-width="0.5"/>
+<path d="M118.7,118 L118.7,222 M32,204.7 L136,204.7" fill="none" stroke="#6b6f76" stroke-width="0.5"/>
+<path d="M127.3,118 L127.3,222 M32,213.3 L136,213.3" fill="none" stroke="#6b6f76" stroke-width="0.5"/>
+<rect x="212" y="118" width="104" height="104" fill="#fff" stroke="#6b6f76" stroke-width="1.2"/>
+<circle cx="264.0" cy="170.0" r="34.32" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<path d="M238.0,118 L238.0,222 M212,144.0 L316,144.0" fill="none" stroke="#6b6f76" stroke-width="0.5"/>
+<path d="M264.0,118 L264.0,222 M212,170.0 L316,170.0" fill="none" stroke="#6b6f76" stroke-width="0.5"/>
+<path d="M290.0,118 L290.0,222 M212,196.0 L316,196.0" fill="none" stroke="#6b6f76" stroke-width="0.5"/>
+<text x="84" y="242" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="middle">20 nm：准，但慢</text>
+<text x="264" y="242" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="middle">60 nm：快，但糙</text>
+<rect x="32" y="262" width="330.0" height="60" rx="8" fill="#e3ebf6" stroke="#e3ebf6" stroke-width="1.5"/>
+<text x="46" y="285" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="start">照旧精确计算</text>
+<text x="46" y="307" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">旋度、能量守恒、可逆的梯度</text>
+<rect x="32" y="332" width="330.0" height="60" rx="8" fill="#f7e9df" stroke="#f7e9df" stroke-width="1.5"/>
+<text x="46" y="355" font-size="13.5" fill="#b5602b" font-weight="700" text-anchor="start">交给小型神经网络</text>
+<text x="46" y="377" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">只修正每个粗格子里的材料参数</text>
+<path d="M386,96 L386,396" fill="none" stroke="#cfcac0" stroke-width="1"/>
+<text x="410" y="104" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">平均误差（20 个没见过的结构）</text>
+<text x="410" y="128" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">60 nm，传统方法</text>
+<rect x="410" y="134" width="285.6" height="18" rx="3" fill="#a9a59b"/>
+<text x="703.6" y="148" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">23.8%</text>
+<text x="410" y="170" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">60 nm + 神经网络</text>
+<rect x="410" y="176" width="74.4" height="18" rx="3" fill="#1f4e8c"/>
+<text x="492.4" y="190" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">6.2%</text>
+<text x="410" y="212" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">20 nm 细网格</text>
+<rect x="410" y="218" width="93.6" height="18" rx="3" fill="#7f9cc6"/>
+<text x="511.6" y="232" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">7.8%</text>
+<path d="M410,256 L768,256" fill="none" stroke="#cfcac0" stroke-width="1"/>
+<text x="410" y="282" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">设计一片 16 层、10 µm 透镜（350 轮）</text>
+<text x="410" y="306" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">20 nm 细网格</text>
+<rect x="410" y="312" width="270.0" height="18" rx="3" fill="#7f9cc6"/>
+<text x="688" y="326" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">约 12 小时</text>
+<text x="410" y="350" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">60 nm + 神经网络</text>
+<rect x="410" y="356" width="4.1" height="18" rx="3" fill="#1f4e8c"/>
+<text x="422" y="370" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">约 11 分钟</text>
+<text x="410" y="394" font-size="12.5" fill="#2f7a55" font-weight="700" text-anchor="start">成品在细网格上复核，性能差距不到 2%</text>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">粗网格跑得快，神经网络补精度</text>
+<text x="32" y="69" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">SPLG-FDTD：把物理定律写死，只让网络修正网格误差</text>
+<text x="32" y="426" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘，网格仅示意；数据来自 arXiv 2612.15160，均为仿真结果。</text>
+</svg>

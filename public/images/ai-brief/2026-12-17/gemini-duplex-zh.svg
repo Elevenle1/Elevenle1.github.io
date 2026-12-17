@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>Gemini Live Duplex 1：不用等你说完</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<text x="32" y="106" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">轮流说话</text>
+<text x="32" y="136" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="start">你</text>
+<path d="M100,131 L372,131" fill="none" stroke="#cfcac0" stroke-width="1"/>
+<rect x="100" y="120" width="120.0" height="22" rx="4" fill="#f7e9df" stroke="#b5602b" stroke-width="1.5"/>
+<text x="160.0" y="136" font-size="12" fill="#b5602b" font-weight="400" text-anchor="middle">说话</text>
+<text x="32" y="166" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="start">AI</text>
+<path d="M100,161 L372,161" fill="none" stroke="#cfcac0" stroke-width="1"/>
+<rect x="236" y="150" width="130.0" height="22" rx="4" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="301.0" y="166" font-size="12" fill="#1f4e8c" font-weight="400" text-anchor="middle">等你说完再答</text>
+<text x="32" y="212" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">全双工：边看、边听、边说</text>
+<text x="32" y="242" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="start">你</text>
+<path d="M100,237 L372,237" fill="none" stroke="#cfcac0" stroke-width="1"/>
+<rect x="100" y="226" width="150.0" height="22" rx="4" fill="#f7e9df" stroke="#b5602b" stroke-width="1.5"/>
+<text x="175.0" y="242" font-size="12" fill="#b5602b" font-weight="400" text-anchor="middle">说话</text>
+<rect x="300" y="226" width="66.0" height="22" rx="4" fill="#f7e9df" stroke="#b5602b" stroke-width="1.5"/>
+<text x="333.0" y="242" font-size="12" fill="#b5602b" font-weight="400" text-anchor="middle">接着说</text>
+<text x="32" y="272" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="start">AI</text>
+<path d="M100,267 L372,267" fill="none" stroke="#cfcac0" stroke-width="1"/>
+<rect x="150" y="256" width="40.0" height="22" rx="4" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="170.0" y="272" font-size="12" fill="#1f4e8c" font-weight="400" text-anchor="middle">嗯</text>
+<rect x="226" y="256" width="110.0" height="22" rx="4" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.5"/>
+<text x="281.0" y="272" font-size="12" fill="#1f4e8c" font-weight="400" text-anchor="middle">等等，这里错了</text>
+<text x="32" y="302" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="start">画面</text>
+<path d="M100,297 L372,297" fill="none" stroke="#cfcac0" stroke-width="1"/>
+<rect x="100" y="286" width="266.0" height="22" rx="4" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.5"/>
+<text x="233.0" y="302" font-size="12" fill="#2f7a55" font-weight="400" text-anchor="middle">一直在看（每秒 1 帧）</text>
+<rect x="32" y="332" width="340.0" height="70" rx="8" fill="#fff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="46" y="355" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">从你说完到它出声：中位 0.6 秒</text>
+<text x="46" y="379" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="start">带视频约 0.105 美元/分钟，英语最好用</text>
+<path d="M394,96 L394,400" fill="none" stroke="#cfcac0" stroke-width="1"/>
+<text x="416" y="106" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">LiveAV 综合分（满分 100）</text>
+<text x="416" y="130" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Gemini Live Duplex 1</text>
+<rect x="416" y="136" width="218.4" height="18" rx="3" fill="#1f4e8c"/>
+<text x="642.4" y="150" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">72.8</text>
+<text x="416" y="172" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Gemini Live 1</text>
+<rect x="416" y="178" width="199.8" height="18" rx="3" fill="#7f9cc6"/>
+<text x="623.8" y="192" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">66.6</text>
+<text x="416" y="214" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Qwen3.8-Omni</text>
+<rect x="416" y="220" width="142.8" height="18" rx="3" fill="#a9a59b"/>
+<text x="566.8" y="234" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">47.6</text>
+<text x="416" y="256" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">GPT-Realtime-2.1</text>
+<rect x="416" y="262" width="141.3" height="18" rx="3" fill="#a9a59b"/>
+<text x="565.3" y="276" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">47.1</text>
+<rect x="416" y="310" width="352.0" height="92" rx="8" fill="#f7e9df" stroke="#f7e9df" stroke-width="1.5"/>
+<text x="430" y="333" font-size="13.5" fill="#b5602b" font-weight="700" text-anchor="start">短板：看到变化主动开口</text>
+<rect x="430" y="345" width="240" height="16" rx="3" fill="#fff"/>
+<rect x="430" y="345" width="70.3" height="16" rx="3" fill="#b5602b"/>
+<text x="680" y="358" font-size="13" fill="#b5602b" font-weight="700" text-anchor="start">29.3 / 100</text>
+<text x="430" y="386" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">所以不能靠它盯着激光器报警</text>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">Gemini Live Duplex 1：不用等你说完</text>
+<text x="32" y="69" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">听、看、说合成一条连续的流，随时可以插话</text>
+<text x="32" y="426" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；数据来自 Google（自家基准，英语合成语音）、Unite.AI、OrcaRouter。</text>
+</svg>
