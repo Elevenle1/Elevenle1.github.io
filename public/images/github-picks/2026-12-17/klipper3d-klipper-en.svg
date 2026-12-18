@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <title>Klipper architecture: a Raspberry Pi host plans motion, microcontrollers time the steps</title>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker>
+  </defs>
+  <rect width="800" height="400" fill="#fbfaf7"/>
+  <text x="32" y="44" font-size="20" font-weight="700" fill="#1c1e21">Klipper: split the thinking from the moving</text>
+  <text x="32" y="68" font-size="13" fill="#6b6f76">The host does the heavy math; the MCU just fires pulses on schedule</text>
+
+  <rect x="32" y="100" width="220" height="200" rx="10" fill="#e3ebf6" stroke="#1f4e8c"/>
+  <text x="142" y="128" font-size="15" font-weight="700" fill="#1f4e8c" text-anchor="middle">Host (e.g. Raspberry Pi)</text>
+  <text x="52" y="160" font-size="13" fill="#1c1e21">· Parse G-code</text>
+  <text x="52" y="186" font-size="13" fill="#1c1e21">· Kinematics &amp; accel planning</text>
+  <text x="52" y="212" font-size="13" fill="#1c1e21">· Input shaping (anti-ringing)</text>
+  <text x="52" y="238" font-size="13" fill="#1c1e21">· Python config / macros</text>
+  <text x="52" y="264" font-size="13" fill="#1c1e21">· Network API via Moonraker</text>
+
+  <line x1="256" y1="200" x2="320" y2="200" stroke="#1f4e8c" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="288" y="188" font-size="12" fill="#6b6f76" text-anchor="middle">USB/serial</text>
+
+  <rect x="324" y="100" width="200" height="200" rx="10" fill="#f7e9df" stroke="#b5602b"/>
+  <text x="424" y="128" font-size="15" font-weight="700" fill="#b5602b" text-anchor="middle">Microcontroller</text>
+  <text x="344" y="160" font-size="13" fill="#1c1e21">· Timestamped step cmds</text>
+  <text x="344" y="186" font-size="13" fill="#1c1e21">· Microsecond timing</text>
+  <text x="344" y="212" font-size="13" fill="#1c1e21">· Sensors / heaters</text>
+  <text x="344" y="238" font-size="13" fill="#1c1e21">· Multiple MCUs in sync</text>
+
+  <line x1="528" y1="200" x2="592" y2="200" stroke="#1f4e8c" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="596" y="100" width="172" height="200" rx="10" fill="#e2f1e8" stroke="#2f7a55"/>
+  <text x="682" y="128" font-size="15" font-weight="700" fill="#2f7a55" text-anchor="middle">Actuators</text>
+  <text x="614" y="160" font-size="13" fill="#1c1e21">· 3D printers</text>
+  <text x="614" y="186" font-size="13" fill="#1c1e21">· Stepper stages</text>
+  <text x="614" y="212" font-size="13" fill="#1c1e21">· Heated bed / fans</text>
+  <text x="614" y="238" font-size="13" fill="#1c1e21">· DIY optical rigs</text>
+
+  <rect x="32" y="320" width="736" height="40" rx="8" fill="#fbfaf7" stroke="#cfcac0"/>
+  <text x="48" y="345" font-size="13" fill="#1c1e21">For you: the same pattern can drive a scan stage, a focus mechanism, or let an AI run hardware via API</text>
+  <text x="32" y="388" font-size="11" fill="#6b6f76">Schematic drawn for this site</text>
+</svg>
