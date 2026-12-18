@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>π1: how long a robot can keep at a task</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<text x="32" y="104" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">Task horizon (duration at 50% task progress, measured by PI)</text>
+<text x="150" y="140" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="end">π0.5</text>
+<rect x="162" y="126" width="10.847457627118645" height="20" rx="3" fill="#a9a59b"/>
+<text x="180.84745762711864" y="141" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">8 s</text>
+<text x="150" y="174" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="end">Fable 5.2</text>
+<rect x="162" y="160" width="27.11864406779661" height="20" rx="3" fill="#a9a59b"/>
+<text x="197.1186440677966" y="175" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">20 s</text>
+<text x="150" y="208" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="end">GPT-6.2 Astra</text>
+<rect x="162" y="194" width="43.38983050847458" height="20" rx="3" fill="#a9a59b"/>
+<text x="213.38983050847457" y="209" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">32 s</text>
+<text x="150" y="242" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="end">π0.7</text>
+<rect x="162" y="228" width="52.88135593220339" height="20" rx="3" fill="#7f9cc6"/>
+<text x="222.8813559322034" y="243" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">39 s</text>
+<text x="150" y="276" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="end">π1</text>
+<rect x="162" y="262" width="560.0" height="20" rx="3" fill="#1f4e8c"/>
+<text x="714.0" y="277" font-size="13" fill="#fff" font-weight="700" text-anchor="end">6 min 53 s</text>
+<path d="M32,306 L768,306" fill="none" stroke="#cfcac0" stroke-width="1"/>
+<text x="32" y="330" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">Architecture</text>
+<rect x="32" y="342" width="232" height="56" rx="8" fill="#e3ebf6"/>
+<text x="46" y="364" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="start">8B understanding backbone</text>
+<text x="46" y="386" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">images, video, text</text>
+<rect x="282" y="342" width="232" height="56" rx="8" fill="#e2f1e8"/>
+<text x="296" y="364" font-size="13.5" fill="#2f7a55" font-weight="700" text-anchor="start">Action expert</text>
+<text x="296" y="386" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">actions + future video</text>
+<rect x="532" y="342" width="232" height="56" rx="8" fill="#f7e9df"/>
+<text x="546" y="364" font-size="13.5" fill="#b5602b" font-weight="700" text-anchor="start">Value expert</text>
+<text x="546" y="386" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">for reinforcement learning</text>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">π1: how long a robot can keep at a task</text>
+<text x="32" y="69" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">Physical Intelligence trains robot actions in from the start of pre-training</text>
+<text x="32" y="426" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">Schematic drawn for this site; data from Physical Intelligence via Humanoids Daily.</text>
+</svg>

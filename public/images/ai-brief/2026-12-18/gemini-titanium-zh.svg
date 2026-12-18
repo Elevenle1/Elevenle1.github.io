@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>Gemini Titanium：找漏洞、写补丁、模拟攻击</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<rect x="32" y="96" width="110" height="120" rx="8" fill="#e3ebf6"/>
+<text x="87" y="126" font-size="18" fill="#1f4e8c" font-weight="700" text-anchor="middle">找</text>
+<text x="87" y="160" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">发现漏洞</text>
+<text x="87" y="182" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">验证能否被利用</text>
+<rect x="152" y="96" width="110" height="120" rx="8" fill="#e2f1e8"/>
+<text x="207" y="126" font-size="18" fill="#2f7a55" font-weight="700" text-anchor="middle">修</text>
+<text x="207" y="160" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">自动写补丁</text>
+<text x="207" y="182" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">接入 CI/CD 流程</text>
+<rect x="272" y="96" width="110" height="120" rx="8" fill="#f7e9df"/>
+<text x="327" y="126" font-size="18" fill="#b5602b" font-weight="700" text-anchor="middle">演</text>
+<text x="327" y="160" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">渗透测试、逆向</text>
+<text x="327" y="182" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">红队演练</text>
+<rect x="32" y="236" width="350" height="62" rx="8" fill="#fff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="46" y="260" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">只对审核过的机构开放（Fairwind Beacon）</text>
+<text x="46" y="284" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="start">API 价格：输入 $6、输出 $30 / 百万 token</text>
+<rect x="32" y="316" width="350" height="62" rx="8" fill="#fff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="46" y="340" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">Chrome 团队：找到 140 个此前未知的漏洞</text>
+<text x="46" y="364" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="start">以上数字均为 Google 自己报告</text>
+<path d="M406,96 L406,396" fill="none" stroke="#cfcac0" stroke-width="1"/>
+<text x="430" y="104" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">Wiz 云安全测试：找到一条严重攻击路径</text>
+<text x="430" y="128" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">此前的智能体，累计 370+ 小时</text>
+<rect x="430" y="134" width="300" height="18" rx="3" fill="#a9a59b"/>
+<text x="430" y="172" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="start">一个严重问题都没找到</text>
+<text x="430" y="198" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Gemini Titanium</text>
+<rect x="430" y="204" width="4" height="18" rx="1" fill="#1f4e8c"/>
+<text x="442" y="218" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">15 分钟找到</text>
+<path d="M430,246 L768,246" fill="none" stroke="#cfcac0" stroke-width="1"/>
+<text x="430" y="272" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">Mandiant：把程序逐字节还原的比例</text>
+<text x="430" y="296" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">上一代模型</text>
+<rect x="430" y="302" width="3" height="18" rx="1" fill="#a9a59b"/>
+<text x="441" y="316" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">不到 1%</text>
+<text x="430" y="340" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Gemini Titanium</text>
+<rect x="430" y="346" width="280" height="18" rx="3" fill="#1f4e8c"/>
+<text x="718" y="360" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">99.05%</text>
+<text x="430" y="390" font-size="12.5" fill="#b5602b" font-weight="700" text-anchor="start">同一能力也能用来攻击，所以限制使用</text>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">Gemini Titanium：找漏洞、写补丁、模拟攻击</text>
+<text x="32" y="69" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">Google 的首个网络安全专用模型，2026-12-16 发布</text>
+<text x="32" y="426" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；数据来自 Google 博客（2026-12-16），为厂商自报。</text>
+</svg>

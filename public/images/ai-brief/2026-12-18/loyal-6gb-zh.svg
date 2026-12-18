@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>把 270 亿参数的模型压到 6 GB</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<text x="32" y="104" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">下载大小</text>
+<text x="32" y="128" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">原版 Qwen3.8-27B（16 位）</text>
+<rect x="32" y="134" width="320" height="20" rx="3" fill="#a9a59b"/>
+<text x="32" y="172" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">53.8 GB</text>
+<text x="32" y="198" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Loyal 6GB（三值权重）</text>
+<rect x="32" y="204" width="36.63940520446097" height="20" rx="3" fill="#1f4e8c"/>
+<text x="76.63940520446097" y="219" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">6.16 GB，约小 8.7 倍</text>
+<text x="32" y="262" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">几乎每个权重只存 −1、0、+1 三种值</text>
+<rect x="32" y="276" width="46" height="34" rx="5" fill="#e3ebf6" stroke="#cfcac0" stroke-width="1"/>
+<text x="55" y="298" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">+1</text>
+<rect x="86" y="276" width="46" height="34" rx="5" fill="#fff" stroke="#cfcac0" stroke-width="1"/>
+<text x="109" y="298" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">0</text>
+<rect x="140" y="276" width="46" height="34" rx="5" fill="#f7e9df" stroke="#cfcac0" stroke-width="1"/>
+<text x="163" y="298" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">−1</text>
+<rect x="194" y="276" width="46" height="34" rx="5" fill="#fff" stroke="#cfcac0" stroke-width="1"/>
+<text x="217" y="298" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">0</text>
+<rect x="248" y="276" width="46" height="34" rx="5" fill="#e3ebf6" stroke="#cfcac0" stroke-width="1"/>
+<text x="271" y="298" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">+1</text>
+<rect x="302" y="276" width="46" height="34" rx="5" fill="#e3ebf6" stroke="#cfcac0" stroke-width="1"/>
+<text x="325" y="298" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">+1</text>
+<rect x="32" y="318" width="46" height="34" rx="5" fill="#fff" stroke="#cfcac0" stroke-width="1"/>
+<text x="55" y="340" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">0</text>
+<rect x="86" y="318" width="46" height="34" rx="5" fill="#f7e9df" stroke="#cfcac0" stroke-width="1"/>
+<text x="109" y="340" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">−1</text>
+<rect x="140" y="318" width="46" height="34" rx="5" fill="#f7e9df" stroke="#cfcac0" stroke-width="1"/>
+<text x="163" y="340" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">−1</text>
+<rect x="194" y="318" width="46" height="34" rx="5" fill="#fff" stroke="#cfcac0" stroke-width="1"/>
+<text x="217" y="340" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">0</text>
+<rect x="248" y="318" width="46" height="34" rx="5" fill="#e3ebf6" stroke="#cfcac0" stroke-width="1"/>
+<text x="271" y="340" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">+1</text>
+<rect x="302" y="318" width="46" height="34" rx="5" fill="#fff" stroke="#cfcac0" stroke-width="1"/>
+<text x="325" y="340" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">0</text>
+<path d="M376,96 L376,396" fill="none" stroke="#cfcac0" stroke-width="1"/>
+<text x="400" y="104" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">厂商自报测试分数（越高越好）</text>
+<rect x="546" y="114" width="12" height="12" rx="2" fill="#a9a59b"/>
+<text x="564" y="125" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">原版 16 位</text>
+<rect x="662" y="114" width="12" height="12" rx="2" fill="#1f4e8c"/>
+<text x="680" y="125" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">Loyal 6GB</text>
+<text x="400" y="150" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">IFEval · 指令遵循</text>
+<rect x="400" y="158" width="273.9" height="16" rx="3" fill="#a9a59b"/>
+<text x="681.9" y="171" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">91.3</text>
+<rect x="400" y="178" width="275.4" height="16" rx="3" fill="#1f4e8c"/>
+<text x="683.4" y="191" font-size="12.5" fill="#1f4e8c" font-weight="700" text-anchor="start">91.8</text>
+<text x="400" y="226" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">BFCL v4 · 函数调用</text>
+<rect x="400" y="234" width="212.39999999999998" height="16" rx="3" fill="#a9a59b"/>
+<text x="620.4" y="247" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">70.8</text>
+<rect x="400" y="254" width="225.0" height="16" rx="3" fill="#1f4e8c"/>
+<text x="633.0" y="267" font-size="12.5" fill="#1f4e8c" font-weight="700" text-anchor="start">75.0</text>
+<text x="400" y="302" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">τ³-bench · 智能体任务</text>
+<rect x="400" y="310" width="218.4" height="16" rx="3" fill="#a9a59b"/>
+<text x="626.4" y="323" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">72.8</text>
+<rect x="400" y="330" width="252.60000000000002" height="16" rx="3" fill="#1f4e8c"/>
+<text x="660.6" y="343" font-size="12.5" fill="#1f4e8c" font-weight="700" text-anchor="start">84.2</text>
+<text x="400" y="384" font-size="12.5" fill="#b5602b" font-weight="700" text-anchor="start">首个检查点，仍在训练；需要打补丁的 llama.cpp</text>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">把 270 亿参数的模型压到 6 GB</text>
+<text x="32" y="69" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">Loyal 6GB：Apache 2.0 开源，号称笔记本就能跑</text>
+<text x="32" y="426" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘，权重格子仅示意；数据来自 Hugging Face 模型页。</text>
+</svg>

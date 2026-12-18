@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>Gemini Titanium: find, fix, simulate</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<rect x="32" y="96" width="110" height="120" rx="8" fill="#e3ebf6"/>
+<text x="87" y="126" font-size="18" fill="#1f4e8c" font-weight="700" text-anchor="middle">Find</text>
+<text x="87" y="160" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">Find flaws</text>
+<text x="87" y="182" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">Test exploits</text>
+<rect x="152" y="96" width="110" height="120" rx="8" fill="#e2f1e8"/>
+<text x="207" y="126" font-size="18" fill="#2f7a55" font-weight="700" text-anchor="middle">Fix</text>
+<text x="207" y="160" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">Write patches</text>
+<text x="207" y="182" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">Plug into CI/CD</text>
+<rect x="272" y="96" width="110" height="120" rx="8" fill="#f7e9df"/>
+<text x="327" y="126" font-size="18" fill="#b5602b" font-weight="700" text-anchor="middle">Simulate</text>
+<text x="327" y="160" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">Pen-testing</text>
+<text x="327" y="182" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">Red-teaming</text>
+<rect x="32" y="236" width="350" height="62" rx="8" fill="#fff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="46" y="260" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">Vetted partners only (Fairwind Beacon tier)</text>
+<text x="46" y="284" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="start">API: $6 in / $30 out per million tokens</text>
+<rect x="32" y="316" width="350" height="62" rx="8" fill="#fff" stroke="#cfcac0" stroke-width="1.5"/>
+<text x="46" y="340" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">Chrome team: 140 previously unknown flaws</text>
+<text x="46" y="364" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="start">All numbers are reported by Google</text>
+<path d="M406,96 L406,396" fill="none" stroke="#cfcac0" stroke-width="1"/>
+<text x="430" y="104" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">Wiz cloud test: a critical attack path</text>
+<text x="430" y="128" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Earlier agents, 370+ hours total</text>
+<rect x="430" y="134" width="300" height="18" rx="3" fill="#a9a59b"/>
+<text x="430" y="172" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="start">→ zero critical findings</text>
+<text x="430" y="198" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Gemini Titanium</text>
+<rect x="430" y="204" width="4" height="18" rx="1" fill="#1f4e8c"/>
+<text x="442" y="218" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">found it in 15 minutes</text>
+<path d="M430,246 L768,246" fill="none" stroke="#cfcac0" stroke-width="1"/>
+<text x="430" y="272" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">Mandiant: binary rebuilt byte-for-byte</text>
+<text x="430" y="296" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Previous model</text>
+<rect x="430" y="302" width="3" height="18" rx="1" fill="#a9a59b"/>
+<text x="441" y="316" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">under 1%</text>
+<text x="430" y="340" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Gemini Titanium</text>
+<rect x="430" y="346" width="280" height="18" rx="3" fill="#1f4e8c"/>
+<text x="718" y="360" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">99.05%</text>
+<text x="430" y="390" font-size="12.5" fill="#b5602b" font-weight="700" text-anchor="start">Same skills can attack, hence gated access</text>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">Gemini Titanium: find, fix, simulate</text>
+<text x="32" y="69" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">Google&#x27;s first cybersecurity-specific model, released 2026-12-16</text>
+<text x="32" y="426" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">Schematic drawn for this site; data from Google&#x27;s blog (2026-12-16), vendor-reported.</text>
+</svg>

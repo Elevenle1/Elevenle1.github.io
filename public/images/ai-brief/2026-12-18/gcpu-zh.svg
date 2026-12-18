@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>GCPU：让智能体整个住在显卡里</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<text x="32" y="104" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">通常的做法</text>
+<rect x="32" y="118" width="110" height="56" rx="8" fill="#f7e9df"/>
+<text x="87" y="151" font-size="15" fill="#b5602b" font-weight="700" text-anchor="middle">CPU</text>
+<rect x="242" y="118" width="110" height="56" rx="8" fill="#e3ebf6"/>
+<text x="297" y="151" font-size="15" fill="#1f4e8c" font-weight="700" text-anchor="middle">GPU</text>
+<path d="M146,136 L238,136" fill="none" stroke="#6b6f76" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M238,158 L146,158" fill="none" stroke="#6b6f76" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="87" y="196" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">跑工具、文件</text>
+<text x="297" y="196" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">只跑模型</text>
+<text x="192" y="216" font-size="12.5" fill="#b5602b" font-weight="700" text-anchor="middle">每一步都要来回传</text>
+<text x="32" y="252" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">GCPU：一个常驻显卡的循环</text>
+<rect x="32" y="264" width="320" height="120" rx="8" fill="#e3ebf6"/>
+<rect x="42" y="276" width="136" height="28" rx="6" fill="#fff" stroke="#1f4e8c" stroke-width="1"/>
+<text x="110" y="295" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">选下一个智能体</text>
+<rect x="206" y="276" width="136" height="28" rx="6" fill="#fff" stroke="#1f4e8c" stroke-width="1"/>
+<text x="274" y="295" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">跑模型</text>
+<rect x="206" y="340" width="136" height="28" rx="6" fill="#fff" stroke="#1f4e8c" stroke-width="1"/>
+<text x="274" y="359" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">执行工具</text>
+<rect x="42" y="340" width="136" height="28" rx="6" fill="#fff" stroke="#1f4e8c" stroke-width="1"/>
+<text x="110" y="359" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">把结果喂回去</text>
+<path d="M178,290 L204,290" fill="none" stroke="#1f4e8c" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M274,306 L274,338" fill="none" stroke="#1f4e8c" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M206,354 L180,354" fill="none" stroke="#1f4e8c" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M110,338 L110,306" fill="none" stroke="#1f4e8c" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M376,96 L376,396" fill="none" stroke="#cfcac0" stroke-width="1"/>
+<text x="400" y="104" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">100 个短 Python 任务，8 个并行</text>
+<text x="400" y="128" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">8 核 CPU</text>
+<rect x="400" y="134" width="290.0" height="18" rx="3" fill="#a9a59b"/>
+<text x="698" y="148" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">6.11 s</text>
+<text x="400" y="172" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">GCPU（A100 显卡）</text>
+<rect x="400" y="178" width="82.11129296235679" height="18" rx="3" fill="#1f4e8c"/>
+<text x="490.1112929623568" y="192" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">1.73 s，约快 3.5 倍</text>
+<text x="400" y="220" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="start">一次只跑一个：12.8 s 对 12 s，基本打平</text>
+<path d="M400,244 L768,244" fill="none" stroke="#cfcac0" stroke-width="1"/>
+<text x="400" y="270" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">标题里的「快 130 倍」怎么来的</text>
+<text x="400" y="294" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">CPU：新开沙盒 + 一条命令</text>
+<rect x="400" y="300" width="290" height="18" rx="3" fill="#a9a59b"/>
+<text x="698" y="314" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">94 ms</text>
+<text x="400" y="338" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">GPU：在已开好的沙盒里跑一条</text>
+<rect x="400" y="344" width="3" height="18" rx="1" fill="#1f4e8c"/>
+<text x="411" y="358" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">0.72 ms</text>
+<text x="400" y="386" font-size="12.5" fill="#b5602b" font-weight="700" text-anchor="start">主要省的是开沙盒的时间</text>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">GCPU：让智能体整个住在显卡里</text>
+<text x="32" y="69" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">开源（Apache 2.0），需要 Linux 和 NVIDIA 显卡</text>
+<text x="32" y="426" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；数据来自 Tom&#x27;s Hardware 对开发者测试的报道。</text>
+</svg>
