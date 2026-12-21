@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>Muse Glimmer 1.5: an open model that fits one 24 GB GPU</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">Muse Glimmer 1.5: an open model that fits one 24 GB GPU</text>
+<text x="32" y="68" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">Released by Meta on Dec 18 under Apache 2.0</text>
+<text x="32" y="104" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">The model</text>
+<rect x="32" y="118" width="160" height="64" rx="8" fill="#e3ebf6"/>
+<text x="46" y="146" font-size="15" fill="#1f4e8c" font-weight="700" text-anchor="start">30B params</text>
+<text x="46" y="168" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">dense model</text>
+<rect x="204" y="118" width="160" height="64" rx="8" fill="#e3ebf6"/>
+<text x="218" y="146" font-size="15" fill="#1f4e8c" font-weight="700" text-anchor="start">Apache 2.0</text>
+<text x="218" y="168" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">open weights</text>
+<rect x="32" y="194" width="160" height="64" rx="8" fill="#e3ebf6"/>
+<text x="46" y="222" font-size="15" fill="#1f4e8c" font-weight="700" text-anchor="start">Image + video</text>
+<text x="46" y="244" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">native input</text>
+<rect x="204" y="194" width="160" height="64" rx="8" fill="#e3ebf6"/>
+<text x="218" y="222" font-size="15" fill="#1f4e8c" font-weight="700" text-anchor="start">1M tokens</text>
+<text x="218" y="244" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">context window</text>
+<text x="32" y="300" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="start">Reasoning effort: low → xhigh</text>
+<text x="400" y="104" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">Memory, INT4 weights + 1M-token context</text>
+<rect x="400" y="122" width="340.0" height="30" rx="4" fill="#ffffff" stroke="#cfcac0" stroke-width="1"/>
+<rect x="400" y="122" width="313.0833333333333" height="30" rx="4" fill="#1f4e8c"/>
+<text x="412" y="142" font-size="13" fill="#fff" font-weight="700" text-anchor="start">≈22.1 GiB</text>
+<path d="M740.0,114 L740.0,160" stroke="#b5602b" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="740.0" y="178" font-size="12.5" fill="#b5602b" font-weight="700" text-anchor="end">24 GiB GPU</text>
+<text x="400" y="198" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">plus ~2.5–3.5 GiB runtime buffers (per Meta)</text>
+<text x="400" y="238" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">Decode speed (batch 1, short input)</text>
+<text x="470" y="271" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="end">RTX 5090</text>
+<rect x="480" y="254" width="220.0" height="24" rx="3" fill="#1f4e8c"/>
+<text x="708.0" y="271" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">≈259 tok/s</text>
+<text x="470" y="309" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="end">M5 Max</text>
+<rect x="480" y="292" width="47.56756756756757" height="24" rx="3" fill="#7f9cc6"/>
+<text x="535.5675675675676" y="309" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">≈56 tok/s</text>
+<text x="400" y="352" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">Avg. quantization loss: INT4 2.0%, NVFP4 1.3%</text>
+<text x="32" y="422" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">Schematic drawn for this site; data from Meta&#x27;s blog (vendor-reported)</text>
+</svg>

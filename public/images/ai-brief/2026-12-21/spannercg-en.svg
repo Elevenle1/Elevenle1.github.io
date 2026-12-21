@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>SpannerCG: a code map for AI coding agents</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">SpannerCG: a code map for AI coding agents</text>
+<text x="32" y="68" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">Open-sourced by Google on Dec 19: repos indexed as a queryable graph</text>
+<rect x="32" y="96" width="350" height="250" rx="10" fill="#ffffff" stroke="#cfcac0" stroke-width="1"/>
+<text x="50" y="122" font-size="14" fill="#b5602b" font-weight="700" text-anchor="start">Before: agent hunts through files</text>
+<rect x="50" y="136" width="314" height="24" rx="4" fill="#f7e9df"/>
+<text x="60" y="153" font-size="12.5" fill="#1c1e21" font-family="ui-monospace,Menlo,Consolas,monospace">grep -r &quot;init_camera&quot; .</text>
+<rect x="50" y="166" width="314" height="24" rx="4" fill="#f7e9df"/>
+<text x="60" y="183" font-size="12.5" fill="#1c1e21" font-family="ui-monospace,Menlo,Consolas,monospace">find . -name &quot;*.py&quot;</text>
+<rect x="50" y="196" width="314" height="24" rx="4" fill="#f7e9df"/>
+<text x="60" y="213" font-size="12.5" fill="#1c1e21" font-family="ui-monospace,Menlo,Consolas,monospace">cat src/driver.py</text>
+<rect x="50" y="226" width="314" height="24" rx="4" fill="#f7e9df"/>
+<text x="60" y="243" font-size="12.5" fill="#1c1e21" font-family="ui-monospace,Menlo,Consolas,monospace">cat src/lens/model.py</text>
+<rect x="50" y="256" width="314" height="24" rx="4" fill="#f7e9df"/>
+<text x="60" y="273" font-size="12.5" fill="#1c1e21" font-family="ui-monospace,Menlo,Consolas,monospace">grep -r &quot;init_camera&quot; tests/</text>
+<rect x="50" y="286" width="314" height="24" rx="4" fill="#f7e9df"/>
+<text x="60" y="303" font-size="12.5" fill="#1c1e21" font-family="ui-monospace,Menlo,Consolas,monospace">…</text>
+<text x="50" y="334" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">40–60% of turns and tokens spent searching</text>
+<rect x="418" y="96" width="350" height="250" rx="10" fill="#ffffff" stroke="#cfcac0" stroke-width="1"/>
+<text x="436" y="122" font-size="14" fill="#1f4e8c" font-weight="700" text-anchor="start">With SpannerCG: query a code graph</text>
+<path d="M500,180 L650,160" stroke="#7f9cc6" stroke-width="1.5"/>
+<path d="M500,180 L520,260" stroke="#7f9cc6" stroke-width="1.5"/>
+<path d="M500,180 L680,250" stroke="#7f9cc6" stroke-width="1.5"/>
+<path d="M520,260 L680,250" stroke="#7f9cc6" stroke-width="1.5"/>
+<rect x="444" y="166" width="112" height="28" rx="14" fill="#1f4e8c"/>
+<text x="500" y="185" font-size="12.5" fill="#fff" font-weight="700" text-anchor="middle">init_camera</text>
+<rect x="594" y="146" width="112" height="28" rx="14" fill="#e3ebf6"/>
+<text x="650" y="165" font-size="12.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">driver.py</text>
+<rect x="464" y="246" width="112" height="28" rx="14" fill="#e3ebf6"/>
+<text x="520" y="265" font-size="12.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">lens/model.py</text>
+<rect x="624" y="236" width="112" height="28" rx="14" fill="#e3ebf6"/>
+<text x="680" y="255" font-size="12.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">tests</text>
+<text x="436" y="314" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">One query returns callers and impact</text>
+<text x="436" y="334" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">Plugs into Claude Code, Codex via MCP</text>
+<text x="32" y="378" font-size="14" fill="#2f7a55" font-weight="700" text-anchor="start">Google&#x27;s internal A/B tests: up to 50% fewer tokens, up to 65% fewer tool calls</text>
+<text x="32" y="422" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">Schematic drawn for this site; commands are illustrative; data from Google Cloud blog</text>
+</svg>
