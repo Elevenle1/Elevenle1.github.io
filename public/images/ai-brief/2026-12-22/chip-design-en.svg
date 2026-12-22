@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>AI designing analog circuits: passing checks isn&#x27;t the same as good</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">AI designing analog circuits: passing checks isn&#x27;t the same as good</text>
+<text x="32" y="68" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">Two new tests, both on the SKY130 process: MiniMax&#x27;s Chip First Exam and BeyondDRC</text>
+<text x="32" y="106" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">Chip First Exam: 50 transistor-level tasks</text>
+<text x="32" y="126" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">33 models · SPICE signoff · pass@1</text>
+<text x="32" y="161" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">GPT-6.2 Sol</text>
+<rect x="150" y="146" width="200" height="22" rx="3" fill="#ffffff" stroke="#cfcac0" stroke-width="1"/>
+<rect x="150" y="146" width="200.0" height="22" rx="3" fill="#1f4e8c"/>
+<text x="158" y="162" font-size="12.5" fill="#ffffff" font-weight="700" text-anchor="start">100.0%</text>
+<text x="32" y="195" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">Gemini-4-Neon</text>
+<rect x="150" y="180" width="200" height="22" rx="3" fill="#ffffff" stroke="#cfcac0" stroke-width="1"/>
+<rect x="150" y="180" width="197.4" height="22" rx="3" fill="#1f4e8c"/>
+<text x="158" y="196" font-size="12.5" fill="#ffffff" font-weight="700" text-anchor="start">98.7%</text>
+<text x="32" y="229" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">Claude Opus 5.5</text>
+<rect x="150" y="214" width="200" height="22" rx="3" fill="#ffffff" stroke="#cfcac0" stroke-width="1"/>
+<rect x="150" y="214" width="194.6" height="22" rx="3" fill="#1f4e8c"/>
+<text x="158" y="230" font-size="12.5" fill="#ffffff" font-weight="700" text-anchor="start">97.3%</text>
+<rect x="32" y="254" width="330" height="36" rx="6" fill="#f7e9df"/>
+<text x="46" y="277" font-size="13" fill="#b5602b" font-weight="700" text-anchor="start">Cost per task: Sol $0.83, Opus 5.5 $14.20</text>
+<path d="M392,96 L392,396" stroke="#cfcac0" stroke-width="1"/>
+<text x="420" y="106" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">BeyondDRC: layouts for 30 circuits</text>
+<rect x="420" y="120" width="348" height="52" rx="8" fill="#e2f1e8"/>
+<text x="436" y="142" font-size="13.5" fill="#2f7a55" font-weight="700" text-anchor="start">Standard checks (DRC/LVS/SPICE)</text>
+<text x="436" y="161" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">frontier models pass 86.7%-100%</text>
+<path d="M594,173 L594,186" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="420" y="188" width="348" height="52" rx="8" fill="#e3ebf6"/>
+<text x="436" y="210" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="start">Then 5 physical stress tests</text>
+<text x="436" y="229" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">e.g. electromigration, vias</text>
+<path d="M594,241 L594,254" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="420" y="256" width="348" height="52" rx="8" fill="#f7e9df"/>
+<text x="436" y="278" font-size="13.5" fill="#b5602b" font-weight="700" text-anchor="start">94.5% of passing layouts</text>
+<text x="436" y="297" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">still lose to human experts</text>
+<text x="420" y="340" font-size="12.5" fill="#2f7a55" font-weight="700" text-anchor="start">A short written layout guideline closed the gap</text>
+<text x="32" y="424" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">Schematic drawn for this site; data from chipfirstexam.ai and MindPattern&#x27;s BeyondDRC report</text>
+</svg>

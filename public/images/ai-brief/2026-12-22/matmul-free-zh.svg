@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>不用矩阵乘法的语言模型，跑在类脑芯片上</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">不用矩阵乘法的语言模型，跑在类脑芯片上</text>
+<text x="32" y="68" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">UC Santa Cruz 与 Intel，Nature Computational Science，12 月 16 日</text>
+<rect x="32" y="96" width="230" height="56" rx="8" fill="#e3ebf6"/>
+<text x="147" y="120" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">权重只取 -1、0、+1</text>
+<text x="147" y="139" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">乘法变成加减</text>
+<path d="M147,153 L147,168" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="32" y="170" width="230" height="56" rx="8" fill="#e3ebf6"/>
+<text x="147" y="194" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">注意力换成循环结构</text>
+<text x="147" y="213" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">MLGRU</text>
+<path d="M147,227 L147,242" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="32" y="244" width="230" height="56" rx="8" fill="#e3ebf6"/>
+<text x="147" y="268" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">剪掉约 90% 连接</text>
+<text x="147" y="287" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">跑在 Intel Loihi 2</text>
+<text x="300" y="104" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">370M 级模型 vs Jetson Orin Nano 上的小型 Transformer</text>
+<text x="300" y="134" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">每个输出 token 的能耗</text>
+<rect x="300" y="144" width="460.0" height="22" rx="3" fill="#c9ccd1"/>
+<text x="306" y="160" font-size="12" fill="#1c1e21" font-weight="700" text-anchor="start">GPU 基线 = 28</text>
+<rect x="300" y="174" width="16.428571428571427" height="22" rx="3" fill="#2f7a55"/>
+<text x="324.42857142857144" y="190" font-size="12" fill="#2f7a55" font-weight="700" text-anchor="start">Loihi 2 = 1（约 25.1 mJ）</text>
+<text x="300" y="222" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">生成速度</text>
+<rect x="300" y="232" width="92.0" height="22" rx="3" fill="#c9ccd1"/>
+<text x="400" y="248" font-size="12" fill="#6b6f76" font-weight="700" text-anchor="start">GPU 基线 = 1</text>
+<rect x="300" y="262" width="460" height="22" rx="3" fill="#2f7a55"/>
+<text x="308" y="278" font-size="12" fill="#ffffff" font-weight="700" text-anchor="start">Loihi 2 ≈ 5 倍（约 99.7 token/s）</text>
+<rect x="300" y="308" width="6" height="6" rx="1" fill="#b5602b"/>
+<text x="314" y="316" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">约 2.5 W 只算芯片，不含主机</text>
+<rect x="300" y="332" width="6" height="6" rx="1" fill="#b5602b"/>
+<text x="314" y="340" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">长输入时优势会反转</text>
+<rect x="300" y="356" width="6" height="6" rx="1" fill="#b5602b"/>
+<text x="314" y="364" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">精度（2.7B）：49.9% vs 50.7%</text>
+<text x="32" y="424" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；数据来自 New Space Economy 对该论文的解读</text>
+</svg>
