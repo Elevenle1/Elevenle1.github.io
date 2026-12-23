@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>GPT-Ada: an engineering-and-science model for a few partners</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="420" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">GPT-Ada: an engineering-and-science model for a few partners</text>
+<text x="32" y="68" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">First model in OpenAI's Voyager program, announced Dec 21; all figures self-reported by OpenAI</text>
+<text x="32" y="406" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">Schematic drawn for this site; data from OpenAI's Voyager and GPT-Ada physics pages</text>
+<text x="32" y="104" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">64-bit RISC-V core design: throughput</text>
+<text x="32" y="124" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">(avg. of passing designs; reference core = 1×)</text>
+<text x="32" y="157" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">GPT-Ada</text>
+<rect x="150" y="140" width="240.0" height="24" rx="3" fill="#1f4e8c"/>
+<text x="398.0" y="157" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">5.0×</text>
+<text x="32" y="195" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">GPT-6.3 Astra</text>
+<rect x="150" y="178" width="100.80000000000001" height="24" rx="3" fill="#9aa3ad"/>
+<text x="258.8" y="195" font-size="13" fill="#6b6f76" font-weight="700" text-anchor="start">2.1×</text>
+<text x="32" y="233" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">GPT-6.2 Astra</text>
+<rect x="150" y="216" width="76.8" height="24" rx="3" fill="#9aa3ad"/>
+<text x="234.8" y="233" font-size="13" fill="#6b6f76" font-weight="700" text-anchor="start">1.6×</text>
+<text x="32" y="276" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">At max reasoning effort, 90% of designs met all three criteria</text>
+<rect x="470" y="92" width="298" height="76" rx="8" fill="#e3ebf6"/>
+<text x="486" y="114" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="start">Physics: two preprints</text>
+<text x="486" y="134" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">Accelerating universe in M-theory</text>
+<text x="486" y="152" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">Chiral lattice gauge theory proof</text>
+<rect x="470" y="180" width="298" height="76" rx="8" fill="#e2f1e8"/>
+<text x="486" y="202" font-size="13.5" fill="#2f7a55" font-weight="700" text-anchor="start">Engineering trials (candidate model)</text>
+<text x="486" y="222" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">Mazda CX-5 simulated drag −9.3%</text>
+<text x="486" y="240" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">Forecast error −14.5% on 824 questions</text>
+<rect x="470" y="268" width="298" height="76" rx="8" fill="#f7e9df"/>
+<text x="486" y="290" font-size="13.5" fill="#b5602b" font-weight="700" text-anchor="start">Risk levels (Preparedness Framework)</text>
+<text x="486" y="310" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">Cybersecurity: Critical (top level)</text>
+<text x="486" y="328" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">Bio/chem, AI self-improvement: High</text>
+<rect x="32" y="300" width="404" height="64" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="48" y="324" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">Access: a small group of companies and labs,</text>
+<text x="48" y="344" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">granted by use case; no public pricing yet</text>
+</svg>

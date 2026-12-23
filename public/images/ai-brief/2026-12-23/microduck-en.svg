@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" height="430" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>Commanding a robot duck in plain words: sim first, brain on a Jetson</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="430" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">Commanding a robot duck in plain words: sim first, brain on a Jetson</text>
+<text x="32" y="68" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">NVIDIA tutorial on Hugging Face, Dec 21; Pollen Robotics' Microduck</text>
+<text x="32" y="416" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">Schematic drawn for this site; data from NVIDIA's Hugging Face blog</text>
+<rect x="32" y="96" width="180" height="70" rx="8" fill="#f7e9df"/>
+<text x="122" y="120" font-size="13.5" fill="#b5602b" font-weight="700" text-anchor="middle">You type a command</text>
+<text x="122" y="142" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">"Walk to the blue ball"</text>
+<path d="M122,168 L122,196" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="32" y="198" width="440" height="190" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="48" y="222" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">Jetson Orin Nano Super (all runs locally)</text>
+<rect x="48" y="234" width="200" height="66" rx="8" fill="#e3ebf6"/>
+<text x="148.0" y="256" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">Nemotron 3.5 Bolt</text>
+<text x="148.0" y="276" font-size="12" fill="#1c1e21" font-weight="400" text-anchor="middle">~2 GB quantized · tools, replies</text>
+<rect x="256" y="234" width="200" height="66" rx="8" fill="#e3ebf6"/>
+<text x="356.0" y="256" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">Cosmos 3 Edge (4B)</text>
+<text x="356.0" y="276" font-size="12" fill="#1c1e21" font-weight="400" text-anchor="middle">reads camera, finds objects</text>
+<rect x="48" y="310" width="200" height="66" rx="8" fill="#e2f1e8"/>
+<text x="148.0" y="332" font-size="13.5" fill="#2f7a55" font-weight="700" text-anchor="middle">Motion policies</text>
+<text x="148.0" y="352" font-size="12" fill="#1c1e21" font-weight="400" text-anchor="middle">Isaac Lab: walk, sit, roll</text>
+<rect x="256" y="310" width="200" height="66" rx="8" fill="#e2f1e8"/>
+<text x="356.0" y="332" font-size="13.5" fill="#2f7a55" font-weight="700" text-anchor="middle">Pollen controller</text>
+<text x="356.0" y="352" font-size="12" fill="#1c1e21" font-weight="400" text-anchor="middle">one robot API</text>
+<rect x="540" y="198" width="228" height="190" rx="8" fill="#e3ebf6"/>
+<text x="654" y="222" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">GPU workstation</text>
+<text x="654" y="244" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">Isaac Sim 6.2 + Newton physics</text>
+<text x="566" y="272" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">· joints, foot contact</text>
+<text x="566" y="294" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">· virtual head camera</text>
+<text x="566" y="316" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">· 8×8 time-of-flight</text>
+<text x="566" y="338" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">· IMU readings</text>
+<path d="M474,276 L536,276" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M538,312 L476,312" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="505" y="268" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="middle">targets</text>
+<text x="505" y="330" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">sensors</text>
+<rect x="540" y="96" width="228" height="70" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="654" y="120" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="middle">Same interface</text>
+<text x="654" y="142" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">real duck in the next post</text>
+<path d="M654,196 L654,170" fill="none" stroke="#6b6f76" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#a)"/>
+</svg>

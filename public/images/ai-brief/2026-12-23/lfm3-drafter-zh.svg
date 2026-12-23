@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>小模型先猜、大模型验收：手机上快 4.5 倍</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="420" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">小模型先猜、大模型验收：手机上快 4.5 倍</text>
+<text x="32" y="68" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">Liquid AI 的 LFM3 DFlash2 草稿模型，12 月 21 日；批大小 1、4-bit 目标模型</text>
+<text x="32" y="406" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；数据来自 Liquid AI 的 Hugging Face 博客</text>
+<rect x="32" y="96" width="300" height="62" rx="8" fill="#f7e9df"/>
+<text x="182.0" y="118" font-size="13.5" fill="#b5602b" font-weight="700" text-anchor="middle">草稿模型（3.388 亿参数）</text>
+<text x="182.0" y="138" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">一次猜出 15 个 token，排成候选树</text>
+<path d="M182,160 L182,186" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="32" y="188" width="300" height="62" rx="8" fill="#e3ebf6"/>
+<text x="182.0" y="210" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">目标模型 LFM3（1.7B）</text>
+<text x="182.0" y="230" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">一次前向就验完整棵树</text>
+<path d="M182,252 L182,278" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="32" y="280" width="300" height="62" rx="8" fill="#e2f1e8"/>
+<text x="182.0" y="302" font-size="13.5" fill="#2f7a55" font-weight="700" text-anchor="middle">保留到第一处分歧为止</text>
+<text x="182.0" y="322" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">平均每次验收约 5 个 token</text>
+<text x="32" y="368" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">输出分布与只用大模型相同，草稿只影响速度</text>
+<text x="372" y="104" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">LFM3-1.7B 生成速度（token/s）</text>
+<text x="372" y="142" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">Apple M5 Max</text>
+<text x="372" y="168" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">原来</text>
+<rect x="430" y="154" width="85.73540280857354" height="20" rx="3" fill="#c9ccd1"/>
+<text x="521.7354028085736" y="169" font-size="12.5" fill="#6b6f76" font-weight="700" text-anchor="start">400</text>
+<text x="372" y="196" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">现在</text>
+<rect x="430" y="182" width="290" height="20" rx="3" fill="#2f7a55"/>
+<text x="436" y="197" font-size="12.5" fill="#ffffff" font-weight="700" text-anchor="start">1353（3.4×）</text>
+<text x="372" y="238" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">Galaxy S26 Ultra（NPU）</text>
+<text x="372" y="264" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">原来</text>
+<rect x="430" y="250" width="65.1685393258427" height="20" rx="3" fill="#c9ccd1"/>
+<text x="501.1685393258427" y="265" font-size="12.5" fill="#6b6f76" font-weight="700" text-anchor="start">40</text>
+<text x="372" y="292" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">现在</text>
+<rect x="430" y="278" width="290" height="20" rx="3" fill="#2f7a55"/>
+<text x="436" y="293" font-size="12.5" fill="#ffffff" font-weight="700" text-anchor="start">178（4.5×）</text>
+<text x="372" y="330" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">两组条形各按自己的最大值缩放</text>
+<text x="372" y="352" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">视觉版 LFM3-VL-2B：3.0×（Mac）、3.8×（手机）</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>给 AI 智能体用的命令行，该怎么设计？</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="420" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">给 AI 智能体用的命令行，该怎么设计？</text>
+<text x="32" y="68" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">LangChain 重做 LangSmith CLI 的经验，12 月 17 日</text>
+<text x="32" y="406" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；数据来自 LangChain 博客 Building a CLI for coding agents</text>
+<text x="32" y="104" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">智能体需要的五件事</text>
+<rect x="32" y="118" width="400" height="46" rx="8" fill="#e3ebf6"/>
+<text x="52" y="138" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="start">1</text>
+<text x="72" y="138" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">知道错在哪、下一步做什么</text>
+<text x="72" y="156" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">报错里直接写修复命令</text>
+<rect x="32" y="172" width="400" height="46" rx="8" fill="#e3ebf6"/>
+<text x="52" y="192" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="start">2</text>
+<text x="72" y="192" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">重试不会搞坏东西</text>
+<text x="72" y="210" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">--if-not-exists，删除要 --yes</text>
+<rect x="32" y="226" width="400" height="46" rx="8" fill="#e3ebf6"/>
+<text x="52" y="246" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="start">3</text>
+<text x="72" y="246" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">能猜中接口，不用摸索</text>
+<text x="72" y="264" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">统一分页、--format json</text>
+<rect x="32" y="280" width="400" height="46" rx="8" fill="#e3ebf6"/>
+<text x="52" y="300" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="start">4</text>
+<text x="72" y="300" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">常见任务一次调用完成</text>
+<text x="72" y="318" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">investigate / replay / verify</text>
+<rect x="32" y="334" width="400" height="46" rx="8" fill="#e3ebf6"/>
+<text x="52" y="354" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="start">5</text>
+<text x="72" y="354" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">产品每个角落都够得着</text>
+<text x="72" y="372" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">langsmith api 兜底</text>
+<text x="468" y="104" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">实测 token 用量（对比只用通用 api 命令）</text>
+<rect x="468" y="124" width="300" height="78" rx="8" fill="#e2f1e8"/>
+<text x="618" y="156" font-size="14" fill="#2f7a55" font-weight="700" text-anchor="middle">调试与分析：少用 30–78%</text>
+<text x="618" y="180" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">专用命令把多步合成一步</text>
+<rect x="468" y="214" width="300" height="78" rx="8" fill="#f7e9df"/>
+<text x="618" y="246" font-size="14" fill="#b5602b" font-weight="700" text-anchor="middle">部分设置任务：最多多用 9 倍</text>
+<text x="618" y="270" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">例：创建标注队列</text>
+<rect x="468" y="304" width="300" height="82" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="484" y="328" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">为什么调用次数这么要紧？</text>
+<text x="484" y="350" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">输入 token 大致随调用次数的平方增长，</text>
+<text x="484" y="370" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">任务越长，每多一次调用越贵</text>
+</svg>

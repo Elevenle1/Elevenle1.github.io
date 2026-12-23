@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" height="430" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>一句话指挥机器鸭：先在仿真里，大脑跑在 Jetson 上</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="430" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">一句话指挥机器鸭：先在仿真里，大脑跑在 Jetson 上</text>
+<text x="32" y="68" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">NVIDIA 在 Hugging Face 的教程，12 月 21 日；Pollen Robotics 的 Microduck</text>
+<text x="32" y="416" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；数据来自 NVIDIA 的 Hugging Face 博客</text>
+<rect x="32" y="96" width="180" height="70" rx="8" fill="#f7e9df"/>
+<text x="122" y="120" font-size="13.5" fill="#b5602b" font-weight="700" text-anchor="middle">你输入一句话</text>
+<text x="122" y="142" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">「走到蓝色球那里」</text>
+<path d="M122,168 L122,196" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="32" y="198" width="440" height="190" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="48" y="222" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">Jetson Orin Nano Super（全部本地运行）</text>
+<rect x="48" y="234" width="200" height="66" rx="8" fill="#e3ebf6"/>
+<text x="148.0" y="256" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">Nemotron 3.5 Bolt</text>
+<text x="148.0" y="276" font-size="12" fill="#1c1e21" font-weight="400" text-anchor="middle">约 2 GB 量化 · 选工具、回话</text>
+<rect x="256" y="234" width="200" height="66" rx="8" fill="#e3ebf6"/>
+<text x="356.0" y="256" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">Cosmos 3 Edge (4B)</text>
+<text x="356.0" y="276" font-size="12" fill="#1c1e21" font-weight="400" text-anchor="middle">看摄像头画面、认物体</text>
+<rect x="48" y="310" width="200" height="66" rx="8" fill="#e2f1e8"/>
+<text x="148.0" y="332" font-size="13.5" fill="#2f7a55" font-weight="700" text-anchor="middle">运动策略</text>
+<text x="148.0" y="352" font-size="12" fill="#1c1e21" font-weight="400" text-anchor="middle">Isaac Lab 训练：走、坐、打滚</text>
+<rect x="256" y="310" width="200" height="66" rx="8" fill="#e2f1e8"/>
+<text x="356.0" y="332" font-size="13.5" fill="#2f7a55" font-weight="700" text-anchor="middle">Pollen 控制服务</text>
+<text x="356.0" y="352" font-size="12" fill="#1c1e21" font-weight="400" text-anchor="middle">统一的机器人接口</text>
+<rect x="540" y="198" width="228" height="190" rx="8" fill="#e3ebf6"/>
+<text x="654" y="222" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">GPU 工作站</text>
+<text x="654" y="244" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">Isaac Sim 6.2 + Newton 物理</text>
+<text x="566" y="272" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">· 关节与脚底接触</text>
+<text x="566" y="294" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">· 虚拟头部摄像头</text>
+<text x="566" y="316" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">· 8×8 飞行时间传感器</text>
+<text x="566" y="338" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">· IMU 惯性数据</text>
+<path d="M474,276 L536,276" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M538,312 L476,312" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="505" y="268" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">关节目标</text>
+<text x="505" y="330" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">传感数据</text>
+<rect x="540" y="96" width="228" height="70" rx="8" fill="#ffffff" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="654" y="120" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="middle">同一套接口</text>
+<text x="654" y="142" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">下一篇换成真机鸭</text>
+<path d="M654,196 L654,170" fill="none" stroke="#6b6f76" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#a)"/>
+</svg>
