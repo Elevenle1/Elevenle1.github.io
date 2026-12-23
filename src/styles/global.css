@@ -10,16 +10,21 @@
   --text: #1c1e21;
   --text-muted: #6b6f76;
   --border: #e3e0d9;
+  --border-strong: #c9c5bb;
   --accent: #1f4e8c;
   --accent-hover: #163a6b;
 
   --font-serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Noto Serif SC',
-    'Songti SC', 'STSong', serif;
+    'Source Han Serif SC', 'Songti SC', 'STSong', serif;
   --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'PingFang SC',
     'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
   --font-mono: ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
 
-  --content-width: 46rem;
+  /* 版面：左边窄栏（日期、小标题、目录）+ 右边正文栏，全站统一 */
+  --content-width: 64rem;
+  --margin-col: 13rem;
+  --col-gap: 3rem;
+  --measure: 43rem; /* 正文一行的最大宽度，太长不好读 */
 
   color-scheme: light;
 }
@@ -30,6 +35,7 @@
   --text: #e6e4df;
   --text-muted: #9a9fa8;
   --border: #2a2e36;
+  --border-strong: #444a55;
   --accent: #8db2f0;
   --accent-hover: #b5cdf7;
 
@@ -46,14 +52,51 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
+/* 用脚本隐藏的元素（hidden 属性）优先级高于布局样式 */
+[hidden] {
+  display: none !important;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 25%, transparent);
+}
+
+/* 键盘操作（Tab）时清楚地标出当前焦点 */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* 站内换页时淡入淡出，点目录时平滑滚动；系统设置了减少动效则不启用 */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 0.16s;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  a,
+  button {
+    transition: color 0.12s ease, background-color 0.12s ease, border-color 0.12s ease;
+  }
+}
+
 body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
   margin: 0;
   background: var(--bg);
   color: var(--text);
   font-family: var(--font-sans);
   font-size: 1.0625rem;
   line-height: 1.7;
-  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 h1,
@@ -67,8 +110,10 @@ h4 {
 }
 
 h1 {
-  font-size: 2rem;
+  font-size: clamp(1.9rem, 1.5rem + 1.6vw, 2.6rem);
+  line-height: 1.25;
   margin-top: 0;
+  text-wrap: balance;
 }
 
 h2 {
@@ -109,7 +154,7 @@ img {
   height: auto;
 }
 
-/* 页面主体：单栏居中，适合阅读 */
+/* 页面主体：居中的版心 */
 .container {
   max-width: var(--content-width);
   margin: 0 auto;
@@ -117,9 +162,35 @@ img {
 }
 
 main.container {
-  padding-top: 2.5rem;
-  padding-bottom: 4rem;
-  min-height: 60vh;
+  flex: 1 0 auto;
+  width: 100%;
+  padding-top: clamp(2rem, 5vw, 3.75rem);
+  padding-bottom: 5rem;
+}
+
+/* 栏目页的页头 */
+.page-head {
+  margin-bottom: 2.5rem;
+}
+.page-head h1 {
+  margin-bottom: 0.4rem;
+}
+.page-head p {
+  margin: 0;
+  max-width: var(--measure);
+  color: var(--text-muted);
+  text-wrap: pretty;
+}
+
+/* 一行两栏：宽屏时左窄右宽，窄屏时上下排 */
+.row {
+  display: grid;
+  gap: 0.4rem var(--col-gap);
+}
+@media (min-width: 760px) {
+  .row {
+    grid-template-columns: var(--margin-col) minmax(0, var(--measure));
+  }
 }
 
 .muted {
@@ -127,6 +198,9 @@ main.container {
 }
 
 /* ---------- 文章正文（Markdown 渲染出来的内容） ---------- */
+.prose {
+  overflow-wrap: anywhere; /* 很长的代码、网址自动折行，不撑破手机屏幕 */
+}
 .prose h2 {
   margin-top: 2.25rem;
   padding-bottom: 0.3rem;
@@ -222,20 +296,31 @@ main.container {
   border: 1px solid var(--border);
   border-radius: 8px;
 }
+.prose figure > a.zoomable {
+  display: block;
+  cursor: zoom-in;
+}
 .prose figcaption {
   margin-top: 0.55rem;
   font-size: 0.85rem;
   line-height: 1.6;
   color: var(--text-muted);
 }
-/* 手机上示意图太窄、字太小：允许左右滑动查看（点图片可打开原图） */
+/* 手机上示意图太窄、字太小：保持看得清的宽度，左右滑动查看（点图片可放大）。
+   图一直铺到屏幕边缘，露出一截，看得出右边还有 */
 @media (max-width: 600px) {
-  .prose figure > a {
-    display: block;
+  .prose figure > a,
+  .prose figure > a.zoomable {
+    display: flex;
+    margin-inline: -1.25rem;
+    padding-inline: 1.25rem;
     overflow-x: auto;
+    scrollbar-width: none;
   }
   .prose figure img {
-    min-width: 560px;
+    flex: none;
+    width: 560px;
+    max-width: none;
   }
 }
 /* 深色模式下把浅底示意图压暗一点，不刺眼 */

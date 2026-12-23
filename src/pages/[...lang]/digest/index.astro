@@ -1,7 +1,7 @@
 ---
-// 资讯区入口：两个栏目各显示最新 5 篇
+// 资讯区入口：两个栏目各显示最新几期
 import BaseLayout from '../../../layouts/BaseLayout.astro';
-import PostList from '../../../components/PostList.astro';
+import DigestList from '../../../components/DigestList.astro';
 import { getPosts } from '../../../lib/content';
 import { getLangStaticPaths, langFromParam, localizePath, useTranslations } from '../../../i18n/ui';
 
@@ -15,61 +15,69 @@ const sections = [
     title: t('digest.ai'),
     desc: t('digest.ai.desc'),
     basePath: '/digest/ai',
-    posts: (await getPosts('ai-brief', lang)).slice(0, 5),
+    posts: (await getPosts('ai-brief', lang)).slice(0, 4),
   },
   {
     title: t('digest.github'),
     desc: t('digest.github.desc'),
     basePath: '/digest/github',
-    posts: (await getPosts('github-picks', lang)).slice(0, 5),
+    posts: (await getPosts('github-picks', lang)).slice(0, 2),
   },
 ];
 ---
 
 <BaseLayout lang={lang} title={t('nav.digest')} description={t('digest.desc')}>
-  <h1>{t('nav.digest')}</h1>
-  <p class="muted">{t('digest.desc')}</p>
+  <header class="page-head">
+    <h1>{t('nav.digest')}</h1>
+    <p>{t('digest.desc')}</p>
+  </header>
 
   {
     sections.map((section) => (
       <section>
         <div class="section-head">
-          <h2>
-            <a href={localizePath(section.basePath, lang)}>{section.title}</a>
-          </h2>
+          <div>
+            <h2>
+              <a href={localizePath(section.basePath, lang)}>{section.title}</a>
+            </h2>
+            <p class="muted">{section.desc}</p>
+          </div>
           <a class="view-all" href={localizePath(section.basePath, lang)}>
-            {t('list.viewAll')} →
+            {t('list.viewAll')}
+            <span class="sr-only">{section.title}</span>
           </a>
         </div>
-        <p class="muted desc">{section.desc}</p>
-        <PostList posts={section.posts} lang={lang} basePath={section.basePath} />
+        <DigestList posts={section.posts} lang={lang} basePath={section.basePath} />
       </section>
     ))
   }
 </BaseLayout>
 
 <style>
-  section {
-    margin-top: 2.5rem;
+  section + section {
+    margin-top: 3.5rem;
   }
   .section-head {
     display: flex;
     align-items: baseline;
     justify-content: space-between;
     gap: 1rem;
+    margin-bottom: 1rem;
   }
   .section-head h2 {
     margin: 0;
+    font-size: 1.5rem;
   }
   .section-head h2 a {
     color: var(--text);
   }
-  .view-all {
-    font-size: 0.9rem;
-    white-space: nowrap;
+  .section-head h2 a:hover {
+    color: var(--accent);
   }
-  .desc {
-    margin: 0.25rem 0 1rem;
-    font-size: 0.95rem;
+  .section-head p {
+    margin: 0.15rem 0 0;
+  }
+  .view-all {
+    white-space: nowrap;
   }
 </style>

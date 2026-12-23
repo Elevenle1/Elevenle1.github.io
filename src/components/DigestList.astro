@@ -1,0 +1,180 @@
+---
+// 资讯列表：左边是日期，右边直接列出这一期的每条标题（点标题跳到那一条）。
+// 开源精选的标题是仓库名，光看名字不知道讲什么，所以多显示一段摘要。
+import Headlines from './Headlines.astro';
+import {
+  entrySlug,
+  formatDate,
+  formatDay,
+  formatMonth,
+  getHeadlines,
+  type Post,
+} from '../lib/content';
+import { localizePath, useTranslations, type Lang } from '../i18n/ui';
+
+interface Props {
+  posts: Post[];
+  lang: Lang;
+  basePath: string;
+  /** 完整列表页用：按月分组，并显示主题筛选按钮 */
+  archive?: boolean;
+}
+const { posts, lang, basePath, archive = false } = Astro.props;
+const t = useTranslations(lang);
+
+const items = await Promise.all(
+  posts.map(async (post) => ({
+    post,
+    href: localizePath(`${basePath}/${entrySlug(post.id)}`, lang),
+    headlines: await getHeadlines(post),
+  })),
+);
+
+// 按月分组（非 archive 时只有一组，不显示月份标题）
+const months: { label: string; items: typeof items }[] = [];
+for (const item of items) {
+  const label = archive ? formatMonth(item.post.data.date, lang) : '';
+  const last = months.at(-1);
+  if (last && last.label === label) last.items.push(item);
+  else months.push({ label, items: [item] });
+}
+
+// 筛选按钮只放出现过两次以上的标签，按次数从多到少，最多 8 个
+const counts = new Map<string, number>();
+for (const post of posts) for (const tag of post.data.tags) counts.set(tag, (counts.get(tag) ?? 0) + 1);
+const topics = [...counts]
+  .filter(([, n]) => n > 1)
+  .sort((a, b) => b[1] - a[1])
+  .slice(0, 8)
+  .map(([tag]) => tag);
+
+const showSummary = basePath === '/digest/github';
+---
+
+{posts.length === 0 && <p class="muted">{t('list.empty')}</p>}
+
+{
+  archive && topics.length > 1 && (
+    <div class="filter" role="group" aria-label={t('list.filter')} hidden>
+      <button type="button" data-topic="" aria-pressed="true">
+        {t('list.all')}
+      </button>
+      {topics.map((tag) => (
+        <button type="button" data-topic={tag} aria-pressed="false">
+          {tag}
+        </button>
+      ))}
+    </div>
+  )
+}
+
+{
+  months.map((month) => (
+    <section class="month" data-month>
+      {month.label && <h2>{month.label}</h2>}
+      <ul class="issues">
+        {month.items.map(({ post, href, headlines }) => (
+          <li class="issue row" data-tags={JSON.stringify(post.data.tags)}>
+            <a class="date" href={href}>
+              <time datetime={formatDate(post.data.date)}>{formatDay(post.data.date, lang)}</time>
+            </a>
+            <div>
+              {showSummary && post.data.summary && <p class="summary">{post.data.summary}</p>}
+              {headlines.length > 0 ? (
+                <Headlines href={href} headlines={headlines} inline={showSummary} />
+              ) : (
+                <a href={href}>{post.data.title}</a>
+              )}
+            </div>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))
+}
+
+<script>
+  // 主题筛选：点一个标签，只留下带这个标签的期数。选择写进网址（?topic=…），可以分享和后退。
+  const bar = document.querySelector<HTMLElement>('.filter');
+  if (bar) {
+    const buttons = [...bar.querySelectorAll('button')];
+
+    const apply = () => {
+      const wanted = new URLSearchParams(location.search).get('topic') ?? '';
+      const topic = buttons.some((b) => b.dataset.topic === wanted) ? wanted : '';
+      buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.topic === topic)));
+      document.querySelectorAll<HTMLElement>('[data-tags]').forEach((item) => {
+        item.hidden = topic !== '' && !JSON.parse(item.dataset.tags!).includes(topic);
+      });
+      document.querySelectorAll<HTMLElement>('[data-month]').forEach((month) => {
+        month.hidden = !month.querySelector('[data-tags]:not([hidden])');
+      });
+    };
+
+    bar.addEventListener('click', (event) => {
+      const button = (event.target as Element).closest('button');
+      if (!button) return;
+      const topic = button.dataset.topic;
+      history.replaceState(null, '', topic ? `?topic=${encodeURIComponent(topic)}` : location.pathname);
+      apply();
+    });
+
+    bar.hidden = false;
+    apply();
+  }
+</script>
+
+<style>
+  .filter:not([hidden]) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 2.5rem;
+  }
+  .filter button {
+    padding: 0.35rem 0.8rem;
+    border: 1px solid var(--border-strong);
+    border-radius: 6px;
+    background: none;
+    color: var(--text-muted);
+    font: inherit;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    cursor: pointer;
+  }
+  .filter button:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .filter button[aria-pressed='true'] {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: var(--bg);
+  }
+
+  .month + .month {
+    margin-top: 3rem;
+  }
+  .month h2 {
+    margin: 0 0 0.75rem;
+    font-size: 1.25rem;
+  }
+  .issues {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .issue {
+    padding: 1.25rem 0;
+    border-top: 1px solid var(--border);
+  }
+  .date {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .summary {
+    margin-bottom: 0.6rem;
+    text-wrap: pretty;
+  }
+</style>

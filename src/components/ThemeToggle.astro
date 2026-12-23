@@ -35,6 +35,11 @@ const { label } = Astro.props;
     const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
     root.dataset.theme = next;
     localStorage.setItem('theme', next);
+    // 手机浏览器顶栏的颜色跟页面底色保持一致
+    const background = getComputedStyle(root).getPropertyValue('--bg').trim();
+    document.querySelectorAll<HTMLMetaElement>('meta[name="theme-color"]').forEach((meta) => {
+      meta.content = background;
+    });
   });
 </script>
 
@@ -43,10 +48,10 @@ const { label } = Astro.props;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 2rem;
-    height: 2rem;
+    width: 2.5rem;
+    height: 2.5rem;
     padding: 0;
-    border: 1px solid var(--border);
+    border: 1px solid transparent;
     border-radius: 6px;
     background: transparent;
     color: var(--text-muted);

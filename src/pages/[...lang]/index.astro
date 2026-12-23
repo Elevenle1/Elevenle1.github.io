@@ -1,33 +1,36 @@
 ---
 // 首页。这个文件同时生成 / （英文）和 /zh/ （中文）两个页面。
+// 最新资讯和相机日志会在每次构建时自动取最新一篇，不用手动更新。
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getLangStaticPaths, langFromParam, localizePath } from '../../i18n/ui';
+import PeriscopeFigure from '../../components/PeriscopeFigure.astro';
+import Headlines from '../../components/Headlines.astro';
+import { entrySlug, formatDate, formatDay, getHeadlines, getPosts } from '../../lib/content';
+import { talks } from '../../lib/talks';
+import { getLangStaticPaths, githubUrl, langFromParam, localizePath, useTranslations } from '../../i18n/ui';
 
 export const getStaticPaths = getLangStaticPaths;
 
 const lang = langFromParam(Astro.params.lang);
+const t = useTranslations(lang);
 
 // 阶段 3 会和你一起把这里换成真实内容
 const content = {
   en: {
-    greeting: "Hi, I'm Your Name.",
+    headline: ['Printing lenses on the tip of an optical fiber'],
     intro:
-      'Graduate researcher working on femtosecond-laser 3D-printed micro-optics: periscope micro-lenses on fiber and FA end-faces, freeform surfaces, and CGH holographic elements on fiber tips. Aiming to become a full-stack systems engineer across optics, mechanics, electronics and computing.',
+      'I’m Elevenle1, a graduate researcher in femtosecond-laser 3D-printed micro-optics. I want to build whole systems, so I’m learning my way across optics, mechanics, electronics and computing.',
     interestsTitle: 'Research interests',
     interests: [
       'Two-photon polymerization (femtosecond laser 3D printing) of micro-optics',
-      'Fiber-tip and FA end-face periscope micro-lenses',
+      'Periscope micro-lenses on fiber and fiber-array end-faces',
       'Freeform optics and computer-generated holograms (CGH)',
-      'Optical simulation: Zemax, Lumerical FDTD, Matlab, Python',
+      'Optical simulation with Zemax, Lumerical FDTD, Matlab and Python',
     ],
-    updatesTitle: 'Recent updates',
-    updates: 'Coming soon — see the',
-    camera: 'camera build log',
   },
   zh: {
-    greeting: '你好，我是你的名字。',
+    headline: ['在光纤端面上', '打印透镜'], // 分成词组，换行只会发生在词组之间
     intro:
-      '研究生，方向是飞秒激光 3D 打印微光学：光纤端面 / FA 端面潜望式微透镜、自由曲面、CGH 与光纤端面全息器件。目标是成为"光、机、电、算"都懂的全栈系统工程师。',
+      '我是 Elevenle1，一名研究生，方向是飞秒激光 3D 打印微光学。我想做出完整的系统，所以正在把光、机、电、算一样样补齐。',
     interestsTitle: '研究方向',
     interests: [
       '飞秒激光双光子聚合 3D 打印微光学器件',
@@ -35,24 +38,176 @@ const content = {
       '自由曲面光学与计算全息（CGH）',
       '光学仿真：Zemax、Lumerical FDTD、Matlab、Python',
     ],
-    updatesTitle: '近期动态',
-    updates: '即将更新，先看看',
-    camera: '相机制作日志',
   },
 }[lang];
+
+const [brief] = await getPosts('ai-brief', lang);
+const [picks] = await getPosts('github-picks', lang);
+const [log] = await getPosts('camera-log', lang);
+const [talk] = talks;
+
+const digests = await Promise.all(
+  [
+    { post: brief, title: t('digest.ai'), path: '/digest/ai', isPicks: false },
+    { post: picks, title: t('digest.github'), path: '/digest/github', isPicks: true },
+  ]
+    .filter((d) => d.post)
+    .map(async (d) => ({
+      ...d,
+      href: localizePath(`${d.path}/${entrySlug(d.post.id)}`, lang),
+      headlines: await getHeadlines(d.post),
+    })),
+);
 ---
 
 <BaseLayout lang={lang}>
-  <h1>{content.greeting}</h1>
-  <p>{content.intro}</p>
+  <div class="hero">
+    <div>
+      <h1>{content.headline.map((part) => <>{part}<wbr /></>)}</h1>
+      <p>{content.intro}</p>
+      <p class="hero-links">
+        <a href={githubUrl} rel="me">GitHub</a>
+      </p>
+    </div>
+    <PeriscopeFigure lang={lang} />
+  </div>
 
-  <h2>{content.interestsTitle}</h2>
-  <ul>
-    {content.interests.map((item) => <li>{item}</li>)}
-  </ul>
+  <section class="row">
+    <h2>
+      <a href={localizePath('/research', lang)}>{content.interestsTitle}</a>
+    </h2>
+    <ul class="interests">
+      {content.interests.map((item) => <li>{item}</li>)}
+    </ul>
+  </section>
 
-  <h2>{content.updatesTitle}</h2>
-  <p class="muted">
-    {content.updates} <a href={localizePath('/camera', lang)}>{content.camera}</a>{lang === 'zh' ? '。' : '.'}
-  </p>
+  {
+    log && (
+      <section class="row">
+        <h2>
+          <a href={localizePath('/camera', lang)}>{t('nav.camera')}</a>
+        </h2>
+        <div>
+          <a class="item-title" href={localizePath(`/camera/${entrySlug(log.id)}`, lang)}>
+            {log.data.title}
+          </a>
+          <p>{log.data.summary}</p>
+        </div>
+      </section>
+    )
+  }
+
+  <section class="row">
+    <h2>
+      <a href={localizePath('/talks', lang)}>{t('nav.talks')}</a>
+    </h2>
+    <div>
+      <a class="item-title" href={talk.href}>{talk.title[lang]}</a>
+      {talk.lang !== lang && <span class="note">{t('talks.inChinese')}</span>}
+      <p>{talk.summary[lang]}</p>
+    </div>
+  </section>
+
+  {
+    digests.map((d) => (
+      <section class="row">
+        <div>
+          <h2>
+            <a href={localizePath(d.path, lang)}>{d.title}</a>
+          </h2>
+          <a class="date" href={d.href}>
+            <time datetime={formatDate(d.post.data.date)}>{formatDay(d.post.data.date, lang)}</time>
+          </a>
+        </div>
+        <div>
+          {d.isPicks && <p>{d.post.data.summary}</p>}
+          <Headlines href={d.href} headlines={d.headlines} inline={d.isPicks} />
+        </div>
+      </section>
+    ))
+  }
 </BaseLayout>
+
+<style>
+  .hero {
+    display: grid;
+    gap: 2.5rem 3.5rem;
+    margin-bottom: 4rem;
+  }
+  .hero p {
+    margin: 1.25rem 0 0;
+    max-width: 34rem;
+    font-size: 1.175rem;
+    text-wrap: pretty;
+  }
+  .hero .hero-links {
+    margin-top: 1rem;
+    font-size: 1rem;
+  }
+  .hero h1 {
+    font-size: clamp(2.1rem, 1.4rem + 3vw, 3.25rem);
+    line-height: 1.15;
+    text-wrap: balance;
+  }
+  .hero h1:lang(zh) {
+    line-height: 1.3;
+    word-break: keep-all;
+  }
+  @media (min-width: 860px) {
+    .hero {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 27rem);
+      align-items: center;
+    }
+  }
+
+  section {
+    padding: 1.75rem 0;
+    border-top: 1px solid var(--border);
+  }
+  section h2 {
+    margin: 0;
+    font-size: 1.25rem;
+    line-height: 1.4;
+  }
+  section h2 a {
+    color: var(--text);
+  }
+  /* 小箭头表示标题可以点进栏目；读屏软件不念它 */
+  section h2 a::after {
+    content: ' →' / '';
+    color: var(--text-muted);
+    font-family: var(--font-sans);
+    font-weight: 400;
+  }
+  section h2 a:hover,
+  section h2 a:hover::after {
+    color: var(--accent);
+  }
+  section p {
+    margin-bottom: 0.6rem;
+    text-wrap: pretty;
+  }
+  .date {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+  }
+  .interests {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .interests li + li {
+    margin-top: 0.45rem;
+  }
+  .note {
+    margin-left: 0.6rem;
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    white-space: nowrap;
+  }
+  .item-title {
+    display: inline-block;
+    margin-bottom: 0.25rem;
+    font-size: 1.125rem;
+  }
+</style>

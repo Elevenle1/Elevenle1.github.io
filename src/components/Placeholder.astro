@@ -13,8 +13,10 @@ const t = useTranslations(lang);
 ---
 
 <BaseLayout lang={lang} title={title}>
-  <h1>{title}</h1>
-  {intro && <p>{intro}</p>}
+  <header class="page-head">
+    <h1>{title}</h1>
+    {intro && <p>{intro}</p>}
+  </header>
   <p class="muted">{t('placeholder')}</p>
   <slot />
 </BaseLayout>

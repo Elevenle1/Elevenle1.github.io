@@ -1,0 +1,51 @@
+---
+// 一期资讯里的各条标题，每条都直接链接到文章里对应的位置。首页和资讯列表共用。
+interface Props {
+  /** 这一期文章的网址 */
+  href: string;
+  headlines: { slug: string; text: string }[];
+  /** 开源精选用：仓库名较短，横着排 */
+  inline?: boolean;
+}
+const { href, headlines, inline = false } = Astro.props;
+---
+
+<ul class:list={['headlines', { inline }]}>
+  {
+    headlines.map((h) => (
+      <li>
+        <a href={`${href}#${h.slug}`}>{h.text}</a>
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  .headlines {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  li + li {
+    margin-top: 0.45rem;
+  }
+  a {
+    color: var(--text);
+    text-wrap: pretty;
+  }
+  a:hover {
+    color: var(--accent);
+  }
+  .inline {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+    font-size: 0.95rem;
+  }
+  .inline li + li {
+    margin-top: 0;
+  }
+  .inline a {
+    color: var(--accent);
+  }
+</style>

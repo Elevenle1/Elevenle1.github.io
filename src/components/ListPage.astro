@@ -1,9 +1,11 @@
 ---
-// 一个完整的"栏目列表页"：标题 + 简介 + 文章列表。
+// 一个完整的"栏目列表页"：标题 + 简介 + 列表。
+// digest 为 true 时用资讯列表（显示每期标题、可按主题筛选），否则用普通文章列表。
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostList from './PostList.astro';
-import type { Post } from '../lib/content';
-import type { Lang } from '../i18n/ui';
+import DigestList from './DigestList.astro';
+import { entrySlug, type Post } from '../lib/content';
+import { localizePath, type Lang } from '../i18n/ui';
 
 interface Props {
   lang: Lang;
@@ -12,18 +14,29 @@ interface Props {
   posts: Post[];
   basePath: string;
   showDate?: boolean;
+  digest?: boolean;
 }
-const { lang, title, intro, posts, basePath, showDate } = Astro.props;
+const { lang, title, intro, posts, basePath, showDate = true, digest = false } = Astro.props;
+
+const items = posts.map((post) => ({
+  href: localizePath(`${basePath}/${entrySlug(post.id)}`, lang),
+  title: post.data.title,
+  summary: post.data.summary,
+  tags: post.data.tags,
+  date: showDate ? post.data.date : undefined,
+}));
 ---
 
 <BaseLayout lang={lang} title={title} description={intro}>
-  <h1>{title}</h1>
-  {intro && <p class="muted intro">{intro}</p>}
-  <PostList posts={posts} lang={lang} basePath={basePath} showDate={showDate} />
-</BaseLayout>
-
-<style>
-  .intro {
-    margin-bottom: 2rem;
+  <header class="page-head">
+    <h1>{title}</h1>
+    {intro && <p>{intro}</p>}
+  </header>
+  {
+    digest ? (
+      <DigestList posts={posts} lang={lang} basePath={basePath} archive />
+    ) : (
+      <PostList items={items} lang={lang} />
+    )
   }
-</style>
+</BaseLayout>

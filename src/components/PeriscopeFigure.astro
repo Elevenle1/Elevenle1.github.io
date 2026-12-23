@@ -1,0 +1,195 @@
+---
+// 首页主视觉：可以交互的潜望式微透镜光路图（计算在 src/lib/periscope.ts）。
+// 不开 JavaScript 时就是一张静态图；开了以后可以拖焦点、切换面型。
+import { geo, trace } from '../lib/periscope';
+import { useTranslations, type Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+const initial = trace(geo.focus.initial, 'freeform');
+---
+
+<figure class="optic" id="optic">
+  <svg viewBox="0 -10 400 330" role="img" aria-label={t('optic.alt')}>
+    <rect class="cladding" x="0" y="230" width="130" height="80"></rect>
+    <rect class="core" x="0" y="266" width="130" height="8"></rect>
+    <path class="body" data-body d={initial.body}></path>
+    <path class="mirror" data-mirror d={initial.mirror}></path>
+    <g class="rays">
+      {initial.rays.map((d) => <path data-ray d={d} pathLength="1" />)}
+    </g>
+    <g class="focus" data-focus transform={`translate(${initial.focus.join(' ')})`}>
+      <path d="M-34 0H-10M10 0H34"></path>
+      <text x="42" y="4">{t('optic.focus')}</text>
+    </g>
+    <text x="10" y="222">{t('optic.fiber')}</text>
+    <text x="272" y="284">{t('optic.mirror')}</text>
+    <text x="288" y="204">{t('optic.surface')}</text>
+  </svg>
+
+  <div class="controls" hidden>
+    <fieldset>
+      <legend class="sr-only">{t('optic.surface')}</legend>
+      <label><input type="radio" name="surface" value="freeform" checked /><span>{t('optic.freeform')}</span></label>
+      <label><input type="radio" name="surface" value="sphere" /><span>{t('optic.sphere')}</span></label>
+    </fieldset>
+    <label class="slider">
+      <span>{t('optic.distance')}</span>
+      <input type="range" min={geo.focus.min} max={geo.focus.max} value={geo.focus.initial} />
+    </label>
+  </div>
+
+  <figcaption>{t('optic.caption')}</figcaption>
+</figure>
+
+<script>
+  import { trace, type Surface } from '../lib/periscope';
+
+  const root = document.getElementById('optic');
+  if (root) {
+    const controls = root.querySelector<HTMLElement>('.controls')!;
+    const range = root.querySelector<HTMLInputElement>('input[type="range"]')!;
+    const radios = root.querySelectorAll<HTMLInputElement>('input[type="radio"]');
+    const rays = root.querySelectorAll('[data-ray]');
+
+    const draw = () => {
+      const surface = [...radios].find((r) => r.checked)!.value as Surface;
+      const result = trace(Number(range.value), surface, rays.length);
+      rays.forEach((ray, i) => ray.setAttribute('d', result.rays[i]));
+      root.querySelector('[data-body]')!.setAttribute('d', result.body);
+      root.querySelector('[data-mirror]')!.setAttribute('d', result.mirror);
+      root.querySelector('[data-focus]')!.setAttribute('transform', `translate(${result.focus.join(' ')})`);
+    };
+
+    range.addEventListener('input', draw);
+    radios.forEach((r) => r.addEventListener('change', draw));
+    controls.hidden = false;
+    draw(); // 浏览器后退时会恢复滑块位置，这里让图与它保持一致
+  }
+</script>
+
+<style>
+  .optic {
+    margin: 0;
+  }
+  svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  text {
+    font-family: var(--font-sans);
+    font-size: 12.5px;
+    fill: var(--text-muted);
+  }
+  .cladding {
+    fill: var(--bg-soft);
+    stroke: var(--border-strong);
+  }
+  .core {
+    fill: color-mix(in srgb, var(--accent) 30%, var(--bg-soft));
+  }
+  .body {
+    fill: color-mix(in srgb, var(--accent) 9%, var(--bg));
+    stroke: var(--accent);
+    stroke-width: 1.25;
+    stroke-linejoin: round;
+  }
+  .mirror {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 3;
+    stroke-linecap: round;
+  }
+  .rays path {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 1;
+    opacity: 0.75;
+  }
+  .focus path {
+    stroke: var(--text-muted);
+    stroke-width: 1;
+  }
+
+  .controls:not([hidden]) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1.5rem;
+    margin-top: 0.75rem;
+    font-size: 0.9rem;
+  }
+  fieldset {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    border: 1px solid var(--border-strong);
+    border-radius: 6px;
+  }
+  fieldset label {
+    position: relative;
+    cursor: pointer;
+  }
+  fieldset input {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+  }
+  fieldset span {
+    display: block;
+    padding: 0.4rem 0.8rem;
+    border-radius: 5px;
+    color: var(--text-muted);
+  }
+  fieldset input:checked + span {
+    background: var(--accent);
+    color: var(--bg);
+  }
+  fieldset input:focus-visible + span {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  .slider {
+    display: flex;
+    flex: 1 1 12rem;
+    align-items: center;
+    gap: 0.75rem;
+    color: var(--text-muted);
+    white-space: nowrap;
+  }
+  .slider input {
+    flex: 1;
+    min-width: 6rem;
+    height: 2rem;
+    accent-color: var(--accent);
+    cursor: pointer;
+  }
+  figcaption {
+    margin-top: 0.6rem;
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: var(--text-muted);
+  }
+
+  /* 打开首页时光线从纤芯"射出"一次；系统设置了减少动效则直接显示 */
+  @media (prefers-reduced-motion: no-preference) {
+    .rays path {
+      stroke-dasharray: 1;
+      animation: emit 1.1s cubic-bezier(0.3, 0, 0.2, 1) both;
+    }
+    @keyframes emit {
+      from {
+        stroke-dashoffset: 1;
+      }
+      to {
+        stroke-dashoffset: 0;
+      }
+    }
+  }
+</style>

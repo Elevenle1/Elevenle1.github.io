@@ -1,0 +1,27 @@
+---
+// 演示列表：内容来自 src/lib/talks.ts，每一项直接打开 public/talks/ 下的独立网页。
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PostList from '../../../components/PostList.astro';
+import { talks } from '../../../lib/talks';
+import { getLangStaticPaths, langFromParam, useTranslations } from '../../../i18n/ui';
+
+export const getStaticPaths = getLangStaticPaths;
+
+const lang = langFromParam(Astro.params.lang);
+const t = useTranslations(lang);
+const items = talks.map((talk) => ({
+  href: talk.href,
+  title: talk.title[lang],
+  summary: talk.summary[lang],
+  date: talk.date,
+  note: talk.lang === lang ? undefined : t('talks.inChinese'),
+}));
+---
+
+<BaseLayout lang={lang} title={t('nav.talks')} description={t('talks.desc')}>
+  <header class="page-head">
+    <h1>{t('nav.talks')}</h1>
+    <p>{t('talks.desc')}</p>
+  </header>
+  <PostList items={items} lang={lang} />
+</BaseLayout>

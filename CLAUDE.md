@@ -35,6 +35,7 @@
 - `/research`：科研经历（飞秒激光 3D 打印微光学）
 - `/projects`：项目经历（含仿真项目、工具开发）
 - `/camera`：**相机项目日志**（用户手写，记录从零造相机的过程）
+- `/talks`：演示列表，每一项打开 `public/talks/<名字>/` 下的独立网页
 - `/digest`：资讯区，下分两个栏目：
   - `/digest/ai`：AI 前沿速递（工作日每天一篇）
   - `/digest/github`：开源项目精选（每周四一篇）
@@ -186,6 +187,17 @@ tags: ["光学设计", "相机DIY", "嵌入式"]
 - GitHub：用户名 `Elevenle1`，仓库 `Elevenle1/Elevenle1.github.io`，网址 https://elevenle1.github.io （阶段 1 已部署成功）。
 - 简历/科研素材：有，阶段 3 时用户提供。
 
+- 名字：英文名就是 `Elevenle1`（2026-12-23 用户确认），中文页面也用它；中文名用户没有给。
+
 **阶段 1 的实现约定：**
 - 页面文件放在 `src/pages/[...lang]/` 下，一个文件同时生成中英两个页面（`getLangStaticPaths()`，见 `src/i18n/ui.ts`）。
 - 界面固定文字集中在 `src/i18n/ui.ts`；颜色用 CSS 变量，深色模式通过 `<html data-theme="dark">` 切换。
+
+**界面优化（2026-12-23）的实现约定：**
+- 版面：全站统一「左窄栏 + 右正文栏」，宽度变量在 `global.css` 顶部（`--margin-col`、`--measure`），列表行用 `.row`。
+- 首页光路图：`src/components/PeriscopeFigure.astro`，光线计算在 `src/lib/periscope.ts`（斯涅尔定律追迹）。
+- 资讯列表 `DigestList.astro` 直接显示每期的二级标题，因此资讯正文请保持 `## 1. 标题` 的编号格式；主题筛选来自 `tags`，出现两次以上才显示。
+- 文章配图点击放大：`src/components/ImageZoom.astro`，只作用于 `<figure><a><img></a></figure>` 结构。
+- 演示：清单在 `src/lib/talks.ts`，新增演示时把文件放进 `public/talks/<名字>/` 并在清单里加一项。演示语言和界面语言不同时，页面会自动标注（如 In Chinese）。`astro.config.mjs` 里的 `talks-index` 只是让本地开发服务器也能打开这些网址。
+- 导航栏共六项，手机上要排在一行：文字尽量短，英文的相机栏目在导航里用 `nav.camera.short`（Camera）。
+- 分享卡片图：`public/og-en.png`、`public/og-zh.png`（1200×630，由首页光路图截成）。首页标题改了要重新生成。

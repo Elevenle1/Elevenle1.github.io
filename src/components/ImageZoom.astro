@@ -1,0 +1,108 @@
+---
+// 点击文章配图时在当前页放大查看，而不是跳到图片文件。
+// 配图本来就是链接：没有 JavaScript、或按住 Ctrl/⌘ 点击时，仍按普通链接打开原图。
+import { useTranslations, type Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+---
+
+<dialog class="zoom" id="zoom" aria-label={t('image.open')}>
+  <button type="button" aria-label={t('image.close')}>
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+      <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+    </svg>
+  </button>
+  <div class="stage"></div>
+</dialog>
+
+<script>
+  const dialog = document.getElementById('zoom') as HTMLDialogElement | null;
+  const stage = dialog?.querySelector('.stage');
+
+  if (dialog && stage) {
+    document.querySelectorAll<HTMLAnchorElement>('.prose figure > a').forEach((link) => {
+      const thumb = link.querySelector('img');
+      if (!thumb) return;
+      link.classList.add('zoomable');
+      link.addEventListener('click', (event) => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+        event.preventDefault();
+        const img = new Image();
+        img.src = link.href;
+        img.alt = thumb.alt;
+        // SVG 放多大都清晰；照片和截图不超过原始尺寸
+        img.classList.toggle('vector', link.pathname.endsWith('.svg'));
+        stage.replaceChildren(img);
+        dialog.showModal();
+      });
+    });
+
+    // 点任意位置或按 Esc 关闭
+    dialog.addEventListener('click', () => dialog.close());
+  }
+</script>
+
+<style>
+  /* 看大图时，后面的页面不跟着滚动 */
+  :global(html:has(.zoom[open])) {
+    overflow: hidden;
+  }
+  .zoom {
+    width: 100vw;
+    height: 100dvh;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: var(--bg);
+    color: var(--text);
+    cursor: zoom-out;
+  }
+  .zoom button {
+    position: fixed;
+    top: 0.75rem;
+    right: 0.75rem;
+    z-index: 1;
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    padding: 0;
+    border: 1px solid var(--border-strong);
+    border-radius: 6px;
+    background: var(--bg);
+    color: var(--text);
+    cursor: pointer;
+  }
+  .stage {
+    display: grid;
+    place-items: center;
+    height: 100%;
+    overflow: auto;
+  }
+  .stage :global(img) {
+    width: 94vw;
+    height: 90dvh;
+    object-fit: scale-down;
+  }
+  .stage :global(img.vector) {
+    object-fit: contain;
+  }
+  /* 手机竖屏：放大到看得清字的宽度，左右滑动查看 */
+  @media (max-width: 600px) {
+    .stage {
+      place-items: center start;
+    }
+    .stage :global(img),
+    .stage :global(img.vector) {
+      width: 860px;
+      max-width: none;
+      height: auto;
+    }
+  }
+</style>

@@ -1,34 +1,45 @@
 ---
-// 文章列表：日期 + 标题 + 摘要 + 标签。资讯、日志、科研、项目的列表页都用它。
+// 文章列表：左栏日期和标签，右栏标题 + 摘要，和全站的「左窄栏 + 右正文栏」对齐。
+// 相机日志、科研、项目、演示的列表用它；资讯列表用 DigestList.astro。
 import TagList from './TagList.astro';
-import { entrySlug, formatDate, type Post } from '../lib/content';
-import { localizePath, useTranslations, type Lang } from '../i18n/ui';
+import { formatDate } from '../lib/content';
+import { useTranslations, type Lang } from '../i18n/ui';
 
 interface Props {
-  posts: Post[];
   lang: Lang;
-  /** 这个栏目的路径（不带语言前缀），例如 '/digest/ai' */
-  basePath: string;
-  /** 是否显示日期（科研/项目页可以不显示） */
-  showDate?: boolean;
+  items: {
+    href: string;
+    title: string;
+    summary?: string;
+    tags?: string[];
+    /** 不传就不显示日期（科研、项目页） */
+    date?: Date;
+    /** 标题后面的小字说明，例如「In Chinese」 */
+    note?: string;
+  }[];
 }
-const { posts, lang, basePath, showDate = true } = Astro.props;
+const { items, lang } = Astro.props;
 const t = useTranslations(lang);
 ---
 
 {
-  posts.length === 0 ? (
+  items.length === 0 ? (
     <p class="muted">{t('list.empty')}</p>
   ) : (
     <ul class="post-list">
-      {posts.map((post) => (
-        <li>
-          {showDate && <time datetime={formatDate(post.data.date)}>{formatDate(post.data.date)}</time>}
-          <a class="post-title" href={localizePath(`${basePath}/${entrySlug(post.id)}`, lang)}>
-            {post.data.title}
-          </a>
-          {post.data.summary && <p class="post-summary">{post.data.summary}</p>}
-          <TagList tags={post.data.tags} />
+      {items.map((item) => (
+        <li class="row">
+          {item.date && <time datetime={formatDate(item.date)}>{formatDate(item.date)}</time>}
+          <div class="body">
+            <a class="post-title" href={item.href}>
+              {item.title}
+            </a>
+            {item.note && <span class="note">{item.note}</span>}
+            {item.summary && <p class="post-summary">{item.summary}</p>}
+          </div>
+          <div class="tags-cell">
+            <TagList tags={item.tags ?? []} />
+          </div>
         </li>
       ))}
     </ul>
@@ -41,31 +52,59 @@ const t = useTranslations(lang);
     padding: 0;
     list-style: none;
   }
-  .post-list li {
-    padding: 1.1rem 0;
-    border-bottom: 1px solid var(--border);
-  }
-  .post-list li:first-child {
-    padding-top: 0.25rem;
+  .post-list > li {
+    position: relative;
+    padding: 1.35rem 0;
+    border-top: 1px solid var(--border);
   }
   time {
-    display: block;
-    font-size: 0.85rem;
+    font-size: 0.95rem;
     color: var(--text-muted);
     font-variant-numeric: tabular-nums;
   }
   .post-title {
     font-family: var(--font-serif);
-    font-size: 1.2rem;
+    font-size: 1.3rem;
     font-weight: 600;
+    line-height: 1.35;
     color: var(--text);
+    text-wrap: balance;
   }
-  .post-title:hover {
+  /* 整行都可以点，不用瞄准标题 */
+  .post-title::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+  }
+  .post-list > li:hover .post-title {
     color: var(--accent);
   }
-  .post-summary {
-    margin: 0.3rem 0 0;
+  .note {
+    margin-left: 0.6rem;
+    font-size: 0.875rem;
     color: var(--text-muted);
-    font-size: 0.95rem;
+    white-space: nowrap;
+  }
+  .post-summary {
+    margin: 0.35rem 0 0;
+    text-wrap: pretty;
+  }
+
+  /* 手机上依次是日期、标题摘要、标签；宽屏时标签移到左栏、日期下面 */
+  @media (min-width: 760px) {
+    .post-list > li {
+      grid-template-rows: auto 1fr;
+      row-gap: 0;
+    }
+    time {
+      line-height: 1.85;
+    }
+    .body {
+      grid-column: 2;
+      grid-row: 1 / -1;
+    }
+    .tags-cell {
+      grid-column: 1;
+    }
   }
 </style>
