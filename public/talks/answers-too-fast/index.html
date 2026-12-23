@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>答案来得太快</title>
+<meta name="description" content="一份 16 幕的网页演示：从提问到得到答案的等待正在消失，一个人该怎样成长。">
+<meta property="og:title" content="答案来得太快">
+<meta property="og:description" content="从提问到得到答案的等待正在消失，一个人该怎样成长。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23dcee9a'/%3E%3Cpath d='M7 22h18' stroke='%230f2a1e' stroke-width='3'/%3E%3Ccircle cx='7' cy='22' r='4' fill='%230f2a1e'/%3E%3Ccircle cx='25' cy='22' r='4' fill='%23ff3d22'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700;900&family=Noto+Serif+SC:wght@700;900&display=swap">
+<style>
+:root{--u:min(1vw,1.7778vh);--ink:#0f2a1e;--bg:#dcee9a;--hot:#ff3d22;
+--serif:"Noto Serif SC","Source Han Serif SC","Songti SC",STSong,SimSun,serif;
+--sans:"Noto Sans SC","Source Han Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:400 max(17px,calc(1.85*var(--u)))/1.6 var(--sans);overflow:hidden;transition:background-color .7s,color .5s;-webkit-tap-highlight-color:transparent}
+body.cut{transition:none}
+canvas{position:fixed;inset:0;width:100%;height:100%}
+.s{position:fixed;inset:0 0 56px;padding:calc(4.6*var(--u)) max(20px,6vw) 0;opacity:0;visibility:hidden;transition:opacity .45s,visibility 0s .45s;overflow:hidden auto;scrollbar-width:none}
+.s.cur{opacity:1;visibility:visible;transition:opacity .45s}
+body.cut .s{transition:none}
+h1,h2,.q{font-family:var(--serif);font-weight:900;margin:0;letter-spacing:.01em;text-wrap:balance}
+h1{font-size:max(46px,calc(10.4*var(--u)));line-height:1.1}
+h2{font-size:max(29px,calc(4.5*var(--u)));line-height:1.28}
+p{margin:0}
+i{font-style:normal;display:inline-block}
+.lead{font-size:max(19px,calc(2.3*var(--u)));margin-top:.9em;max-width:26em}
+.half{width:46%}
+.num{font:900 max(76px,calc(15*var(--u)))/1 var(--sans);letter-spacing:-.03em;font-variant-numeric:tabular-nums;margin:.12em 0 .1em -.04em}
+.num small{font-size:.32em;letter-spacing:0;margin-left:.15em}
+.half .num{font-size:max(72px,calc(12.5*var(--u)))}
+.swap{display:grid}.swap>*{grid-area:1/1;margin-top:.3em}
+#s9 h2,#s10 h2{font-size:max(28px,calc(3.8*var(--u)))}
+.ans{font-weight:700;font-size:max(18px,calc(2.1*var(--u)));line-height:1.5}
+.sub{margin-top:.6em;font-size:max(15px,calc(1.45*var(--u)));line-height:1.55}
+.src{position:absolute;left:max(20px,6vw);right:max(20px,6vw);bottom:10px;font-size:max(13px,calc(1.02*var(--u)));line-height:1.5;opacity:.82}
+a{color:inherit;text-underline-offset:.2em}
+.src b{font-weight:700}
+[data-at]{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s cubic-bezier(.2,.8,.3,1)}
+[data-at].on{opacity:1;transform:none}
+body.cut [data-at]{transition:none}
+
+#motion{position:absolute;right:6vw;top:calc(18*var(--u));background:var(--ink);color:#fff;border-color:var(--ink);min-height:48px}
+/* 反转 */
+#s6{display:grid;grid-template-rows:1fr 1fr;padding-top:0;text-align:center}
+#s6 .q,#s6 .a{align-self:center;font-size:max(34px,calc(6.6*var(--u)));line-height:1.2;visibility:hidden}
+#s6 .q{align-self:end;padding-bottom:max(44px,calc(5.5*var(--u)))}
+#s6 .a{align-self:start;padding-top:max(44px,calc(5.5*var(--u)));font-family:var(--sans);font-weight:900;color:#fff}
+#s6 .show{visibility:visible}
+/* 安静 */
+#s7{display:grid;align-content:center;justify-items:center;text-align:center;padding-top:0}
+#s7 h2{margin-bottom:max(84px,calc(9*var(--u)))}
+#s7 h2,#s7 .lead{height:2em;display:grid;place-items:center;align-content:center}
+#s7 h2{height:1.6em;align-content:end}#s7 .lead{align-content:start;height:calc(1.6*max(29px,calc(4.5*var(--u))));margin-top:0;font-family:var(--serif);font-weight:700}
+/* 年表 */
+.years{position:absolute;left:6vw;right:6vw;top:calc((100% + 56px)*.72);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2vw;list-style:none;margin:0;padding:0;font-size:max(14px,calc(1.35*var(--u)));line-height:1.45}
+.years b{display:block;font-size:1.25em}
+/* 主张 */
+.do{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.55em 1em;margin:calc(2.6*var(--u)) 0 0}
+.do dt{font-weight:900;white-space:nowrap}
+.do dd{margin:0}
+.do dt:nth-of-type(2){color:#c42a12}
+.sort{position:absolute;right:0;top:0;bottom:0;width:47%;display:grid;grid-template-columns:1fr 1fr}
+.sort div{padding:calc(4.6*var(--u)) calc(2*var(--u)) 0}
+.sort div+div{color:#fff}
+.sort h3{margin:0 0 1em;font-size:max(17px,calc(1.8*var(--u)));line-height:1.4}
+.sort p{font-size:max(15px,calc(1.6*var(--u)));line-height:1.35;padding:.62em 0;border-top:1px solid color-mix(in srgb,currentColor 35%,transparent)}
+.sort div:first-child p[data-at]:not(.on){transform:translateX(50%)}
+.sort div+div p[data-at]:not(.on){transform:translateX(-50%)}
+/* 反驳 */
+.obj{display:grid;grid-template-columns:1fr 1fr;gap:5vw;margin-top:calc(2.2*var(--u))}
+.obj h3{margin:0 0 .4em;font:700 max(19px,calc(2.3*var(--u)))/1.4 var(--serif)}
+.obj p{font-size:max(16px,calc(1.6*var(--u)))}
+.four{position:absolute;left:6vw;right:6vw;top:calc((100% + 56px)*.815);display:grid;grid-template-columns:repeat(4,1fr);list-style:none;margin:0;padding:0;text-align:center;font-size:max(14px,calc(1.5*var(--u)));line-height:1.4}
+.four span{display:block;font-weight:700;color:#ffb39f}
+.four li:nth-child(1) span,.four li:nth-child(4) span{color:#b7e07a}
+/* 结尾 */
+#s16{display:grid;align-content:center;padding-top:0;padding-bottom:16vh}
+form{display:flex;gap:1em;margin-top:calc(3.4*var(--u));align-items:end;max-width:58em}
+input{flex:1;font:700 max(20px,calc(2.8*var(--u)))/1.4 var(--serif);color:inherit;background:none;border:0;border-bottom:3px solid;border-radius:0;padding:.3em 0;outline-offset:6px}
+input::placeholder{color:inherit;opacity:.5}
+button{font:700 max(15px,calc(1.3*var(--u)))/1 var(--sans);color:inherit;background:none;border:2px solid;border-radius:99px;min-height:44px;padding:0 1.3em;cursor:pointer;white-space:nowrap}
+form button{background:var(--ink);color:#fff;border-color:var(--ink)}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+#kept h2{overflow-wrap:anywhere}
+#clock{font-weight:700;font-variant-numeric:tabular-nums;margin-top:1em;font-size:max(20px,calc(2.6*var(--u)))}
+#kept .sub{max-width:34em}
+#kept button{margin-top:1.4em}
+[hidden]{display:none!important}
+
+/* 控制条 */
+nav{position:fixed;left:0;right:0;bottom:0;height:56px;display:flex;align-items:center;gap:4px;padding:0 max(12px,calc(6vw - 6px));z-index:3;background:var(--bg);transition:background-color .7s}
+body.cut nav{transition:none}
+#ticks{display:flex;flex:1;height:44px}
+#ticks button{flex:1;border:0;padding:0;border-radius:0;position:relative;min-height:44px}
+#ticks button::after{content:"";position:absolute;left:2px;right:2px;top:21px;height:3px;background:currentColor;opacity:.28;border-radius:2px}
+#ticks button.past::after{opacity:.62}
+#ticks button[aria-current]::after{opacity:1;height:7px;top:19px}
+nav>button{border:0;padding:0 .75em;font-size:14px;opacity:.85}
+nav>button:hover,#ticks button:hover::after{opacity:1}
+#say{position:fixed;left:50%;bottom:74px;translate:-50% 0;background:var(--ink);color:#fff;padding:.6em 1.2em;border-radius:99px;font-size:max(15px,calc(1.4*var(--u)));opacity:0;transition:opacity .25s;pointer-events:none;z-index:4;white-space:nowrap}
+#say.on{opacity:1}
+#notes{position:fixed;right:0;top:0;bottom:56px;width:min(430px,100%);background:#fff;color:#14231b;padding:24px;overflow:auto;z-index:5;font-size:16px;line-height:1.7;box-shadow:0 0 0 1px #0002}
+#notes h3{margin:0 0 .5em;font-size:18px}
+#notes p+p{margin-top:.8em}
+#notes button{margin-top:1.2em;font-size:15px}
+dialog{border:0;padding:24px;width:min(560px,calc(100vw - 32px));max-height:84vh;background:#fff;color:#14231b;border-radius:14px}
+dialog::backdrop{background:#0009}
+dialog ol{list-style:none;margin:0;padding:0}
+dialog li button{width:100%;text-align:left;border:0;border-radius:8px;padding:0 10px;font-weight:400;font-size:16px;white-space:normal}
+dialog li button:hover,dialog li button[aria-current]{background:#dcee9a}
+dialog p{font-size:14px;margin-top:14px;color:#4a5a51}
+
+@media(max-aspect-ratio:1/1){
+ .s{padding-top:28px}
+ .half{width:auto}
+ .num{font-size:clamp(64px,22vw,150px)}
+ .years{position:static;grid-template-columns:1fr;gap:9px;margin-top:46vh}
+ .years li{display:grid;grid-template-columns:7.5em minmax(0,1fr)}
+ .years b{font-size:1em}
+ .sort{position:relative;width:auto;margin:22px -20px 0;bottom:auto;min-height:44vh}
+ .sort div{padding:18px 18px 12px 20px}
+ .obj{grid-template-columns:1fr;gap:18px}
+ .four{position:static;grid-template-columns:1fr;text-align:left;margin-top:22px;gap:8px}
+ .four li{display:flex;justify-content:space-between;gap:1em;border-top:1px solid #ffffff40;padding-top:8px}
+ .src{position:static;margin:20px 0 14px}
+ .sort div:first-child{background:#dcee9a}.sort div+div{background:#14573a}
+ #s6 .src{position:absolute;margin:0}
+ #motion{position:static;margin-top:18px}
+ form{flex-wrap:wrap}input{flex-basis:100%}
+ .wide{display:none}
+}
+body.calm *,body.calm{transition:none!important}
+</style>
+</head>
+<body>
+<canvas id="c" aria-hidden="true"></canvas>
+<main>
+
+<section class="s" id="s1" aria-label="答案来得太快">
+ <h1><i>答案来得</i><i>太快</i></h1>
+ <p class="lead">关于等待、AI，和一个人怎样长大</p>
+ <button type="button" id="motion" hidden>系统关闭了动画，点这里播放完整版</button>
+</section>
+
+<section class="s" id="s2" aria-label="等了 358 年">
+ <p class="ans">大约 1637 年，费马在书页边写下一个猜想，说自己有证明，可惜空白太小，写不下。</p>
+ <p class="num"><span id="n2">0</span><small>年</small></p>
+ <div class="swap"><p class="lead" data-at="1.2" data-off="15">请等一等。</p>
+ <p class="lead" data-at="15.4"><b><i>358 年后，</i><i>怀尔斯的证明正式发表。</i><i>费马是对的。</i></b></p></div>
+ <p class="src"><b>史实</b>　当 n 大于 2 时，xⁿ + yⁿ = zⁿ 没有正整数解。来源：<a href="https://mathshistory.st-andrews.ac.uk/HistTopics/Fermat's_last_theorem/" target="_blank" rel="noopener">MacTutor 数学史</a>。线的长度按年数等比例绘制。</p>
+</section>
+
+<section class="s" id="s3" aria-label="等了 124 年">
+ <div class="half">
+ <h2><i>一张地图，</i><i>四种颜色</i><i>够不够？</i></h2>
+ <p class="num"><span id="n3">0</span><small>年</small></p>
+ <p class="ans" data-at="4.4">够。1976 年，两位数学家让计算机跑了约 1200 小时，证明了它。</p>
+ <p class="sub" data-at="5.4">这张小地图，你的浏览器刚才涂完只用了 <b id="ms"></b>。</p>
+ </div>
+ <p class="src half"><b>史实</b>　1852 年提出，是第一个靠计算机证明的重要定理。来源：<a href="https://mathshistory.st-andrews.ac.uk/HistTopics/The_four_colour_theorem/" target="_blank" rel="noopener">MacTutor 数学史</a></p>
+</section>
+
+<section class="s" id="s4" aria-label="等了约 50 年">
+ <div class="half">
+ <h2><i>一条氨基酸链，</i><i>会折成什么形状？</i></h2>
+ <p class="num"><small style="margin:0 .15em 0 0">约</small><span id="n4">0</span><small>年</small></p>
+ <p class="ans" data-at="2.2">2020 年，AlphaFold 2 在公开评测里，约三分之二的目标精度可以和实验相比。</p>
+ </div>
+ <p class="src half"><b>史实</b>　从安芬森 1972 年诺贝尔演讲算起。来源：<a href="https://deepmind.google/blog/alphafold-a-solution-to-a-50-year-old-grand-challenge-in-biology/" target="_blank" rel="noopener">DeepMind</a>、<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8726744" target="_blank" rel="noopener">CASP14 综述</a></p>
+</section>
+
+<section class="s" id="s5" aria-label="越来越短">
+ <div class="half">
+ <h2><i>人要做多久的事，</i><i>AI 有一半把握</i><i>独立做完？</i></h2>
+ <p class="lead" data-at=".5">2025 年 3 月：<b>约 1 小时</b></p>
+ <p class="lead" data-at="3.4" style="margin-top:.3em">2026 年 11 月：<b>约 40 小时</b></p>
+ <p class="sub" data-at="4.2"><i>大约每 3.6 个月翻一倍。</i><i>一格是 1 小时，</i><i>黑色是起点。</i></p>
+ </div>
+ <p class="src half"><b>数据</b>　误差很大：40 小时的 95% 区间是 13 到 2645 小时，前后两次的题库也不同。来源：<a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/" target="_blank" rel="noopener">METR</a></p>
+</section>
+
+<section class="s" id="s6" aria-label="答案先到了">
+ <p class="q"></p><p class="a"></p>
+ <p class="src"><b>推演</b>　这些对话是虚构的，只用来表现顺序。按 P 可以暂停。</p>
+</section>
+
+<section class="s" id="s7" aria-label="等一下">
+ <h2 data-at="2.4">等一下。</h2>
+ <p class="lead" data-at="4.8"><i>那 358 年，</i><i>人们真的只是在等吗？</i></p>
+</section>
+
+<section class="s" id="s8" aria-label="等待里长出来的">
+ <h2><i>题目没解开的时候，</i><i>数学在长，人也在长。</i></h2>
+ <ol class="years">
+  <li data-at="1"><b>约 1637</b><span>费马留下一句话</span></li>
+  <li data-at="1.8"><b>19 世纪初</b><span>热尔曼攻下一大批情形</span></li>
+  <li data-at="2.6"><b>1846</b><span>库默尔引入理想数</span></li>
+  <li data-at="3.4"><b>1955</b><span>谷山丰提出椭圆曲线问题</span></li>
+  <li data-at="4.2"><b>1994</b><span>怀尔斯少年时读到这道题，41 岁补上最后的漏洞</span></li>
+ </ol>
+ <p class="src"><b>史实</b>　来源：<a href="https://mathshistory.st-andrews.ac.uk/HistTopics/Fermat's_last_theorem/" target="_blank" rel="noopener">MacTutor 费马大定理</a>、<a href="https://mathshistory.st-andrews.ac.uk/Biographies/Wiles/" target="_blank" rel="noopener">怀尔斯传记</a></p>
+</section>
+
+<section class="s" id="s9" aria-label="拿走 AI 以后">
+ <div class="half">
+ <h2><i>练习时能问 GPT-4，</i><i>成绩高 48%。</i><br><i>拿走以后，</i><i>考试低 17%。</i></h2>
+ <p class="lead" data-at="3">换成只给提示、不直接给答案的版本，考试的损失基本消失。</p>
+ <p class="sub" data-at="4">让人变强的，是自己摸索的那一段。</p>
+ </div>
+ <p class="src half"><b>数据</b>　近千名高中生的随机实验，只在一所学校测了数学。最后一句是解读。来源：<a href="https://doi.org/10.1073/pnas.2422633122" target="_blank" rel="noopener">Bastani 等，PNAS 2025</a></p>
+</section>
+
+<section class="s" id="s10" aria-label="梯子最下面几级">
+ <div class="half">
+ <h2><i>判断力来自亲手做过。</i><i>可最下面几级</i><i>正在变少。</i></h2>
+ <p class="lead" data-at="2.6">美国 22 到 25 岁的人，在最容易受 AI 影响的岗位上，就业比同龄人的走势低约 <b>19%</b>。</p>
+ <p class="lead" data-at="4.6"><b>以后谁来判断 AI 做得对不对？</b></p>
+ </div>
+ <p class="src half"><b>数据</b>　截至 2026 年 6 月。这是描述性数据，作者没有断定原因就是 AI，也没有看到全社会范围的失业。来源：<a href="https://digitaleconomy.stanford.edu/news/canariesaug26/" target="_blank" rel="noopener">斯坦福数字经济实验室</a></p>
+</section>
+
+<section class="s" id="s11" aria-label="一、分清两类事">
+ <div class="half">
+ <h2>先分清两类事。</h2>
+ <p class="lead"><i>问自己：</i><i>如果有人替我做完，</i><i>我少了什么？</i></p>
+ <dl class="do"><dt>明天就做</dt><dd>列出这周的 10 件事，圈出 2 件，只许自己做。</dd><dt>代价</dt><dd>这 2 件事你会比别人慢，而且别人看得出来。</dd></dl>
+ </div>
+ <div class="sort">
+  <div><h3>只省下了时间<br>交给 AI</h3><p data-at=".8">会议纪要</p><p data-at="1.4">格式转换</p><p data-at="2">比价订票</p><p data-at="2.6">查接口文档</p></div>
+  <div><h3>少长了一块<br>自己做</h3><p data-at="1.1">读懂一篇关键论文</p><p data-at="1.7">第一次写实验方法</p><p data-at="2.3">想清楚选题</p><p data-at="2.9">当面吵清楚一个分歧</p></div>
+ </div>
+</section>
+
+<section class="s" id="s12" aria-label="二、扎得足够深">
+ <div class="half">
+ <h2><i>在一个领域</i><i>扎得足够深。</i></h2>
+ <p class="lead">深到能看出 AI 错在哪里。</p>
+ <dl class="do"><dt>明天就做</dt><dd>拿你最熟的题去问 AI，写下它错的三处。一处都找不到，那里就是你该补课的地方。</dd><dt>代价</dt><dd>你得放弃很多别的方向。</dd></dl>
+ </div>
+ <p class="src half"><b>数据</b>　在缺少明确反馈、需要取舍的任务上，AI 的判断目前看起来不如人类专家。来源：<a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/" target="_blank" rel="noopener">METR，2026 年 11 月</a></p>
+</section>
+
+<section class="s" id="s13" aria-label="三、承担后果">
+ <div class="half">
+ <h2><i>练习做决定，</i><i>并承担后果。</i></h2>
+ <p class="lead">AI 能给方案，签名的是人。</p>
+ <dl class="do"><dt>明天就做</dt><dd>挑一个小决定，写下理由、预期结果和复盘日期，签上名字。</dd><dt>代价</dt><dd>错了，没有人替你背。</dd></dl>
+ </div>
+</section>
+
+<section class="s" id="s14" aria-label="四、想清楚要什么">
+ <div class="half">
+ <h2><i>想清楚</i><i>自己要什么。</i></h2>
+ <p class="lead">AI 能算出多数人满意的方向。你愿意为哪件事慢下来，要你自己说。</p>
+ <dl class="do"><dt>明天就做</dt><dd>写下一件事：就算 AI 做得比我好，我还是想做。</dd><dt>代价</dt><dd>没有人能证明你选对了。</dd></dl>
+ </div>
+</section>
+
+<section class="s" id="s15" aria-label="反驳自己">
+ <h2>现在反驳自己。</h2>
+ <div class="obj">
+  <div data-at=".8"><h3>如果 AI 的判断力也超过人呢？</h3><p>第二条最先失效，第三条会变弱。第一条和第四条还在，因为它们本来就不是为了赢过 AI。</p></div>
+  <div data-at="5"><h3>没有条件慢慢来的人怎么办？</h3><p>光靠个人努力不够。新人学手艺的那几年，要有学校和公司愿意付钱。怎么做到，现在还没有好答案。</p></div>
+ </div>
+ <ol class="four">
+  <li>分清两类事<span data-at="3.4">还在</span></li><li>扎得足够深<span data-at="2.2">最先失效</span></li><li>承担后果<span data-at="2.8">变弱</span></li><li>想清楚要什么<span data-at="3.4">还在</span></li>
+ </ol>
+</section>
+
+<section class="s" id="s16" aria-label="哪件事，你愿意慢慢来？">
+ <form id="f" autocomplete="off"><div style="flex-basis:100%"><h2><i>哪件事，</i><i>你愿意慢慢来？</i></h2></div></form>
+ <div id="kept" hidden>
+  <p class="lead" style="margin:0 0 .5em">我愿意慢慢来：</p>
+  <h2 id="what"></h2>
+  <p id="clock"></p>
+  <p class="sub"><i>下面这条线走到头要 358 天，</i><i>现在只看得见一个点。</i><i>内容只存在这台浏览器里。</i></p>
+  <button type="button" id="again">换一件</button>
+ </div>
+</section>
+</main>
+
+<nav aria-label="演示控制">
+ <div id="ticks"></div>
+ <button id="bp" title="暂停或继续（P）">暂停</button>
+ <button id="bn" title="演讲者备注（N）">备注</button>
+ <button id="bl" title="目录（O）">目录</button>
+ <button id="bf" class="wide" title="全屏（F）">全屏</button>
+</nav>
+<div id="say" role="status"></div>
+<aside id="notes" hidden aria-label="演讲者备注"><div id="nt"></div><button type="button" id="pop">在新窗口打开（S）</button></aside>
+<dialog id="list" aria-label="目录"><ol></ol><p>→ 下一幕　← 上一幕　P 暂停　N 备注　S 备注新窗口　M 开关动画　F 全屏</p></dialog>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const cv=$('#c'),x=cv.getContext('2d'),TAU=Math.PI*2;
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;let motion=null;try{motion=localStorage.getItem('answers-too-fast-motion')}catch{}
+let still=new URLSearchParams(location.search).has('still')||(motion?motion=='off':calm);
+const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),mix=(a,b,k)=>a+(b-a)*k,io=k=>(k=cl(k),k*k*(3-2*k)),out=k=>1-(1-cl(k))**3;
+let W=0,H=0,U=0,tall=false;
+const INK='#0f2a1e',HOT='#ff3d22';
+let sd=7;const rnd=()=>{sd=(sd*16807)%2147483647;return sd/2147483647};
+const size=()=>{const d=Math.min(devicePixelRatio||1,1.75);W=innerWidth;H=innerHeight;U=Math.min(W/100,H/56.25);tall=W<=H;cv.width=W*d;cv.height=H*d;x.setTransform(d,0,0,d,0,0)};
+addEventListener('resize',size);size();
+const area=()=>tall?{x:0,y:H*.56,w:W,h:H*.44-56}:{x:W*.53,y:0,w:W*.47,h:H-56};
+const low=n=>tall?.82:(H-66-Math.max(13,U*1.02)*1.5*(W<1400?n:1)-Math.max(15,U*1.65)*2.7)/H; // 线的高度：给年份和来源留出位置
+const mid=()=>(H-56)/2/H;
+const text=(s,px,py,sz,col,al='center',f='700',fam='--sans')=>{x.font=`${f} ${sz}px ${fam=='--sans'?'"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif':'"Noto Serif SC","Songti SC",SimSun,serif'}`;x.fillStyle=col;x.textAlign=al;x.textBaseline='middle';x.fillText(s,px,py)};
+
+/* ---------- 植物：等待期间长出来的东西 ---------- */
+const plants=Array.from({length:58},(_,i)=>({x:(i+.2+rnd()*.6)/58,h:.38+rnd()*.62,lean:(rnd()-.5)*.5,k:Math.floor(rnd()*4),n:4+Math.floor(rnd()*4),p:rnd()*TAU,c:Math.floor(rnd()*3)}));
+const GREEN=[['#14573a','#1f7549'],['#2c8a4b','#45a55a'],['#0f4430','#1b6242']],LIGHT=[['#4fa35c','#79c46d'],['#8fce6a','#b5e283'],['#2f7d4d','#4c9c5f']];
+const leaf=(px,py,a,l,w,c)=>{const dx=Math.cos(a),dy=Math.sin(a),tx=px+dx*l,ty=py+dy*l,mx=px+dx*l*.45,my=py+dy*l*.45;
+ for(const s of[1,-1]){x.fillStyle=c[s>0?0:1];x.beginPath();x.moveTo(px,py);x.quadraticCurveTo(mx-dy*w*s,my+dx*w*s,tx,ty);x.closePath();x.fill()}};
+const plant=(px,py,sc,g,p,pal,t,o={})=>{if(g<=.01)return;const e=out(g),h=p.h*sc*e,c=pal[p.c],b=p.lean*h*.6+Math.sin(t*.8+p.p)*h*.03+(o.bend||0)*h,ex=px+b,ey=py-h*(1-(o.drop||0)),qx=px,qy=py-h*.62;
+ x.strokeStyle=c[0];x.lineCap='round';x.lineWidth=Math.max(1.4,sc*.017*(.5+.5*e));x.beginPath();x.moveTo(px,py);x.quadraticCurveTo(qx,qy,ex,ey);x.stroke();
+ const at=f=>[(1-f)**2*px+2*f*(1-f)*qx+f*f*ex,(1-f)**2*py+2*f*(1-f)*qy+f*f*ey];
+ for(let i=0;i<p.n;i++){const f=.22+.74*i/p.n,k=cl((g-f*.6)*3);if(k<=0)continue;const[lx,ly]=at(f),s=i%2?1:-1,L=sc*(p.k==1?.15:.21)*(1.15-f*.55)*k*(.6+.4*p.h);
+  leaf(lx,ly,-Math.PI/2+s*(p.k==2?.55:.98)+(o.drop||0)*s*1.2+Math.sin(t+p.p+i)*.03,L,L*(p.k==1?.62:p.k==2?.24:.4),c)}
+ const fl=cl((g-.78)*5);if(fl>0){if(p.k==3){const r=sc*.052*fl;x.fillStyle=o.dead?c[1]:o.fc||HOT;for(let i=0;i<6;i++){x.beginPath();x.arc(ex+Math.cos(i*TAU/6+p.p)*r,ey+Math.sin(i*TAU/6+p.p)*r,r*.72,0,TAU);x.fill()}x.fillStyle='#ffd84a';x.beginPath();x.arc(ex,ey,r*.62,0,TAU);x.fill()}
+  else leaf(ex,ey,-Math.PI/2+p.lean,sc*.13*fl,sc*.045*fl,c)}};
+
+/* ---------- 四色地图：真的在浏览器里求解 ---------- */
+const N=44,seeds=Array.from({length:N},(_,i)=>[((i%7)+.15+rnd()*.7)/7,(Math.floor(i/7)+.15+rnd()*.7)/6.6]);
+const cells=seeds.map((s,i)=>{let P=[[-.05,-.05],[1.05,-.05],[1.05,1.05],[-.05,1.05]];seeds.forEach((r,j)=>{if(i==j)return;const mx=(s[0]+r[0])/2,my=(s[1]+r[1])/2,nx=r[0]-s[0],ny=r[1]-s[1],d=p=>(p[0]-mx)*nx+(p[1]-my)*ny,Q=[];P.forEach((a,k)=>{const b=P[(k+1)%P.length],da=d(a),db=d(b);if(da<=0)Q.push(a);if(da*db<0){const f=da/(da-db);Q.push([mix(a[0],b[0],f),mix(a[1],b[1],f)])}});P=Q});return P});
+const near=cells.map((a,i)=>cells.map((b,j)=>j).filter(j=>j!=i&&cells[j].filter(p=>a.some(q=>Math.hypot(p[0]-q[0],p[1]-q[1])<1e-6)).length>1));
+const solve=()=>{const C=Array(N).fill(-1),go=()=>{let b=-1,bs=-1;for(let i=0;i<N;i++)if(C[i]<0){const s=new Set(near[i].map(j=>C[j]).filter(c=>c>=0)).size*99+near[i].length;if(s>bs)bs=s,b=i}if(b<0)return true;for(let k=0;k<4;k++){const c=(k+b)%4;if(near[b].every(j=>C[j]!=c)){C[b]=c;if(go())return true;C[b]=-1}}return false};go();return C};
+const t0=performance.now();let paint;for(let i=0;i<40;i++)paint=solve();const ms=(performance.now()-t0)/40;
+$('#ms').textContent=ms<.05?'不到 0.05 毫秒':ms<1?`约 ${ms.toFixed(2)} 毫秒`:`约 ${ms.toFixed(1)} 毫秒`;
+const order=cells.map((_,i)=>i).sort((a,b)=>seeds[a][0]+seeds[a][1]*.6-seeds[b][0]-seeds[b][1]*.6);
+
+/* ---------- 蛋白质链 ---------- */
+const chain=[];{const R=[[-1,-.8],[1,-.8],[1,.8],[-1,.8]];for(let s=0;s<4;s++){for(let i=0;i<24;i++){const f=i/23,y=(s%2?1:-1)*(f*2-1)*2.1,a=i*1.05;chain.push([R[s][0]*1.15+Math.cos(a)*.62,y,R[s][1]*1.1+Math.sin(a)*.62])}
+ if(s<3)for(let i=1;i<6;i++){const f=i/6,y=(s%2?1:-1)*(2.1+Math.sin(f*Math.PI)*.9);chain.push([mix(R[s][0],R[s+1][0],f)*1.15,y,mix(R[s][1],R[s+1][1],f)*1.1])}}}
+
+/* ---------- 反转的时间表 ---------- */
+const pairs=[['这篇论文讲了什么？','摘要写好了。',.3,2,3.3],['代码哪里错了？','已经改好了。',3.4,4.3,5.3],['三个方案选哪个？','第二个。',5.4,5.75,6.6],['周末做什么？','行程订好了。',6.7,6.7,7.7],['我该不该……','别接这份工作。',8.7,7.8,9.9],['可我还没想好问题。','答案已经到了。',12,10,99]];
+
+const line=(x1,y1,x2,y2,c,w)=>{x.strokeStyle=c;x.lineWidth=w;x.lineCap='round';x.beginPath();x.moveTo(x1,y1);x.lineTo(x2,y2);x.stroke()};
+const grow=yrs=>.06+.88*yrs/358;
+
+/* 每一幕只由时间 t 决定画面，所以暂停、跳转、快速翻页都不会乱 */
+const S=[
+{bg:'#dcee9a',dur:7,gap:t=>({q:.06,a:mix(.95,.36,io((t-.8)/6)),y:.84}),draw(t,g){const sc=H*(tall?.34:.4);for(const p of plants){const px=.07+p.x*.87,k=cl((g.a-px)/.05+.2);if(k<1)line(px*W,g.y*H,px*W+p.lean*8,g.y*H-H*.022*(1-k),'#9db45c',Math.max(2,U*.28));plant(px*W,g.y*H,sc,k,p,GREEN,t)}},
+ n:'开场不用解释。让观众看着“答”向“问”靠近，线上的植物一株株消失，然后翻页。'},
+{bg:'#e7f3bd',dur:17,wait:1,gap:t=>({q:.06,a:grow(358*cl(t/15)),y:low(1),ql:'1637',al:String(Math.round(1637+358*cl(t/15)))}),draw(t,g){$('#n2').textContent=Math.round(358*cl(t/15));for(const p of plants){const px=.07+p.x*.85;plant(px*W,g.y*H,H*.17,cl((g.a-px)/.22),p,GREEN,t)}},
+ n:'这一幕故意要等 15 秒。别说话，让大家真的等。想跳过就连按两次右键。\n\n1637 年是通行的说法，页边笔记的确切年份没有定论。怀尔斯 1993 年宣布证明，被发现有漏洞，1994 年 9 月补上，1995 年发表。'},
+{bg:'#ffd84a',dur:6,gap:t=>({q:.06,a:grow(124*io(t/4.2)),y:tall?.5:low(2),ql:'1852',al:String(Math.round(1852+124*io(t/4.2))),hide:tall}),draw(t){$('#n3').textContent=Math.round(124*io(t/4.2));const A=area(),n=io(t/4.2)*N,C=[INK,HOT,'#fff','#2c8a4b'];x.save();x.beginPath();x.rect(A.x,A.y,A.w,A.h);x.clip();order.forEach((i,r)=>{const P=cells[i];x.beginPath();P.forEach((p,k)=>x[k?'lineTo':'moveTo'](A.x+p[0]*A.w,A.y+p[1]*(A.h)));x.closePath();x.fillStyle=r<n?C[paint[i]]:'#ffe78f';x.fill();x.strokeStyle='#ffd84a';x.lineWidth=Math.max(3,U*.42);x.lineJoin='round';x.stroke()});x.restore()},
+ n:'地图是浏览器现场生成、现场求解的，保证相邻两块不同色。\n\n要讲清楚区别：给一张图涂色很容易，难的是证明任何地图都行。阿佩尔和哈肯证明的是后者。当时很多数学家不愿承认一个没人能手工核对的证明，这个争论放到今天正合适。'},
+{bg:'#ffa63d',dur:3.2,gap:t=>({q:.06,a:grow(48*io(t/2)),y:tall?.5:low(2),ql:'1972',al:'2020',hide:tall}),draw(t){$('#n4').textContent=Math.round(50*io(t/2));const A=area(),k=io(t/2.4),s=Math.min(A.w,A.h)*(tall?.13:.135),cx=A.x+A.w*.5,cy=A.y+A.h*(tall?.5:.47),r=t*.35+.5,L=chain.length;const P=chain.map((p,i)=>{const f=i/(L-1),ux=(f-.5)*A.w/s*1.15,uy=Math.sin(f*17)*.7+Math.sin(f*5+1)*1.1,c=Math.cos(r),z=Math.sin(r),X=p[0]*c-p[2]*z,Z=p[0]*z+p[2]*c,tw=Math.sin(k*Math.PI)*1.1;return[cx+s*mix(ux,X,k)+tw*s*Math.sin(f*9),cy+s*mix(uy,p[1],k)+tw*s*Math.cos(f*11),Z*k]});
+  P.slice(1).map((b,i)=>[P[i],b,i]).sort((a,b)=>a[0][2]+a[1][2]-b[0][2]-b[1][2]).forEach(([a,b,i])=>{const w=s*.46;line(a[0],a[1],b[0],b[1],INK,w+Math.max(3,U*.45));const z=cl((a[2]+2)/4),seg=Math.floor(i/29);line(a[0],a[1],b[0],b[1],[['#ffe9c4','#fff'],['#e8371d','#ff5a3c'],['#1f7549','#3aa05c'],['#f2c230','#ffdf6b']][Math.min(3,seg)][z>.5?1:0],w)})},
+ n:'画面里的折叠是示意，不是真实蛋白的结构。\n\n“约 50 年”是 DeepMind 和综述的说法，指从安芬森提出“序列决定结构”算起。准确地说，解决的是多数单个蛋白的结构预测，折叠过程本身仍有很多未解的问题。'},
+{bg:'#ff6f40',dur:5,auto:3,gap:t=>({q:.06,a:.06+.034,y:tall?.5:low(2),hide:tall}),draw(t){const A=area(),n=Math.min(40,Math.floor(2**(cl((t-.6)/3)*5.33)+.01)),c=tall?8:5,r=40/c,s=Math.min(A.w*.86/c,A.h*(tall?.9:.8)/r),ox=A.x+(A.w-s*c)/2,oy=A.y+(tall?8:(A.h-s*r)/2);for(let i=0;i<40;i++){const a=ox+(i%c)*s,b=oy+Math.floor(i/c)*s;x.fillStyle=i==0?INK:i<n?'#fff':'#f25a2a';x.beginPath();x.roundRect(a+s*.05,b+s*.05,s*.9,s*.9,s*.1);x.fill()}},
+ n:'这一幕结束后会自动翻到下一幕，不用按键。\n\nMETR 量的是任务长度：人类专家要花多久的任务，AI 有 50% 概率成功。1 小时是 Claude 3.7 Sonnet 在旧题库上的结果，40 小时是 GPT-6 Astra 在新旧合并题库上的估计。翻倍时间的 95% 区间是 2.1 到 4.9 个月。黑色那一格就是 2025 年 3 月的水平。'},
+{bg:'#ff3d22',dur:15,auto:.6,gap:t=>{const i=Math.max(0,pairs.findIndex(p=>t<p[4])),p=pairs[i],d=(p[3]-p[2])*.21,s=Math.min(p[2],p[3]),k=out((t-s)/.35);return{q:.5,a:cl(.5+d*(d>0?cl((t-p[2])/(p[3]-p[2])):d<0?1:0),.06,.94),y:mid(),qh:t<p[2],ah:t<p[3]&&d<=0,k}},draw(t){const p=pairs[Math.max(0,pairs.findIndex(p=>t<p[4]))],q=$('#s6 .q'),a=$('#s6 .a');if(q.textContent!=p[0])q.textContent=p[0],a.textContent=p[1];q.classList.toggle('show',t>=p[2]);a.classList.toggle('show',t>=p[3])},
+ n:'全程自动播放，演讲者保持沉默。\n\n看中间的线：“答”离“问”越来越近，重合，然后跑到了“问”的前面。最后两句停住以后，画面会突然变黑。'},
+{bg:'#0f1d17',fg:'#edf5e4',dur:6,cut:1,gap:()=>({q:.5,a:.5,y:mid(),qh:1}),draw(){},
+ n:'黑屏后先停两三秒，再开口。这是全场的转折点，不要赶。'},
+{bg:'#0f1d17',fg:'#edf5e4',dur:6,gap:()=>({q:.06,a:.94,y:tall?.56:.64,ln:1}),draw(t,g){const sc=H*(tall?.26:.36);for(const p of plants){const px=.07+p.x*.86;plant(px*W,g.y*H,sc,cl(t/4.4*1.5-p.x*.5),p,LIGHT,t,{fc:'#ff6f40'})}
+  if(!tall)[0,183,209,318,357].forEach((yr,i)=>{const k=io((t-1-i*.8)/.6);if(k<=0)return;const px=grow(yr)*W,cx=(.06+(.88+2/100)*i/5)*W+4,y1=g.y*H,y2=H*.715;x.globalAlpha=k;x.strokeStyle='#ffd84a';x.lineWidth=2;x.beginPath();x.moveTo(px,y1);x.lineTo(px,y1+(y2-y1)*.3);x.lineTo(cx,y1+(y2-y1)*.75);x.lineTo(cx,y2);x.stroke();x.fillStyle='#ffd84a';x.beginPath();x.arc(px,y1,Math.max(4,U*.5),0,TAU);x.fill();x.globalAlpha=1})},
+ n:'这是全篇的核心：第二幕那条线，现在放大给大家看。\n\n别讲成“这些数学都是为了费马才出现的”。数学史家认为库默尔更主要的动机是另一个问题（高次互反律）。谷山丰提问时，也没人知道它和费马有关，两者到 1980 年代才连起来。所以更准确的说法是：一道长期解不开的题，让很多人的工作最后汇到了一处。'},
+{bg:'#0f1d17',fg:'#edf5e4',dur:5,gap:()=>null,draw(t){const A=area(),by=A.y+A.h*(tall?.66:.6),k=(tall?.58:.44)*A.h/48,w=A.w*.27,a=out((t-.5)/1.1),b=out((t-1.9)/1.1),l=A.x+A.w*.14,r=A.x+A.w*.55,f=Math.max(15,U*1.5),big=Math.max(28,U*3.7);x.fillStyle='#b7e07a';x.fillRect(l,by-48*k*a,w,48*k*a);x.fillStyle='#ff5a3c';x.fillRect(r,by,w,17*k*b);line(A.x+A.w*.07,by,tall?W-20:W,by,'#edf5e4',Math.max(2,U*.22));if(a>.5)text('+48%',l+w/2,by-48*k*a+big*.8,big,INK,'center',900);if(b>.5)text('−17%',r+w/2,by+17*k*b-(17*k*b)/2,Math.min(big,17*k*.8),'#1b0a05','center',900);text('练习，能用 GPT-4',l+w/2,by+f*1.3,f,'#edf5e4');text('考试，不能用',r+w/2,by-f*1.3,f,'#edf5e4');text('横线：从没用过 AI 的同学',A.x+A.w*.07,by+f*(tall?3.2:4.2),f,'#edf5e4b0','left',400);line(A.x+A.w*.09,by+f*(tall?2.3:3.2),A.x+A.w*.09,by+6,'#edf5e480',1.5)},
+ n:'土耳其一所高中，近千名学生，2023 年秋季学期。柱子高度按同一比例画，横线是从没用过 AI 的对照组。\n\n“只给提示”的版本练习成绩高了 127%，考试时和对照组差不多。同一个模型，区别只在用法。\n\n局限也要讲：一所学校，一门课，时间不长。'},
+{bg:'#0f1d17',fg:'#edf5e4',dur:6,gap:()=>null,draw(t){const A=area(),n=9,bot=A.y+A.h*(tall?1.05:1.02),top=A.y+A.h*(tall?.16:.17),L=f=>[A.x+A.w*mix(.12,.46,f),mix(bot,top,f)],R=f=>[A.x+A.w*mix(.74,.72,f),mix(bot,top,f)],w=Math.max(8,U*1.25);const col='#8fce6a';for(let i=0;i<n;i++){const f=(i+.7)/n,a=L(f),b=R(f),d=i<4?cl((t-1-i*.45)/1.3):0;if(d>=1)continue;x.save();x.globalAlpha=1-d;x.translate((a[0]+b[0])/2,(a[1]+b[1])/2+d*d*H*.35);x.rotate(d*(i%2?.7:-.6));const h=(b[0]-a[0])/2;line(-h,0,h,0,i<4?'#ff6f40':col,w*mix(1,.6,f));x.restore()}
+  for(const F of[L,R]){const a=F(-.05),b=F(.97);line(a[0],a[1],b[0],b[1],'#4fa35c',w*1.1)}const p=L(1),q=R(1),r=Math.max(12,U*1.7);x.fillStyle='#ffd84a';x.beginPath();x.arc((p[0]+q[0])/2,p[1]-r*1.1,r,0,TAU);x.fill();const f=Math.max(15,U*1.5);text('能判断对错的人',(p[0]+q[0])/2+r*1.7,p[1]-r*1.1,f,'#edf5e4','left');const e=cl((t-2.8)/.6);if(e>0){x.globalAlpha=e;const gx=A.x+A.w*.43,gy=A.y+A.h*(tall?.86:.82);x.fillStyle='#ff6f40';x.beginPath();x.arc(gx,gy,r,0,TAU);x.fill();text('刚入行的人',gx+r*1.7,gy,f,'#edf5e4','left');x.globalAlpha=1}},
+ n:'矛盾在这里：判断 AI 的对错需要经验，经验来自做初级的活，而初级的活最先交给了 AI。\n\n19% 是相对差距：和同龄人在受影响较小岗位上的走势相比。作者说控制学历后差距会缩小，也不能当作因果证据。调整主要来自少招人，不是裁人。\n\n最后那个问题是推演，不是研究结论。'},
+{bg:'#f1f7dc',dur:4,gap:()=>null,draw(t){if(tall)return;const l=W*.765;x.fillStyle='#dcee9a';x.fillRect(W*.53,0,l-W*.53,H);x.fillStyle='#14573a';x.fillRect(l,0,W-l,H);x.save();x.beginPath();x.rect(l,0,W-l,H);x.clip();plants.slice(0,14).forEach((p,i)=>plant(l+(W-l)*(i+.5)/14,H-54,H*.27,cl((t-1.2-i*.1)/2),p,LIGHT,t,{fc:'#ff6f40'}));x.restore()},
+ n:'判断标准不是难不难，是做完以后你有没有变化。同一件事对不同的人，答案可能相反：写代码对想做工程师的人属于右边，对只想要一张图的人属于左边。\n\n可以现场请一位观众说一件事，大家一起归类。'},
+{bg:'#f1f7dc',dur:6,gap:()=>null,draw(t){const A=area(),h=A.h,Y=f=>A.y+h*f,g0=tall?.2:.3,B=['#8fbf5a','#4f9550','#256b43','#123f2c'],lab=['看得懂','做得出','说得清为什么','看得出哪里错'],bh=(1-g0)/4;x.fillStyle='#dcee9a';x.fillRect(A.x,A.y,A.w,h);B.forEach((c,i)=>{x.fillStyle=c;x.beginPath();x.moveTo(A.x,Y(g0+i*bh));for(let k=0;k<=12;k++)x.lineTo(A.x+A.w*k/12,Y(g0+i*bh)+(i?Math.sin(k*1.1+i*2)*h*.012:0));x.lineTo(A.x+A.w,A.y+h);x.lineTo(A.x,A.y+h);x.fill()});const cx=A.x+A.w*.36,k=io(t/5);plant(cx,Y(g0),h*(tall?.17:.23),cl(.35+k),{h:1,lean:.06,k:3,n:7,p:1,c:0},GREEN,t);
+  const D=(1-g0)*.86*k,pt=f=>[cx+Math.sin(f*7)*A.w*.018,Y(g0+f*(1-g0)*.86)],end=k;x.strokeStyle='#fbf6d6';x.lineCap='round';for(let i=0;i<40*end;i++){const a=pt(i/40),b=pt(Math.min(end,(i+1)/40));line(a[0],a[1],b[0],b[1],'#fbf6d6',mix(U*1.5+4,U*.25+1.5,i/40))}for(let i=1;i<13;i++){const f=i/14,m=cl((end-f)*4);if(m<=0)continue;const a=pt(f),s=i%2?1:-1,l=A.w*(.2-.11*f)*m;x.strokeStyle='#fbf6d6';x.lineWidth=Math.max(1.5,U*.32*(1.2-f));x.beginPath();x.moveTo(...a);x.quadraticCurveTo(a[0]+s*l*.6,a[1]+h*.004,a[0]+s*l,a[1]+h*.06*m);x.stroke()}
+  const e=pt(end);x.fillStyle=HOT;x.beginPath();x.arc(e[0],e[1],Math.max(6,U*.85),0,TAU);x.fill();const f=Math.max(15,U*1.75);lab.forEach((s,i)=>text(s,A.x+A.w*.94,Y(g0+(i+.5)*bh),f,i?'#fff':INK,'right',700))},
+ n:'“写下它错的三处”是可以当场做的练习。选自己真正做过的题，别选听说过的。\n\n有个诚实的前提：METR 说的是 2026 年 11 月的情况，而且用词是“看起来”。这条主张有保质期，第 15 幕会回来讲。'},
+{bg:'#f1f7dc',dur:5,gap:()=>null,draw(t){const A=area(),h=A.h;x.fillStyle='#ffd84a';x.fillRect(A.x,A.y,A.w,h);const s=Math.min(A.w*.74,h*(tall?1.05:.62)),ph=s*(tall?.8:1.3),cx=A.x+A.w*.52,cy=A.y+h*(tall?.56:.52);x.save();x.translate(cx,cy);x.rotate(-.06);x.fillStyle='#dba91f';x.fillRect(-s/2+s*.035,-ph/2+s*.045,s,ph);x.fillStyle='#fff';x.fillRect(-s/2,-ph/2,s,ph);const f=Math.max(14,s*.052);text('方案',-s*.4,-ph/2+s*.11,f*1.35,INK,'left',900,'--serif');text('AI 起草',s*.4,-ph/2+s*.11,f,'#5b6a61','right',400);const rows=tall?5:9;x.fillStyle='#cfd8cf';for(let i=0;i<rows;i++)x.fillRect(-s*.4,-ph/2+s*(.2+i*.075),s*[.8,.74,.8,.52,.8,.78,.8,.7,.36][i]*cl(t*4-i*.4),s*.022);const y=ph/2-s*.14;text('签名',-s*.4,y-s*.02,f,INK,'left',700);line(-s*.25,y+s*.02,s*.4,y+s*.02,INK,2);const k=io((t-1.8)/2);if(k>0){x.strokeStyle=HOT;x.lineWidth=Math.max(3,s*.013);x.lineJoin='round';x.beginPath();const n=140;for(let i=0;i<=n*k;i++){const q=i/n,X=-s*.2+q*s*.5+Math.sin(q*31)*s*.028,Y=y-s*.035+Math.sin(q*24+.6)*s*.062*(1-q*.62)-Math.sin(q*5)*s*.018;x[i?'lineTo':'moveTo'](X,Y)}x.stroke()}x.restore()},
+ n:'为什么要写预期结果和复盘日期：没有事先的预期，事后很容易觉得“我早就知道”，也就学不到东西。\n\n从小决定练起，比如选一个供应商、砍掉一个实验。练的是承担，不是赌大的。'},
+{bg:'#f1f7dc',dur:5,gap:()=>null,draw(t){const A=area(),h=A.h;x.fillStyle='#14573a';x.fillRect(A.x,A.y,A.w,h);const c=tall?9:8,s=A.w/c,r=Math.ceil(h/s)+1,mi=tall?3:3,mj=tall?2:Math.round(r*.48);for(let j=0;j<r;j++)for(let i=0;i<c;i++){const me=i==mi&&j==mj,px=A.x+(i+.5)*s,py=A.y+(j+.45)*s,a=me?mix(-.5,-2.25,io((t-1.4)/2)):-.5+Math.sin(t*.7+i*.6+j*.8)*.045,l=s*(me?.62:.3),w=me?s*.13:s*.055,col=me?HOT:'#79b56a';x.save();x.translate(px,py);x.rotate(a);line(-l,0,l*.7,0,col,w);x.fillStyle=col;x.beginPath();x.moveTo(l*1.15,0);x.lineTo(l*.55,-w*1.7);x.lineTo(l*.55,w*1.7);x.fill();x.restore()}},
+ n:'“AI 能算出多数人满意的方向”是推演。推荐系统和对话模型会从大量人的反馈里学，但它们也能根据你说的话调整。重点在于：你得先说得出来。\n\n留三十秒让观众真的在纸上写一句，再翻页。'},
+{bg:'#0f1d17',fg:'#edf5e4',dur:7,gap:()=>null,draw(t){if(tall)return;const y=H*.8;line(W*.06,y,W*.94,y,'#edf5e4',Math.max(2,U*.22));const d=io((t-2)/1.4),w=io((t-2.6)/1.2),G=['#5e6b62','#7a877d'];[0,1,2,3].forEach(i=>{const px=(.06+.88*(i+.5)/4)*W,p={h:1,lean:i%2?.12:-.1,k:[3,1,0,3][i],n:7,p:i*2,c:i==1&&d>.5?0:1},pal=i==1&&d>.5?[G]:LIGHT;plant(px,y,H*(i==2?mix(.25,.14,w):.25),1,p,pal,t,i==1?{bend:.5*d,drop:.62*d,dead:d>.5,fc:'#ff6f40'}:{fc:'#ff6f40'})})},
+ n:'这一幕最重要，别跳过。主张要经得起反驳，观众才会信前面四条。\n\n第一问：把第 12 幕的保质期讲明白。扎得深仍然有用，但“靠它看出 AI 的错”可能只是一个阶段。\n\n第二问：不要给出圆满答案。可以问在场带新人的人：你们还留了哪些活给新人练手？'},
+{bg:'#dcee9a',dur:3,gap:()=>{const e=kept?(Date.now()-kept.at)/864e5:0;return{q:.06,a:.06+.88*cl(e/358),y:.86,ah:1,ln:kept?1:0}},draw(t,g){const e=kept?(Date.now()-kept.at)/1000:0;if(kept){const k=1-Math.exp(-e/240);plant(W*.06+Math.max(30,U*3.8),g.y*H,H*mix(.09,.22,k),mix(.6,1,k),{h:.9,lean:.15,k:3,n:6,p:1,c:0},GREEN,t);const s=Math.floor(e),D=Math.floor(s/86400),h=Math.floor(s/3600)%24,m=Math.floor(s/60)%60,z=`已经过了 ${D?D+' 天 ':''}${D||h?h+' 小时 ':''}${D||h||m?m+' 分 ':''}${s%60} 秒`;if($('#clock').textContent!=z)$('#clock').textContent=z}},
+ n:'先沉默十秒，让大家自己想。愿意的话，当场请一个人说出来，替他打进去，按回车，计时就开始了。\n\n之后不用总结，停在这一幕结束。'}
+];
+
+/* ---------- 结尾的输入框 ---------- */
+let kept=null;const KEY='answers-too-fast';
+try{const k=JSON.parse(localStorage.getItem(KEY));if(k&&typeof k.v=='string'&&k.at>0)kept=k}catch{}
+{const i=document.createElement('input');i.id='slow';i.maxLength=40;i.setAttribute('aria-label','哪件事，你愿意慢慢来？');i.placeholder='写下一件事';const b=document.createElement('button');b.id='go';b.textContent='开始算时间';const f=$('#f');f.style.flexWrap='wrap';f.append(i,b)}
+const showKept=()=>{$('#f').hidden=!!kept;$('#kept').hidden=!kept;if(kept)$('#what').textContent=kept.v};showKept();
+$('#f').onsubmit=e=>{e.preventDefault();const v=$('#slow').value.trim();if(!v)return $('#slow').focus();kept={v,at:Date.now()};try{localStorage.setItem(KEY,JSON.stringify(kept))}catch{}$('#slow').blur();showKept()};
+$('#again').onclick=()=>{kept=null;try{localStorage.removeItem(KEY)}catch{}showKept();$('#slow').value='';$('#slow').focus()};
+
+/* ---------- 播放 ---------- */
+const secs=$$('.s'),names=secs.map(s=>s.getAttribute('aria-label'));
+const timed=secs.map(s=>[...s.querySelectorAll('[data-at]')].map(e=>[e,+e.dataset.at,+(e.dataset.off||1e9)]));
+let cur=-1,t=0,paused=false,last=0,skip=false,from=null,shown=null,since=0,popw=null;
+names.forEach((n,i)=>{const b=document.createElement('button');b.title=n;b.setAttribute('aria-label',`第 ${i+1} 幕：${n}`);b.onclick=()=>go(i);$('#ticks').append(b);const l=document.createElement('li'),c=document.createElement('button');c.textContent=`${i+1}　${n}`;c.onclick=()=>{$('#list').close();go(i)};l.append(c);$('#list ol').append(l)});
+const say=(m,d=1800)=>{const e=$('#say');e.textContent=m;e.classList.add('on');clearTimeout(say.t);say.t=setTimeout(()=>e.classList.remove('on'),d)};
+const fillNotes=el=>{el.textContent='';const h=el.ownerDocument.createElement('h3');h.textContent=`第 ${cur+1} 幕：${names[cur]}`;el.append(h);S[cur].n.split('\n\n').forEach(s=>{const p=el.ownerDocument.createElement('p');p.textContent=s;el.append(p)});if(S[cur+1]){const p=el.ownerDocument.createElement('p');p.textContent=`下一幕：${names[cur+1]}`;p.style.opacity=.7;el.append(p)}};
+const notes=()=>{fillNotes($('#nt'));if(popw&&!popw.closed)fillNotes(popw.document.body)};
+const setPause=v=>{paused=v;$('#bp').textContent=v?'继续':'暂停'};
+function go(i,back){i=cl(i,0,S.length-1);if(i==cur)return;const s=S[i],b=document.body;b.classList.toggle('cut',!!s.cut||still);cur=i;t=back||still?s.dur:0;skip=false;from=shown;since=0;setPause(false);
+ b.style.setProperty('--bg',s.bg);b.style.setProperty('--ink',s.fg||INK);b.style.backgroundColor=s.bg;b.style.color=s.fg||INK;
+ secs.forEach((e,k)=>{e.classList.toggle('cur',k==i);e.inert=k!=i;if(k==i)e.scrollTop=0});
+ $$('#ticks button').forEach((e,k)=>{e.classList.toggle('past',k<i);k==i?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current')});
+ $$('#list li button').forEach((e,k)=>k==i?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current'));
+ history.replaceState(null,'',location.search+'#'+(i+1));notes();if(i==1&&!back&&!still)say('这一幕会慢一点',2200)}
+const next=()=>{const s=S[cur];if(s.wait&&t<s.dur-1.6&&!skip&&!still){skip=true;return say('还在等。再按一次就跳过。')}cur<S.length-1?go(cur+1):say('讲完了')};
+const prev=()=>go(cur-1,true);
+
+const dots=(g,s)=>{if(!g||g.hide)return;const r=Math.max(15,U*1.65),y=g.y*H,q=g.q*W,a=g.a*W,ink=s.fg||INK,hot=s.bg==HOT||s.bg=='#ff6f40'?'#fff':HOT;
+ if(!g.qh||g.ln)if(g.ln!==0&&!(g.ah&&!g.ln))line(q,y,a,y,ink,Math.max(3,U*.36));
+ if(!g.qh){x.fillStyle=ink;x.beginPath();x.arc(q,y,r,0,TAU);x.fill();text('问',q,y+r*.04,r*1.02,s.bg,'center',900,'--serif')}
+ if(!g.ah){x.fillStyle=hot;x.beginPath();x.arc(a,y,r,0,TAU);x.fill();text('答',a,y+r*.04,r*1.02,hot=='#fff'?HOT:'#fff','center',900)}
+ const f=Math.max(14,U*1.35);if(g.ql)text(g.ql,q,y+r*1.75,f,ink);if(g.al&&a-q>r*3.2)text(g.al,a,y+r*1.75,f,ink)};
+let odd=0;
+function frame(now){const dt=Math.min(.1,(now-last)/1000);last=now;if(cur>=0){const s=S[cur];if(!paused&&!still)t+=dt;since+=dt;
+ for(const[e,a,b]of timed[cur])e.classList.toggle('on',t>=a&&t<b);
+ if(!(t>s.dur+1.5&&(odd^=1))){x.clearRect(0,0,W,H);let g=s.gap(t);const k=still||s.cut||cur==5?1:io(since/.7);if(g&&from&&k<1)g={...g,q:mix(from.q,g.q,k),a:mix(from.a,g.a,k),y:mix(from.y,g.y,k)};s.draw(t,g);dots(g,s);shown=g&&!g.hide?g:null}
+ if(s.auto&&!paused&&!still&&t>s.dur+s.auto)go(cur+1)}
+ requestAnimationFrame(frame)}
+
+/* ---------- 操作 ---------- */
+const setMotion=on=>{still=!on;try{localStorage.setItem('answers-too-fast-motion',on?'on':'off')}catch{}document.body.classList.toggle('calm',still);document.body.classList.toggle('cut',still||!!S[cur].cut);$('#motion').hidden=on;t=still?S[cur].dur:0;setPause(false);say(on?'动画已开启':'动画已关闭，每一幕直接显示最终画面')};
+document.body.classList.toggle('calm',still);$('#motion').hidden=!still||!calm;$('#motion').onclick=e=>{e.currentTarget.blur();setMotion(true)};
+const togglePause=()=>{setPause(!paused);say(paused?'已暂停':'继续播放',900)};
+const toggleNotes=()=>{$('#notes').hidden=!$('#notes').hidden;notes()};
+const pop=()=>{popw=open('','atf-notes','width=520,height=640');if(!popw)return say('浏览器拦截了新窗口');popw.document.title='演讲者备注';popw.document.body.style.cssText='font:20px/1.7 sans-serif;margin:28px;color:#14231b;background:#fff';popw.document.onkeydown=e=>key(e);$('#notes').hidden=true;notes()};
+const full=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.().catch(()=>{});
+const list=()=>$('#list').open?$('#list').close():$('#list').showModal();
+function key(e){if(e.ctrlKey||e.metaKey||e.altKey)return;const T=e.target,typing=T.id=='slow';if(typing&&!/^(Page|Escape)/.test(e.key))return;if(e.key=='Escape'){if(typing)T.blur();$('#notes').hidden=true;return}
+ if($('#list').open&&!/^o$/i.test(e.key))return;const btn=T.closest?.('button,a');if(btn&&(e.key==' '||e.key=='Enter'))return;
+ const f={ArrowRight:next,PageDown:next,ArrowDown:next,' ':next,Enter:next,ArrowLeft:prev,PageUp:prev,ArrowUp:prev,Home:()=>go(0),End:()=>go(S.length-1),p:togglePause,n:toggleNotes,s:pop,o:list,f:full,m:()=>setMotion(still)}[e.key.length==1?e.key.toLowerCase():e.key];if(f){e.preventDefault();f()}}
+addEventListener('keydown',key);
+$('#bp').onclick=togglePause;$('#bn').onclick=toggleNotes;$('#bl').onclick=list;$('#bf').onclick=full;$('#pop').onclick=pop;
+$('#list').onclick=e=>{if(e.target.id=='list')e.target.close()};
+let sx=0,sy=0,swiped=0;
+$('main').addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+$('main').addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx,v=e.changedTouches[0].clientY-sy;if(Math.abs(d)>50&&Math.abs(d)>Math.abs(v)*1.4){swiped=Date.now();d<0?next():prev()}else if(Math.abs(v)>12)swiped=Date.now()},{passive:true});
+$('main').addEventListener('click',e=>{if(Date.now()-swiped<500||e.target.closest('a,button,input,form')||String(getSelection()))return;e.clientX<W*.3?prev():next()});
+const all=[...new Set(document.body.innerText+secs.map(e=>e.textContent).join('')+pairs.join(''))].join('');addEventListener('load',()=>setTimeout(()=>['900 1em "Noto Serif SC"','700 1em "Noto Serif SC"','400 1em "Noto Sans SC"','700 1em "Noto Sans SC"','900 1em "Noto Sans SC"'].forEach(q=>document.fonts?.load(q,all).catch(()=>{})),300));
+addEventListener('hashchange',()=>go((parseInt(location.hash.slice(1))||1)-1));
+go((parseInt(location.hash.slice(1))||1)-1);requestAnimationFrame(n=>{last=n;frame(n)});
+}
+</script>
+</body>
+</html>
