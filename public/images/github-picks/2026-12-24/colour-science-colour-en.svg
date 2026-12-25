@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <title>Colour: building a reproducible vintage-film filter pipeline from colour-science functions</title>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker>
+    <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b5602b"/></marker>
+  </defs>
+  <rect width="800" height="400" fill="#fbfaf7"/>
+  <text x="32" y="44" font-size="20" font-weight="700" fill="#1c1e21">Colour: a reproducible colour-science toolbox</text>
+  <text x="32" y="68" font-size="13" fill="#6b6f76">Replace eyeballed grading with physically grounded steps</text>
+  <rect x="32" y="100" width="172" height="120" rx="10" fill="#e3ebf6" stroke="#1f4e8c"/>
+  <text x="118.0" y="126" font-size="14" font-weight="700" fill="#1f4e8c" text-anchor="middle">RAW / linear RGB</text>
+  <text x="46" y="152" font-size="13" fill="#1c1e21">HQ Camera output</text>
+  <text x="46" y="174" font-size="13" fill="#1c1e21">demosaiced, linear</text>
+  <line x1="207" y1="160" x2="217" y2="160" stroke="#1f4e8c" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="220" y="100" width="172" height="120" rx="10" fill="#e3ebf6" stroke="#1f4e8c"/>
+  <text x="306.0" y="126" font-size="14" font-weight="700" fill="#1f4e8c" text-anchor="middle">White balance, CCT</text>
+  <text x="234" y="152" font-size="13" fill="#1c1e21">CCT ↔ chromaticity</text>
+  <text x="234" y="174" font-size="13" fill="#1c1e21">adaptation (CAT)</text>
+  <line x1="395" y1="160" x2="405" y2="160" stroke="#1f4e8c" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="408" y="100" width="172" height="120" rx="10" fill="#e2f1e8" stroke="#2f7a55"/>
+  <text x="494.0" y="126" font-size="14" font-weight="700" fill="#2f7a55" text-anchor="middle">Colourspace convert</text>
+  <text x="422" y="152" font-size="13" fill="#1c1e21">sRGB, P3, ACES</text>
+  <text x="422" y="174" font-size="13" fill="#1c1e21">Lab, Oklab, ...</text>
+  <line x1="583" y1="160" x2="593" y2="160" stroke="#1f4e8c" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="596" y="100" width="172" height="120" rx="10" fill="#f7e9df" stroke="#b5602b"/>
+  <text x="682.0" y="126" font-size="14" font-weight="700" fill="#b5602b" text-anchor="middle">Film-style LUT</text>
+  <text x="610" y="152" font-size="13" fill="#1c1e21">read/write .cube</text>
+  <text x="610" y="174" font-size="13" fill="#1c1e21">curves, tint, fade</text>
+  <defs><linearGradient id="sp" x1="0" x2="1"><stop offset="0" stop-color="#6a3d9a"/><stop offset="0.2" stop-color="#1f4e8c"/><stop offset="0.4" stop-color="#2f9e8f"/><stop offset="0.55" stop-color="#7cb342"/><stop offset="0.7" stop-color="#e8c547"/><stop offset="0.85" stop-color="#e07b39"/><stop offset="1" stop-color="#b3261e"/></linearGradient></defs>
+  <rect x="32" y="250" width="736" height="110" rx="10" fill="#ffffff" stroke="#cfcac0"/>
+  <text x="48" y="276" font-size="13" fill="#1c1e21" text-anchor="start" font-weight="700">Built on the same spectral data</text>
+  <rect x="48" y="290" width="300" height="22" rx="4" fill="url(#sp)"/>
+  <text x="48" y="330" font-size="12" fill="#6b6f76" text-anchor="start" font-weight="400">380 nm</text>
+  <text x="348" y="330" font-size="12" fill="#6b6f76" text-anchor="end" font-weight="400">780 nm</text>
+  <text x="380" y="300" font-size="13" fill="#1c1e21" text-anchor="start" font-weight="400">· Colour-matching functions, illuminants, ColorChecker</text>
+  <text x="380" y="324" font-size="13" fill="#1c1e21" text-anchor="start" font-weight="400">· Useful for calibrating sensor response and IR-cut filters</text>
+  <text x="380" y="348" font-size="13" fill="#1c1e21" text-anchor="start" font-weight="400">· Works directly on NumPy arrays for batch processing</text>
+  <text x="32" y="384" font-size="12" fill="#6b6f76">Schematic drawn for this site</text>
+</svg>

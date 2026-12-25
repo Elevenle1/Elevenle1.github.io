@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <title>PyMeasure: how instrument drivers, a procedure and live-plotted results fit together</title>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker>
+    <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b5602b"/></marker>
+  </defs>
+  <rect width="800" height="400" fill="#fbfaf7"/>
+  <text x="32" y="44" font-size="20" font-weight="700" fill="#1c1e21">PyMeasure: let Python drive your lab instruments</text>
+  <text x="32" y="68" font-size="13" fill="#6b6f76">Write the procedure once; sweeping, saving and live plotting happen for you</text>
+  <rect x="32" y="96" width="210" height="200" rx="10" fill="#f7e9df" stroke="#b5602b"/>
+  <text x="137.0" y="122" font-size="15" font-weight="700" fill="#b5602b" text-anchor="middle">Instrument drivers</text>
+  <text x="46" y="148" font-size="13" fill="#1c1e21">Keithley SMU</text>
+  <text x="46" y="170" font-size="13" fill="#1c1e21">Thorlabs power meter</text>
+  <text x="46" y="192" font-size="13" fill="#1c1e21">Lock-in amplifier</text>
+  <text x="46" y="214" font-size="13" fill="#1c1e21">TEC, stages, ...</text>
+  <line x1="246" y1="170" x2="300" y2="170" stroke="#b5602b" stroke-width="2" marker-end="url(#arw)"/>
+  <line x1="300" y1="222" x2="246" y2="222" stroke="#b5602b" stroke-width="2" marker-end="url(#arw)"/>
+  <text x="273" y="160" font-size="12" fill="#b5602b" text-anchor="middle" font-weight="400">set</text>
+  <text x="273" y="244" font-size="12" fill="#b5602b" text-anchor="middle" font-weight="400">read</text>
+  <rect x="304" y="96" width="260" height="200" rx="10" fill="#e3ebf6" stroke="#1f4e8c"/>
+  <text x="434.0" y="122" font-size="15" font-weight="700" fill="#1f4e8c" text-anchor="middle">Procedure</text>
+  <text x="318" y="148" font-size="12" fill="#1c1e21" font-family="ui-monospace,Menlo,Consolas,monospace" xml:space="preserve">class Sweep(Procedure):</text>
+  <text x="318" y="170" font-size="12" fill="#1c1e21" font-family="ui-monospace,Menlo,Consolas,monospace" xml:space="preserve">  power = FloatParameter()</text>
+  <text x="318" y="192" font-size="12" fill="#1c1e21" font-family="ui-monospace,Menlo,Consolas,monospace" xml:space="preserve">  def execute(self):</text>
+  <text x="318" y="214" font-size="12" fill="#1c1e21" font-family="ui-monospace,Menlo,Consolas,monospace" xml:space="preserve">    for p in powers:</text>
+  <text x="318" y="236" font-size="12" fill="#1c1e21" font-family="ui-monospace,Menlo,Consolas,monospace" xml:space="preserve">      self.emit('results',...)</text>
+  <line x1="568" y1="196" x2="610" y2="196" stroke="#1f4e8c" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="614" y="96" width="154" height="200" rx="10" fill="#e2f1e8" stroke="#2f7a55"/>
+  <text x="691.0" y="122" font-size="15" font-weight="700" fill="#2f7a55" text-anchor="middle">Results</text>
+  <text x="628" y="148" font-size="13" fill="#1c1e21">CSV file</text>
+  <text x="628" y="170" font-size="13" fill="#1c1e21">live-plot GUI</text>
+  <text x="628" y="192" font-size="13" fill="#1c1e21">queue many runs</text>
+  <rect x="32" y="314" width="736" height="52" rx="10" fill="#ffffff" stroke="#cfcac0"/>
+  <text x="48" y="345" font-size="13" fill="#1c1e21" text-anchor="start" font-weight="400">Jarvis angle: wrap a procedure as a tool function and an AI agent can drive real instruments (add safety limits)</text>
+  <text x="32" y="384" font-size="12" fill="#6b6f76">Schematic drawn for this site</text>
+</svg>

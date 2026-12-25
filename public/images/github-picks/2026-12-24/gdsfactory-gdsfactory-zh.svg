@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <title>GDSFactory 工作流示意：Python 函数生成器件、连接端口、布线并导出 GDS 版图</title>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker>
+    <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b5602b"/></marker>
+  </defs>
+  <rect width="800" height="400" fill="#fbfaf7"/>
+  <text x="32" y="44" font-size="20" font-weight="700" fill="#1c1e21">GDSFactory：用 Python 写芯片版图</text>
+  <text x="32" y="68" font-size="13" fill="#6b6f76">函数 = 可复用器件；改参数就能批量出版图</text>
+  <rect x="32" y="100" width="160" height="150" rx="10" fill="#e3ebf6" stroke="#1f4e8c"/>
+  <text x="112.0" y="126" font-size="15" font-weight="700" fill="#1f4e8c" text-anchor="middle">① 写器件函数</text>
+  <text x="46" y="152" font-size="13" fill="#1c1e21" font-family="ui-monospace,Menlo,Consolas,monospace" xml:space="preserve">@gf.cell</text>
+  <text x="46" y="174" font-size="13" fill="#1c1e21" font-family="ui-monospace,Menlo,Consolas,monospace" xml:space="preserve">def ring(r=10):</text>
+  <text x="46" y="196" font-size="13" fill="#1c1e21" font-family="ui-monospace,Menlo,Consolas,monospace" xml:space="preserve">  ...</text>
+  <line x1="196" y1="175.0" x2="218" y2="175.0" stroke="#1f4e8c" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="222" y="100" width="160" height="150" rx="10" fill="#e3ebf6" stroke="#1f4e8c"/>
+  <text x="302.0" y="126" font-size="15" font-weight="700" fill="#1f4e8c" text-anchor="middle">② 连接端口</text>
+  <text x="236" y="152" font-size="13" fill="#1c1e21">波导 / 光栅 / 环</text>
+  <text x="236" y="174" font-size="13" fill="#1c1e21">端口带位置和朝向</text>
+  <line x1="386" y1="175.0" x2="408" y2="175.0" stroke="#1f4e8c" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="412" y="100" width="160" height="150" rx="10" fill="#e2f1e8" stroke="#2f7a55"/>
+  <text x="492.0" y="126" font-size="15" font-weight="700" fill="#2f7a55" text-anchor="middle">③ 布线 + 检查</text>
+  <text x="426" y="152" font-size="13" fill="#1c1e21">自动布线</text>
+  <text x="426" y="174" font-size="13" fill="#1c1e21">测试几何与网表</text>
+  <line x1="576" y1="175.0" x2="598" y2="175.0" stroke="#1f4e8c" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="602" y="100" width="160" height="150" rx="10" fill="#f7e9df" stroke="#b5602b"/>
+  <text x="682.0" y="126" font-size="15" font-weight="700" fill="#b5602b" text-anchor="middle">④ 导出 GDSII</text>
+  <text x="616" y="152" font-size="13" fill="#1c1e21">hello.gds</text>
+  <text x="616" y="174" font-size="13" fill="#1c1e21">交给流片 / 电子束</text>
+  <text x="616" y="196" font-size="13" fill="#1c1e21">/ 激光直写</text>
+  <rect x="32" y="276" width="736" height="88" rx="10" fill="#ffffff" stroke="#cfcac0"/>
+  <text x="48" y="300" font-size="13" fill="#1c1e21" text-anchor="start" font-weight="700">你可以怎么用</text>
+  <text x="48" y="324" font-size="13" fill="#1c1e21" text-anchor="start" font-weight="400">· 扫描环半径、光栅周期，一次生成整片测试结构阵列</text>
+  <text x="48" y="348" font-size="13" fill="#1c1e21" text-anchor="start" font-weight="400">· 2D 版图可作为端面微结构或衍射元件的掩模 / 写场输入</text>
+  <text x="32" y="384" font-size="12" fill="#6b6f76">示意图，本站自绘</text>
+</svg>

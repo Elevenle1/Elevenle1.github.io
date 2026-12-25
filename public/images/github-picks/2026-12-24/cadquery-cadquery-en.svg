@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <title>CadQuery: a Python script builds a parametric lens barrel, exported to STEP/STL for 3D printing</title>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker>
+    <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b5602b"/></marker>
+  </defs>
+  <rect width="800" height="400" fill="#fbfaf7"/>
+  <text x="32" y="44" font-size="20" font-weight="700" fill="#1c1e21">CadQuery: CAD as code</text>
+  <text x="32" y="68" font-size="13" fill="#6b6f76">Change a lens diameter or spacing and the barrel rebuilds itself</text>
+  <rect x="32" y="96" width="250" height="220" rx="10" fill="#e3ebf6" stroke="#1f4e8c"/>
+  <text x="157.0" y="122" font-size="15" font-weight="700" fill="#1f4e8c" text-anchor="middle">Python script</text>
+  <text x="46" y="148" font-size="13" fill="#1c1e21" font-family="ui-monospace,Menlo,Consolas,monospace" xml:space="preserve">D_lens = 25.4</text>
+  <text x="46" y="170" font-size="13" fill="#1c1e21" font-family="ui-monospace,Menlo,Consolas,monospace" xml:space="preserve">gap = [3.2, 7.5]</text>
+  <text x="46" y="192" font-size="13" fill="#1c1e21" font-family="ui-monospace,Menlo,Consolas,monospace" xml:space="preserve">barrel = (cq.Workplane()</text>
+  <text x="46" y="214" font-size="13" fill="#1c1e21" font-family="ui-monospace,Menlo,Consolas,monospace" xml:space="preserve">  .circle(D_lens/2+2)</text>
+  <text x="46" y="236" font-size="13" fill="#1c1e21" font-family="ui-monospace,Menlo,Consolas,monospace" xml:space="preserve">  .circle(D_lens/2)</text>
+  <text x="46" y="258" font-size="13" fill="#1c1e21" font-family="ui-monospace,Menlo,Consolas,monospace" xml:space="preserve">  .extrude(L))</text>
+  <text x="46" y="280" font-size="13" fill="#1c1e21" font-family="ui-monospace,Menlo,Consolas,monospace" xml:space="preserve">export(barrel, 'b.stl')</text>
+  <line x1="290" y1="206" x2="344" y2="206" stroke="#1f4e8c" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="352" y="96" width="230" height="220" rx="10" fill="#ffffff" stroke="#cfcac0"/>
+  <text x="467" y="122" font-size="15" fill="#1c1e21" text-anchor="middle" font-weight="700">Barrel cross-section</text>
+  <rect x="380" y="146" width="174" height="14" fill="#f7e9df" stroke="#b5602b"/>
+  <rect x="380" y="256" width="174" height="14" fill="#f7e9df" stroke="#b5602b"/>
+  <ellipse cx="410" cy="208" rx="9" ry="46" fill="#e3ebf6" stroke="#1f4e8c"/>
+  <ellipse cx="470" cy="208" rx="9" ry="46" fill="#e3ebf6" stroke="#1f4e8c"/>
+  <ellipse cx="520" cy="208" rx="9" ry="46" fill="#e3ebf6" stroke="#1f4e8c"/>
+  <line x1="372" y1="208" x2="566" y2="208" stroke="#6b6f76" stroke-dasharray="4 4"/>
+  <text x="467" y="296" font-size="12" fill="#6b6f76" text-anchor="middle" font-weight="400">lenses, spacers, grooves</text>
+  <line x1="590" y1="206" x2="644" y2="206" stroke="#1f4e8c" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="652" y="96" width="116" height="220" rx="10" fill="#e2f1e8" stroke="#2f7a55"/>
+  <text x="710.0" y="122" font-size="15" font-weight="700" fill="#2f7a55" text-anchor="middle">Export</text>
+  <text x="666" y="148" font-size="13" fill="#1c1e21">STEP</text>
+  <text x="666" y="170" font-size="13" fill="#1c1e21">STL</text>
+  <text x="666" y="192" font-size="13" fill="#1c1e21">→ 3D print</text>
+  <text x="400" y="346" font-size="13" fill="#1c1e21" text-anchor="middle" font-weight="400">Parameters can come straight from your Zemax lens data (thickness, spacing, clear aperture)</text>
+  <text x="32" y="384" font-size="12" fill="#6b6f76">Schematic drawn for this site</text>
+</svg>
