@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>Figure 的「The Loop」：400 台人形机器人一起练洗碗</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="420" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">Figure 的「The Loop」：400 台人形机器人一起练洗碗</text>
+<text x="32" y="68" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">Figure AI，12 月 22 日公布；在真实世界里做大规模强化学习</text>
+<text x="32" y="406" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；数据来自 Figure 官方博客及 Tech Times、AlphaSignal 的报道</text>
+<rect x="32" y="96" width="212" height="64" rx="8" fill="#f3f1ec"/>
+<text x="46" y="122" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">① 400 台 Figure 03</text>
+<text x="46" y="144" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">在仿家用水槽前洗碗、装碗</text>
+<rect x="300" y="96" width="212" height="64" rx="8" fill="#e3ebf6"/>
+<text x="314" y="122" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="start">② 上传成功和失败</text>
+<text x="314" y="144" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">全队数据汇到一处</text>
+<rect x="300" y="226" width="212" height="64" rx="8" fill="#f7e9df"/>
+<text x="314" y="252" font-size="13.5" fill="#b5602b" font-weight="700" text-anchor="start">③ 微调最大的模型</text>
+<text x="314" y="274" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">强化学习：奖成功、罚失败</text>
+<rect x="32" y="226" width="212" height="64" rx="8" fill="#e2f1e8"/>
+<text x="46" y="252" font-size="13.5" fill="#2f7a55" font-weight="700" text-anchor="start">④ 新策略无线下发</text>
+<text x="46" y="274" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">回到全部 400 台机器人</text>
+<path d="M246,128 L296,128" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M406,162 L406,222" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M298,258 L248,258" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M138,224 L138,164" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="272" y="188" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">每隔</text>
+<text x="272" y="206" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">5 分钟</text>
+<rect x="32" y="312" width="480" height="58" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="46" y="336" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">并行对照实验</text>
+<text x="46" y="357" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">把机队随机分组，每次只改一个训练变量，看策略有没有变好</text>
+<rect x="548" y="96" width="220" height="274" rx="8" fill="#f7e9df"/>
+<text x="564" y="122" font-size="14" fill="#b5602b" font-weight="700" text-anchor="start">还没公布的</text>
+<text x="564" y="154" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">· 任务成功率</text>
+<text x="564" y="182" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">· 练了多久、进步多少</text>
+<text x="564" y="210" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">· 算法和奖励怎么设计</text>
+<text x="564" y="238" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">· 人工介入有多少</text>
+<text x="564" y="266" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">· 设施在哪里</text>
+<text x="564" y="356" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">所以目前只能看作方法展示</text>
+</svg>

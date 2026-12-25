@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>Figure&#x27;s &quot;The Loop&quot;: 400 humanoids practicing dishes together</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="420" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">Figure&#x27;s &quot;The Loop&quot;: 400 humanoids practicing dishes together</text>
+<text x="32" y="68" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">Figure AI, announced December 22; reinforcement learning in the real world, at fleet scale</text>
+<text x="32" y="406" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">Schematic drawn for this site; data from Figure&#x27;s blog and Tech Times and AlphaSignal reports</text>
+<rect x="32" y="96" width="212" height="64" rx="8" fill="#f3f1ec"/>
+<text x="46" y="122" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">1. 400 Figure 03 robots</text>
+<text x="46" y="144" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">wash dishes, load dishwashers</text>
+<rect x="300" y="96" width="212" height="64" rx="8" fill="#e3ebf6"/>
+<text x="314" y="122" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="start">2. Upload wins and fails</text>
+<text x="314" y="144" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">fleet data pooled in one place</text>
+<rect x="300" y="226" width="212" height="64" rx="8" fill="#f7e9df"/>
+<text x="314" y="252" font-size="13.5" fill="#b5602b" font-weight="700" text-anchor="start">3. Fine-tune largest model</text>
+<text x="314" y="274" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">RL: reward success, penalize fails</text>
+<rect x="32" y="226" width="212" height="64" rx="8" fill="#e2f1e8"/>
+<text x="46" y="252" font-size="13.5" fill="#2f7a55" font-weight="700" text-anchor="start">4. Push new policy OTA</text>
+<text x="46" y="274" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">back to all 400 robots</text>
+<path d="M246,128 L296,128" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M406,162 L406,222" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M298,258 L248,258" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M138,224 L138,164" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="272" y="188" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">every</text>
+<text x="272" y="206" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">5 min</text>
+<rect x="32" y="312" width="480" height="58" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="46" y="336" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">Parallel controlled experiments</text>
+<text x="46" y="357" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">Split the fleet into random groups; change one training variable at a time</text>
+<rect x="548" y="96" width="220" height="274" rx="8" fill="#f7e9df"/>
+<text x="564" y="122" font-size="14" fill="#b5602b" font-weight="700" text-anchor="start">Not yet disclosed</text>
+<text x="564" y="154" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">· Task success rate</text>
+<text x="564" y="182" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">· How much it improved</text>
+<text x="564" y="210" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">· Algorithms and rewards</text>
+<text x="564" y="238" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">· How much humans step in</text>
+<text x="564" y="266" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">· Where the facility is</text>
+<text x="564" y="356" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">So for now, a demo of the method</text>
+</svg>

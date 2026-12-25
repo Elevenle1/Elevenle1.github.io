@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>Steering light with a metasurface: solid-state 3D vision for robots</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">Steering light with a metasurface: solid-state 3D vision for robots</text>
+<text x="32" y="68" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">Lumotive and onsemi, December 21; evaluation kits on sale, demo at CES 2027</text>
+<text x="32" y="426" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">Schematic drawn for this site; beams are illustrative, not the real field of view; from Lumotive&#x27;s press release</text>
+<rect x="32" y="168" width="100" height="52" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="82" y="190" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="middle">TX10</text>
+<text x="82" y="208" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">illuminator</text>
+<path d="M134,194 L150,194" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="154" y="120" width="16" height="150" rx="3" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.2"/>
+<line x1="156" y1="128" x2="168" y2="128" stroke="#1f4e8c" stroke-width="1.2"/>
+<line x1="156" y1="144" x2="168" y2="144" stroke="#1f4e8c" stroke-width="1.2"/>
+<line x1="156" y1="160" x2="168" y2="160" stroke="#1f4e8c" stroke-width="1.2"/>
+<line x1="156" y1="176" x2="168" y2="176" stroke="#1f4e8c" stroke-width="1.2"/>
+<line x1="156" y1="192" x2="168" y2="192" stroke="#1f4e8c" stroke-width="1.2"/>
+<line x1="156" y1="208" x2="168" y2="208" stroke="#1f4e8c" stroke-width="1.2"/>
+<line x1="156" y1="224" x2="168" y2="224" stroke="#1f4e8c" stroke-width="1.2"/>
+<line x1="156" y1="240" x2="168" y2="240" stroke="#1f4e8c" stroke-width="1.2"/>
+<line x1="156" y1="256" x2="168" y2="256" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="162" y="112" font-size="12.5" fill="#1f4e8c" font-weight="700" text-anchor="middle">LCM metasurface</text>
+<path d="M170,195 L382,116 L382,132 Z" fill="#b5602b" fill-opacity="0.10"/>
+<path d="M172,195 L380,124" fill="none" stroke="#b5602b" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="384" y="112" width="96" height="32" rx="8" fill="#f7e9df"/>
+<text x="432" y="133" font-size="13" fill="#b5602b" font-weight="700" text-anchor="middle">Person</text>
+<path d="M170,195 L382,200 L382,216 Z" fill="#b5602b" fill-opacity="0.10"/>
+<path d="M172,195 L380,208" fill="none" stroke="#b5602b" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="384" y="196" width="96" height="32" rx="8" fill="#f7e9df"/>
+<text x="432" y="217" font-size="13" fill="#b5602b" font-weight="700" text-anchor="middle">Obstacle</text>
+<path d="M170,195 L382,284 L382,300 Z" fill="#b5602b" fill-opacity="0.10"/>
+<path d="M172,195 L380,292" fill="none" stroke="#b5602b" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="384" y="280" width="96" height="32" rx="8" fill="#f7e9df"/>
+<text x="432" y="301" font-size="13" fill="#b5602b" font-weight="700" text-anchor="middle">Floor</text>
+<rect x="32" y="300" width="124" height="52" rx="8" fill="#e2f1e8"/>
+<text x="94" y="322" font-size="13" fill="#2f7a55" font-weight="700" text-anchor="middle">AF0130</text>
+<text x="94" y="340" font-size="12" fill="#1c1e21" font-weight="400" text-anchor="middle">iToF depth sensor</text>
+<path d="M384,330 C300,350 230,342 160,330" fill="none" stroke="#2f7a55" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="260" y="370" font-size="12" fill="#2f7a55" font-weight="400" text-anchor="middle">reflected light → distance from time of flight</text>
+<text x="32" y="398" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">Software decides where to concentrate light; no moving parts</text>
+<rect x="508" y="92" width="260" height="112" rx="8" fill="#e3ebf6"/>
+<text x="522" y="116" font-size="13.5" fill="#1f4e8c" font-weight="700" text-anchor="start">Close to your own research</text>
+<text x="522" y="135" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">Metasurfaces shape phase with</text>
+<text x="522" y="154" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">subwavelength structures. A CGH</text>
+<text x="522" y="173" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">is a fixed phase pattern; the LCM</text>
+<text x="522" y="192" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">is one you can rewrite live.</text>
+<rect x="508" y="214" width="260" height="74" rx="8" fill="#f7e9df"/>
+<text x="522" y="238" font-size="13.5" fill="#b5602b" font-weight="700" text-anchor="start">Not yet disclosed</text>
+<text x="522" y="257" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">Range, resolution, field of view, price</text>
+<rect x="508" y="298" width="260" height="80" rx="8" fill="#e2f1e8"/>
+<text x="522" y="322" font-size="13.5" fill="#2f7a55" font-weight="700" text-anchor="start">Aimed at</text>
+<text x="522" y="341" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">Warehouse robots and humanoids:</text>
+<text x="522" y="360" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">navigation and mapping</text>
+</svg>
