@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>AI 编造的参考文献，正在流进论文</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="420" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">AI 编造的参考文献，正在流进论文</text>
+<text x="32" y="68" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">Nature，12 月 23 日：检查 arXiv、bioRxiv、SSRN、PubMed Central 共 550 万篇论文</text>
+<text x="32" y="406" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；数据来自 Nature 论文（Zhao、Wang、Yin 等）及 Tech Times、Unite.AI 的报道</text>
+<rect x="32" y="92" width="230" height="66" rx="8" fill="#f7e9df"/>
+<text x="46" y="122" font-size="22" fill="#b5602b" font-weight="700" text-anchor="start">约 12.8 万条</text>
+<text x="46" y="144" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">2025 年估计的虚构引用（保守估计）</text>
+<rect x="32" y="170" width="230" height="66" rx="8" fill="#e3ebf6"/>
+<text x="46" y="200" font-size="22" fill="#1f4e8c" font-weight="700" text-anchor="start">6.2 倍</text>
+<text x="46" y="222" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">arXiv 被拒稿 vs 被接收稿的比例</text>
+<rect x="32" y="248" width="230" height="66" rx="8" fill="#e3ebf6"/>
+<text x="46" y="278" font-size="22" fill="#1f4e8c" font-weight="700" text-anchor="start">46%</text>
+<text x="46" y="300" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">bioRxiv 里的假引用活到正式发表</text>
+<text x="32" y="350" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">bioRxiv 单作者论文：是整体的 13 倍</text>
+<text x="32" y="372" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">名单里的作者名也常常对不上真人</text>
+<text x="300" y="104" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">2025 年下半年，超出基线的「查无此文」比例</text>
+<text x="300" y="124" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="start">各库和自己 2022 年前的基线比，不能用来排名</text>
+<text x="300" y="165" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">SSRN</text>
+<rect x="430" y="150" width="280.0" height="22" rx="3" fill="#b5602b"/>
+<text x="718.0" y="166" font-size="13" fill="#b5602b" font-weight="700" text-anchor="start">1.71%</text>
+<text x="300" y="207" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">arXiv</text>
+<rect x="430" y="192" width="63.85964912280702" height="22" rx="3" fill="#1f4e8c"/>
+<text x="501.859649122807" y="208" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">0.39%</text>
+<text x="300" y="249" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">PubMed Central</text>
+<rect x="430" y="234" width="49.12280701754386" height="22" rx="3" fill="#1f4e8c"/>
+<text x="487.1228070175439" y="250" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">0.30%</text>
+<text x="300" y="291" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">bioRxiv</text>
+<rect x="430" y="276" width="26.198830409356727" height="22" rx="3" fill="#1f4e8c"/>
+<text x="464.19883040935673" y="292" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">0.16%</text>
+<rect x="300" y="324" width="468" height="56" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="314" y="347" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">2022 年底前一直很低，之后上升，2024 年中起最陡</text>
+<text x="314" y="368" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">同行评审没拦住近一半；作者称是相关性，不是因果</text>
+</svg>

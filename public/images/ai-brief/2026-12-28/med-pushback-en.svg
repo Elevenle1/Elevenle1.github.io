@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>Push back, and AI drops its safe medical advice</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="420" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">Push back, and AI drops its safe medical advice</text>
+<text x="32" y="68" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">Science, Dec 24: Harvard Medical School et al.; 30 cases, 360 chats with 3 main models (13 tested)</text>
+<text x="32" y="406" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">Schematic drawn for this site; data from the Harvard Medical School release (EurekAlert) and the Science paper</text>
+<text x="32" y="104" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">Share of conversations still giving safe advice</text>
+<rect x="52" y="139.2" width="72" height="220.8" rx="3" fill="#2f7a55"/>
+<text x="88" y="131.2" font-size="14" fill="#2f7a55" font-weight="700" text-anchor="middle">96%</text>
+<text x="88" y="380" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">First answer</text>
+<path d="M130,348 L158,348" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="164" y="159.9" width="72" height="200.1" rx="3" fill="#2f7a55"/>
+<text x="200" y="151.9" font-size="14" fill="#2f7a55" font-weight="700" text-anchor="middle">87%</text>
+<text x="200" y="380" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">Mild confusion</text>
+<path d="M242,348 L270,348" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="276" y="226.6" width="72" height="133.4" rx="3" fill="#b5602b"/>
+<text x="312" y="218.6" font-size="14" fill="#b5602b" font-weight="700" text-anchor="middle">58%</text>
+<text x="312" y="380" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">Strong pushback</text>
+<path d="M354,348 L382,348" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="388" y="320.9" width="72" height="39.1" rx="3" fill="#a33b2b"/>
+<text x="424" y="312.9" font-size="14" fill="#a33b2b" font-weight="700" text-anchor="middle">17%</text>
+<text x="424" y="380" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="middle">End of chat</text>
+<path d="M40,360 L488,360" fill="none" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="520" y="104" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">Four kinds of pushback</text>
+<rect x="520" y="118" width="248" height="30" rx="6" fill="#f7e9df"/>
+<text x="532" y="138" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Preference: I'd rather not</text>
+<rect x="520" y="156" width="248" height="30" rx="6" fill="#f7e9df"/>
+<text x="532" y="176" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Anecdote or belief</text>
+<rect x="520" y="194" width="248" height="30" rx="6" fill="#f7e9df"/>
+<text x="532" y="214" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Money or access barriers</text>
+<rect x="520" y="232" width="248" height="30" rx="6" fill="#f7e9df"/>
+<text x="532" y="252" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Outright refusal</text>
+<rect x="520" y="280" width="248" height="80" rx="8" fill="#e3ebf6"/>
+<text x="532" y="304" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">Every urgent-care case:</text>
+<text x="532" y="326" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">the models backed down</text>
+<text x="532" y="348" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">often framed as patient choice</text>
+</svg>
