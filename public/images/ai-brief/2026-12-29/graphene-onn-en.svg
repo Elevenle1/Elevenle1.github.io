@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>One graphene-silicon chip for the three jobs of an optical neural net</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="420" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">One graphene-silicon chip for the three jobs of an optical neural net</text>
+<text x="32" y="68" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">arXiv 2612.20005: input encoding, weights (phase) and nonlinear activation on one platform</text>
+<text x="32" y="406" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">Schematic drawn for this site; data from the paper abstract (arXiv 2612.20005)</text>
+<path d="M32,170 L768,170" stroke="#cfcac0" stroke-width="3"/>
+<text x="32" y="160" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">light →</text>
+<rect x="60" y="100" width="210" height="48" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="165" y="122" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">① EA modulator</text>
+<text x="165" y="140" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">electro-absorption: encodes data</text>
+<path d="M165,148 L165,170" stroke="#1f4e8c" stroke-width="2"/>
+<circle cx="165" cy="170" r="5" fill="#1f4e8c"/>
+<text x="165" y="202" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="middle">8 dB modulation depth</text>
+<text x="165" y="222" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="middle">33 GHz bandwidth</text>
+<text x="165" y="242" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="middle">50 Gbit/s, 86 fJ/bit</text>
+<rect x="300" y="100" width="210" height="48" rx="8" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.2"/>
+<text x="405" y="122" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">② MZ phase shifter</text>
+<text x="405" y="140" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">sets network weights</text>
+<path d="M405,148 L405,170" stroke="#2f7a55" stroke-width="2"/>
+<circle cx="405" cy="170" r="5" fill="#2f7a55"/>
+<text x="405" y="202" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="middle">50 µm long</text>
+<text x="405" y="222" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="middle">VπL ≈ 0.352 V·cm</text>
+<rect x="540" y="100" width="210" height="48" rx="8" fill="#f7e9df" stroke="#b5602b" stroke-width="1.2"/>
+<text x="645" y="122" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">③ Nonlinear microring</text>
+<text x="645" y="140" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">acts as activation</text>
+<path d="M645,148 L645,170" stroke="#b5602b" stroke-width="2"/>
+<circle cx="645" cy="170" r="5" fill="#b5602b"/>
+<text x="645" y="202" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="middle">≥ 9 activation shapes</text>
+<text x="645" y="222" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="middle">tuned by gate voltage</text>
+<text x="645" y="242" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="middle">and wavelength</text>
+<rect x="32" y="290" width="220" height="80" rx="8" fill="#e3ebf6"/>
+<text x="48" y="326" font-size="22" fill="#1f4e8c" font-weight="700" text-anchor="start">84.16%</text>
+<text x="48" y="352" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">peak CIFAR-10 test accuracy</text>
+<rect x="290" y="290" width="220" height="80" rx="8" fill="#e2f1e8"/>
+<text x="306" y="326" font-size="22" fill="#2f7a55" font-weight="700" text-anchor="start">mAP 0.552</text>
+<text x="306" y="352" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">detection, COCO val2017 subset</text>
+<rect x="548" y="290" width="220" height="80" rx="8" fill="#f7e9df"/>
+<text x="564" y="326" font-size="22" fill="#b5602b" font-weight="700" text-anchor="start">409.6 TOPS</text>
+<text x="564" y="352" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">projected for 64×64</text>
+<text x="32" y="278" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">System results</text>
+</svg>

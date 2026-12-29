@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>ETA-RL-27B：在仿真里靠强化学习练出来的机器人智能体</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="420" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">ETA-RL-27B：在仿真里靠强化学习练出来的机器人智能体</text>
+<text x="32" y="68" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">OpenMOSS 开源权重（Apache 2.0）；不用人类示范数据，成绩全部来自仿真</text>
+<text x="32" y="406" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；数据来自 Hugging Face 模型页 OpenMOSS-Team/ETA-RL-27B</text>
+<text x="32" y="104" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">训练循环</text>
+<rect x="32" y="118" width="270" height="58" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="167" y="143" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">多视角 RGB/RGB-D + 本体状态</text>
+<text x="167" y="163" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">相机画面和关节读数</text>
+<rect x="32" y="198" width="270" height="58" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="167" y="223" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">27B 多模态模型</text>
+<text x="167" y="243" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">写代码，经 MCP 调机器人接口</text>
+<rect x="32" y="278" width="270" height="58" rx="8" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.2"/>
+<text x="167" y="303" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">仿真环境</text>
+<text x="167" y="323" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">LIBERO、RoboSuite、RoboTwin 等</text>
+<path d="M167,178 L167,196" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M167,258 L167,276" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M304,307 L330,307 L330,227 L306,227" fill="none" stroke="#6b6f76" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="336" y="262" font-size="12" fill="#b5602b" font-weight="700" text-anchor="start">可验证</text>
+<text x="336" y="278" font-size="12" fill="#b5602b" font-weight="700" text-anchor="start">奖励</text>
+<text x="32" y="368" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">从 Qwen3.8-27B 微调；上下文 262K token</text>
+<text x="420" y="104" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">仿真成功率</text>
+<text x="420" y="137" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">LIBERO-Std</text>
+<rect x="530" y="122" width="200" height="20" rx="3" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<rect x="530" y="122" width="173.84" height="20" rx="3" fill="#1f4e8c"/>
+<text x="738" y="137" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">86.9%</text>
+<text x="420" y="167" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">RoboSuite</text>
+<rect x="530" y="152" width="200" height="20" rx="3" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<rect x="530" y="152" width="149.1" height="20" rx="3" fill="#1f4e8c"/>
+<text x="738" y="167" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">74.5%</text>
+<text x="420" y="197" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">RoboTwin 2.0</text>
+<rect x="530" y="182" width="200" height="20" rx="3" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<rect x="530" y="182" width="132.0" height="20" rx="3" fill="#1f4e8c"/>
+<text x="738" y="197" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">66.0%</text>
+<text x="420" y="227" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">RoboCasa</text>
+<rect x="530" y="212" width="200" height="20" rx="3" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<rect x="530" y="212" width="121.7" height="20" rx="3" fill="#1f4e8c"/>
+<text x="738" y="227" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">60.9%</text>
+<rect x="420" y="250" width="348" height="56" rx="8" fill="#e3ebf6"/>
+<text x="434" y="276" font-size="18" fill="#1f4e8c" font-weight="700" text-anchor="start">总计 79.3%</text>
+<text x="434" y="296" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">1736/2190 局，438 个任务</text>
+<rect x="420" y="316" width="348" height="62" rx="8" fill="#f7e9df"/>
+<text x="434" y="340" font-size="14" fill="#b5602b" font-weight="700" text-anchor="start">没见过的 VLABench：23.9% → 76.0%</text>
+<text x="434" y="362" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">基座模型 → 强化学习之后；尚无真机结果</text>
+</svg>
