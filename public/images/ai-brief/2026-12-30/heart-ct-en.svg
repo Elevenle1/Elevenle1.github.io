@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>AI reads hidden artery inflammation from routine CT</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="400" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">AI reads hidden artery inflammation from routine CT</text>
+<text x="32" y="68" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">One extra risk signal from scans hospitals already take</text>
+<text x="32" y="104" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">Before: to measure artery inflammation</text>
+<rect x="32" y="118" width="330" height="66" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="52" y="145" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">Coronary CT angiography (CCTA)</text>
+<text x="52" y="167" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">needs injected contrast dye; costlier, rarer</text>
+<text x="32" y="216" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">Now: routine calcium-score CT</text>
+<rect x="32" y="230" width="150" height="66" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="107" y="257" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">Non-contrast CT</text>
+<text x="107" y="279" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">no dye</text>
+<path d="M184,263 L210,263" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="212" y="230" width="150" height="66" rx="8" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.2"/>
+<text x="287" y="257" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">AI model</text>
+<text x="287" y="279" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">inflammation score</text>
+<text x="32" y="326" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Scores performed similarly to CCTA,</text>
+<text x="32" y="346" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">and predict risk independently of calcium</text>
+<text x="420" y="104" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">Study cohort (~7-year follow-up)</text>
+<rect x="420" y="118" width="112" height="66" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="476" y="147" font-size="19" fill="#1f4e8c" font-weight="700" text-anchor="middle">19,110</text>
+<text x="476" y="170" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="middle">patients</text>
+<rect x="542" y="118" width="112" height="66" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="598" y="147" font-size="19" fill="#b5602b" font-weight="700" text-anchor="middle">1,727</text>
+<text x="598" y="170" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="middle">major events</text>
+<rect x="664" y="118" width="112" height="66" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="720" y="147" font-size="19" fill="#b5602b" font-weight="700" text-anchor="middle">536</text>
+<text x="720" y="170" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="middle">cardiac deaths</text>
+<rect x="420" y="214" width="356" height="82" rx="8" fill="#f7e9df" stroke="#b5602b" stroke-width="1.2"/>
+<text x="436" y="242" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">More than half of the major events</text>
+<text x="436" y="264" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">hit people with little or no calcium</text>
+<text x="436" y="284" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">— whom the usual marker rates as low risk</text>
+<text x="420" y="326" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Led by Oxford, with 27 institutions</text>
+<text x="420" y="346" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Published in JAMA Cardiology</text>
+<text x="32" y="386" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">Schematic drawn for this site; data from The Guardian and Mirror reports, Dec 29–30, 2026</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>AI 从常规 CT 里读出「看不见」的冠脉炎症</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="400" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">AI 从常规 CT 里读出「看不见」的冠脉炎症</text>
+<text x="32" y="68" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">同一张平扫图，多提取一个风险信号</text>
+<text x="32" y="104" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">以前：要测冠脉炎症</text>
+<rect x="32" y="118" width="330" height="66" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="52" y="145" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">冠脉 CT 血管造影（CCTA）</text>
+<text x="52" y="167" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">需要注射造影剂，更贵、做得少</text>
+<text x="32" y="216" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">现在：用常规的钙化积分 CT</text>
+<rect x="32" y="230" width="150" height="66" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="107" y="257" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">平扫 CT</text>
+<text x="107" y="279" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">不打造影剂</text>
+<path d="M184,263 L210,263" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="212" y="230" width="150" height="66" rx="8" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.2"/>
+<text x="287" y="257" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="middle">AI 模型</text>
+<text x="287" y="279" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="middle">读出炎症评分</text>
+<text x="32" y="326" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">评分表现与 CCTA 测量相近，</text>
+<text x="32" y="346" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">且不依赖钙化多少、能单独预测风险</text>
+<text x="420" y="104" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">验证队列（约 7 年随访）</text>
+<rect x="420" y="118" width="112" height="66" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="476" y="147" font-size="19" fill="#1f4e8c" font-weight="700" text-anchor="middle">19,110</text>
+<text x="476" y="170" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">名患者</text>
+<rect x="542" y="118" width="112" height="66" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="598" y="147" font-size="19" fill="#b5602b" font-weight="700" text-anchor="middle">1,727</text>
+<text x="598" y="170" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">重大心血管事件</text>
+<rect x="664" y="118" width="112" height="66" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="720" y="147" font-size="19" fill="#b5602b" font-weight="700" text-anchor="middle">536</text>
+<text x="720" y="170" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">心血管死亡</text>
+<rect x="420" y="214" width="356" height="82" rx="8" fill="#f7e9df" stroke="#b5602b" stroke-width="1.2"/>
+<text x="436" y="242" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">超过一半的重大事件，</text>
+<text x="436" y="264" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">发生在钙化很少或为零的人身上</text>
+<text x="436" y="284" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">——传统指标会把他们判为低风险</text>
+<text x="420" y="326" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">牛津大学牵头，27 家机构参与</text>
+<text x="420" y="346" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">论文发表于 JAMA Cardiology</text>
+<text x="32" y="386" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；数据来自 The Guardian 与 Mirror 2026-12-29/30 报道</text>
+</svg>

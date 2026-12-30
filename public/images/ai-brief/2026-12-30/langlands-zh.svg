@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>AI 辅助的朗兰兹证明：声称很大，验证还在路上</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">AI 辅助的朗兰兹证明：声称很大，验证还在路上</text>
+<text x="32" y="68" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">GitHub 账号 constantterm 匿名发布；尚未经同行评审</text>
+<text x="32" y="104" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">朗兰兹互反律：已证到哪一步</text>
+<rect x="32" y="120" width="330" height="62" rx="8" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.2"/>
+<text x="52" y="158" font-size="20" fill="#2f7a55" font-weight="700" text-anchor="start">GL(1)</text>
+<text x="130" y="147" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">数域上已完全证明</text>
+<text x="130" y="167" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">类域论</text>
+<path d="M197,184 L197,200" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="32" y="204" width="330" height="62" rx="8" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.2"/>
+<text x="52" y="242" font-size="20" fill="#2f7a55" font-weight="700" text-anchor="start">GL(2)</text>
+<text x="130" y="231" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">部分证明</text>
+<text x="130" y="251" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">Wiles 1995 等</text>
+<path d="M197,268 L197,284" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="32" y="288" width="330" height="62" rx="8" fill="#f7e9df" stroke="#b5602b" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="52" y="326" font-size="20" fill="#b5602b" font-weight="700" text-anchor="start">GL(n)</text>
+<text x="130" y="315" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">本次声称：一般情形</text>
+<text x="130" y="335" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">2026-12-29，匿名发布</text>
+<text x="32" y="392" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">仓库还列出 GL(n) 的广义黎曼猜想、拉马努金猜想等结果</text>
+<text x="420" y="104" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">规模</text>
+<rect x="420" y="118" width="112" height="62" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="476" y="145" font-size="17" fill="#1f4e8c" font-weight="700" text-anchor="middle">1800 万+</text>
+<text x="476" y="166" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">行 Lean 代码</text>
+<rect x="542" y="118" width="112" height="62" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="598" y="145" font-size="17" fill="#1f4e8c" font-weight="700" text-anchor="middle">37,779</text>
+<text x="598" y="166" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">行「题面」定义</text>
+<rect x="664" y="118" width="112" height="62" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="720" y="145" font-size="17" fill="#1f4e8c" font-weight="700" text-anchor="middle">99.7 GB</text>
+<text x="720" y="166" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">验证导出文件</text>
+<text x="420" y="214" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">MIT 的 Sutherland 用 8 项检查复核（12-29 上午）</text>
+<rect x="420" y="228" width="38" height="26" rx="4" fill="#2f7a55"/>
+<rect x="464" y="228" width="38" height="26" rx="4" fill="#2f7a55"/>
+<rect x="508" y="228" width="38" height="26" rx="4" fill="#2f7a55"/>
+<rect x="552" y="228" width="38" height="26" rx="4" fill="#2f7a55"/>
+<rect x="596" y="228" width="38" height="26" rx="4" fill="#2f7a55"/>
+<rect x="640" y="228" width="38" height="26" rx="4" fill="#1f4e8c"/>
+<rect x="684" y="228" width="38" height="26" rx="4" fill="#cfcac0"/>
+<rect x="728" y="228" width="38" height="26" rx="4" fill="#cfcac0"/>
+<rect x="420" y="268" width="12" height="12" rx="2" fill="#2f7a55"/>
+<text x="438" y="279" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">5 项通过</text>
+<rect x="510" y="268" width="12" height="12" rx="2" fill="#1f4e8c"/>
+<text x="528" y="279" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">1 项运行中</text>
+<rect x="610" y="268" width="12" height="12" rx="2" fill="#cfcac0"/>
+<text x="628" y="279" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">2 项文件太大无结论</text>
+<rect x="420" y="300" width="348" height="76" rx="8" fill="#f7e9df" stroke="#b5602b" stroke-width="1.2"/>
+<text x="434" y="324" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">检查只能证明：代码确实证出了题面的命题</text>
+<text x="434" y="345" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">题面定义是否等于真正的数学含义，</text>
+<text x="434" y="364" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">是另一个问题</text>
+<text x="32" y="426" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；数据来自 SiliconANGLE 2026-12-29 报道</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>An AI-assisted Langlands proof: big claim, checks under way</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="440" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">An AI-assisted Langlands proof: big claim, checks under way</text>
+<text x="32" y="68" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">Posted anonymously by GitHub user constantterm; not peer reviewed</text>
+<text x="32" y="104" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">Langlands reciprocity: how far it was proved</text>
+<rect x="32" y="120" width="330" height="62" rx="8" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.2"/>
+<text x="52" y="158" font-size="20" fill="#2f7a55" font-weight="700" text-anchor="start">GL(1)</text>
+<text x="130" y="147" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">fully proved over number fields</text>
+<text x="130" y="167" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">class field theory</text>
+<path d="M197,184 L197,200" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="32" y="204" width="330" height="62" rx="8" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.2"/>
+<text x="52" y="242" font-size="20" fill="#2f7a55" font-weight="700" text-anchor="start">GL(2)</text>
+<text x="130" y="231" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">partly proved</text>
+<text x="130" y="251" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">Wiles 1995 and others</text>
+<path d="M197,268 L197,284" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="32" y="288" width="330" height="62" rx="8" fill="#f7e9df" stroke="#b5602b" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="52" y="326" font-size="20" fill="#b5602b" font-weight="700" text-anchor="start">GL(n)</text>
+<text x="130" y="315" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">claimed now: general case</text>
+<text x="130" y="335" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">Dec 29, 2026, anonymous</text>
+<text x="32" y="392" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">The repo also lists GRH and Ramanujan for GL(n)</text>
+<text x="420" y="104" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">Size</text>
+<rect x="420" y="118" width="112" height="62" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="476" y="145" font-size="17" fill="#1f4e8c" font-weight="700" text-anchor="middle">18M+</text>
+<text x="476" y="166" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="middle">lines of Lean</text>
+<rect x="542" y="118" width="112" height="62" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="598" y="145" font-size="17" fill="#1f4e8c" font-weight="700" text-anchor="middle">37,779</text>
+<text x="598" y="166" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="middle">challenge-file lines</text>
+<rect x="664" y="118" width="112" height="62" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="720" y="145" font-size="17" fill="#1f4e8c" font-weight="700" text-anchor="middle">99.7 GB</text>
+<text x="720" y="166" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="middle">verification export</text>
+<text x="420" y="214" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">Sutherland (MIT) runs 8 checks (Dec 29 a.m.)</text>
+<rect x="420" y="228" width="38" height="26" rx="4" fill="#2f7a55"/>
+<rect x="464" y="228" width="38" height="26" rx="4" fill="#2f7a55"/>
+<rect x="508" y="228" width="38" height="26" rx="4" fill="#2f7a55"/>
+<rect x="552" y="228" width="38" height="26" rx="4" fill="#2f7a55"/>
+<rect x="596" y="228" width="38" height="26" rx="4" fill="#2f7a55"/>
+<rect x="640" y="228" width="38" height="26" rx="4" fill="#1f4e8c"/>
+<rect x="684" y="228" width="38" height="26" rx="4" fill="#cfcac0"/>
+<rect x="728" y="228" width="38" height="26" rx="4" fill="#cfcac0"/>
+<rect x="420" y="268" width="12" height="12" rx="2" fill="#2f7a55"/>
+<text x="438" y="279" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">5 passed</text>
+<rect x="502" y="268" width="12" height="12" rx="2" fill="#1f4e8c"/>
+<text x="520" y="279" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">1 running</text>
+<rect x="594" y="268" width="12" height="12" rx="2" fill="#cfcac0"/>
+<text x="612" y="279" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">2 no verdict (too large)</text>
+<rect x="420" y="300" width="348" height="76" rx="8" fill="#f7e9df" stroke="#b5602b" stroke-width="1.2"/>
+<text x="434" y="324" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="start">Checks show the code proves the stated claims;</text>
+<text x="434" y="345" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">whether those definitions mean what their</text>
+<text x="434" y="364" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">names say is a separate question</text>
+<text x="32" y="426" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">Schematic drawn for this site; data from SiliconANGLE, Dec 29, 2026</text>
+</svg>
