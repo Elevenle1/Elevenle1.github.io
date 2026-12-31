@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>Google: code from two Gemini 4 models was stolen</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="400" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">Google: code from two Gemini 4 models was stolen</text>
+<text x="32" y="68" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">Over Christmas, an attacker copied code from a standalone cloud test environment</text>
+<text x="32" y="104" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">What happened</text>
+<rect x="32" y="118" width="340" height="56" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="48" y="142" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">Employee-credential flaw</text>
+<text x="48" y="162" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">details not disclosed</text>
+<path d="M202,175 L202,191" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="32" y="192" width="340" height="56" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="48" y="216" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">Standalone cloud test env</text>
+<text x="48" y="236" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">separate from production</text>
+<path d="M202,249 L202,265" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="32" y="266" width="340" height="56" rx="8" fill="#f7e9df" stroke="#b5602b" stroke-width="1.2"/>
+<text x="48" y="290" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">Code copied</text>
+<text x="48" y="310" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">Gemini 4 Hydrogen / Carbon</text>
+<text x="420" y="104" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">Google says it found no sign of</text>
+<rect x="420" y="118" width="348" height="130" rx="8" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.2"/>
+<text x="438" y="146" font-size="13.5" fill="#1c1e21" font-weight="400" text-anchor="start">✕  tampering with the models</text>
+<text x="438" y="173" font-size="13.5" fill="#1c1e21" font-weight="400" text-anchor="start">✕  insider involvement</text>
+<text x="438" y="200" font-size="13.5" fill="#1c1e21" font-weight="400" text-anchor="start">✕  access to customer, user or training data</text>
+<text x="438" y="227" font-size="13.5" fill="#1c1e21" font-weight="400" text-anchor="start">✕  reach into other models, incl. unreleased ones</text>
+<text x="420" y="280" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">Timeline</text>
+<circle cx="428" cy="299" r="4" fill="#1f4e8c"/>
+<text x="442" y="304" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Dec 24–25  attack takes place</text>
+<circle cx="428" cy="321" r="4" fill="#1f4e8c"/>
+<text x="442" y="326" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Access blocked; working with law enforcement</text>
+<circle cx="428" cy="343" r="4" fill="#1f4e8c"/>
+<text x="442" y="348" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Dec 29  Alphabet files 8-K with the SEC</text>
+<text x="32" y="350" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="start">Code volume and weights: not disclosed</text>
+<text x="32" y="386" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">Schematic drawn for this site; facts from BleepingComputer, 2026-12-29</text>
+</svg>

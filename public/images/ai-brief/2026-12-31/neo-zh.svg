@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>1X NEO 开始进家：先给亲友，开发者等到 2027</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="420" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">1X NEO 开始进家：先给亲友，开发者等到 2027</text>
+<text x="32" y="68" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">家用人形机器人的交付分几步走，远程操控模式已经去掉</text>
+<text x="32" y="104" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">交付顺序</text>
+<rect x="32" y="116" width="380" height="52" rx="8" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.2"/>
+<text x="48" y="138" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">① 2026 年 12 月</text>
+<text x="48" y="157" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">预订过的 1X 亲友，旧金山湾区</text>
+<path d="M222,169 L222,181" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="32" y="182" width="380" height="52" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="48" y="204" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">② 2027 年</text>
+<text x="48" y="223" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">开发者（需预订 + 申请获批）</text>
+<path d="M222,235 L222,247" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="32" y="248" width="380" height="52" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="48" y="270" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">③ 时间待定</text>
+<text x="48" y="289" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">其他预订家庭</text>
+<path d="M222,301 L222,313" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="32" y="314" width="380" height="52" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="48" y="336" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">④ 之后</text>
+<text x="48" y="355" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">美国以外地区</text>
+<text x="444" y="104" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">关键数字与变化</text>
+<rect x="444" y="118" width="156" height="90" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="522" y="158" font-size="20" fill="#1f4e8c" font-weight="700" text-anchor="middle">10,000+</text>
+<text x="522" y="180" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">开放预订 5 天内</text>
+<rect x="610" y="118" width="156" height="90" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="688" y="158" font-size="20" fill="#b5602b" font-weight="700" text-anchor="middle">$20,000</text>
+<text x="688" y="180" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">或每月 $499 订阅</text>
+<rect x="444" y="222" width="156" height="90" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="522" y="262" font-size="20" fill="#b5602b" font-weight="700" text-anchor="middle">已移除</text>
+<text x="522" y="284" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">员工远程操控模式</text>
+<rect x="610" y="222" width="156" height="90" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="688" y="262" font-size="20" fill="#2f7a55" font-weight="700" text-anchor="middle">本地运行</text>
+<text x="688" y="284" font-size="12" fill="#6b6f76" font-weight="400" text-anchor="middle">精简世界模型 + 导航</text>
+<text x="444" y="346" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">洛杉矶等开了服务中心再进（计划 2027）</text>
+<text x="444" y="366" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">车主仍可用手柄、键盘或 Quest 3 自己操控</text>
+<text x="32" y="406" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；信息来自 Humanoids Daily 2026-12-29 报道</text>
+</svg>

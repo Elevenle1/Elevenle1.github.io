@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>Moore Threads' new AI stack: from one GPU to 100,000</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="420" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">Moore Threads' new AI stack: from one GPU to 100,000</text>
+<text x="32" y="68" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">Unveiled Dec 29; all performance figures are company claims, not independently verified</text>
+<rect x="32" y="90" width="190" height="56" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="48" y="114" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">MTT S6000 GPU</text>
+<text x="48" y="134" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">1 GPU</text>
+<text x="242" y="123" font-size="13.5" fill="#1c1e21" font-weight="400" text-anchor="start">3x the AI compute of the S5000; FP4 to FP64</text>
+<path d="M80,147 L80,155" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="32" y="156" width="230" height="56" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="48" y="180" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">SGX6000H server</text>
+<text x="48" y="200" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">16 GPUs</text>
+<text x="282" y="189" font-size="13.5" fill="#1c1e21" font-weight="400" text-anchor="start">5x the training performance of the SGX5000</text>
+<path d="M80,213 L80,221" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="32" y="222" width="270" height="56" rx="8" fill="#f7e9df" stroke="#b5602b" stroke-width="1.2"/>
+<text x="48" y="246" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">MTT C256 supernode</text>
+<text x="48" y="266" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">256 GPUs</text>
+<text x="322" y="255" font-size="13.5" fill="#1c1e21" font-weight="400" text-anchor="start">Liquid-cooled; 6% faster than a rival flagship on Kimi K3.1 Pro</text>
+<path d="M80,279 L80,287" fill="none" stroke="#6b6f76" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="32" y="288" width="310" height="56" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="48" y="312" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">KUAE 3.0 cluster</text>
+<text x="48" y="332" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">100,000</text>
+<text x="362" y="321" font-size="13.5" fill="#1c1e21" font-weight="400" text-anchor="start">Up to 240 EFLOPS; filing says not yet commercially validated</text>
+<text x="32" y="376" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="start">Also launched: T1000 inference GPU and C32 supernode. CEO Zhang Jianzhong puts US AI compute at ~7x China's</text>
+<text x="32" y="406" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">Schematic drawn for this site; data from TrendForce, 2026-12-29 (company figures)</text>
+</svg>
