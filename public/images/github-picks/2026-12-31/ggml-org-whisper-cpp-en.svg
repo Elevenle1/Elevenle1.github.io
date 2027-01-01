@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <title>whisper.cpp schematic: microphone audio transcribed offline, then turned into commands that drive hardware</title>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+  <rect width="800" height="400" fill="#fbfaf7"/>
+  <text x="32" y="44" font-size="20" font-weight="700" fill="#1c1e21">whisper.cpp: offline speech recognition, even on a Pi</text>
+  <text x="32" y="68" font-size="13" fill="#6b6f76">OpenAI's Whisper in plain C/C++, no Python runtime needed</text>
+  <rect x="32" y="96" width="222" height="212" rx="10" fill="#e3ebf6" stroke="#1f4e8c"/>
+  <circle cx="56" cy="124" r="12" fill="#1f4e8c"/>
+  <text x="56" y="129" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="76" y="129" font-size="15" font-weight="700" fill="#1f4e8c">Microphone</text>
+  <line x1="48" y1="148" x2="238" y2="148" stroke="#1f4e8c" stroke-opacity="0.35"/>
+  <text x="48" y="176" font-size="13" fill="#1c1e21">USB microphone</text>
+  <text x="48" y="202" font-size="13" fill="#1c1e21">On a Pi or a laptop</text>
+  <text x="48" y="228" font-size="13" fill="#1c1e21">Live audio capture</text>
+  <text x="48" y="254" font-size="13" fill="#1c1e21">Or read .wav files</text>
+  <line x1="260" y1="202.0" x2="294" y2="202.0" stroke="#6b6f76" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="300" y="96" width="222" height="212" rx="10" fill="#f7e9df" stroke="#b5602b"/>
+  <circle cx="324" cy="124" r="12" fill="#b5602b"/>
+  <text x="324" y="129" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <text x="344" y="129" font-size="15" font-weight="700" fill="#b5602b">Local inference</text>
+  <line x1="316" y1="148" x2="506" y2="148" stroke="#b5602b" stroke-opacity="0.35"/>
+  <text x="316" y="176" font-size="13" fill="#1c1e21">whisper.cpp engine</text>
+  <text x="316" y="202" font-size="13" fill="#1c1e21">tiny / base models</text>
+  <text x="316" y="228" font-size="13" fill="#1c1e21">Quantised to save RAM</text>
+  <text x="316" y="254" font-size="13" fill="#1c1e21">Fully offline</text>
+  <line x1="528" y1="202.0" x2="562" y2="202.0" stroke="#6b6f76" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="568" y="96" width="222" height="212" rx="10" fill="#e2f1e8" stroke="#2f7a55"/>
+  <circle cx="592" cy="124" r="12" fill="#2f7a55"/>
+  <text x="592" y="129" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <text x="612" y="129" font-size="15" font-weight="700" fill="#2f7a55">Text to action</text>
+  <line x1="584" y1="148" x2="774" y2="148" stroke="#2f7a55" stroke-opacity="0.35"/>
+  <text x="584" y="176" font-size="13" fill="#1c1e21">Keywords or an LLM</text>
+  <text x="584" y="202" font-size="13" fill="#1c1e21">Parse into commands</text>
+  <text x="584" y="228" font-size="13" fill="#1c1e21">Shoot, focus, lights</text>
+  <text x="584" y="254" font-size="13" fill="#1c1e21">Drive motors, stages</text>
+  <rect x="32" y="326" width="736" height="32" rx="6" fill="#ffffff" stroke="#cfcac0"/>
+  <text x="400" y="347" font-size="13" fill="#1c1e21" text-anchor="middle">Step one towards Jarvis: let the hardware understand speech, then let an LLM decide what to do</text>
+  <text x="32" y="386" font-size="12" fill="#6b6f76">Schematic drawn for this site</text>
+</svg>
