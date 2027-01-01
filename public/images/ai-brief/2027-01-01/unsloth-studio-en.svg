@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>Unsloth Creative Studio: images, video and audio on your own machine</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="420" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">Unsloth Creative Studio: images, video and audio on your own machine</text>
+<text x="32" y="68" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">New in the open-source Unsloth desktop app (beta, Dec 30); free and local</text>
+<rect x="32" y="92" width="236" height="150" rx="8" fill="#e3ebf6" stroke="#1f4e8c" stroke-width="1.2"/>
+<text x="48" y="118" font-size="15" fill="#1c1e21" font-weight="700" text-anchor="start">Image</text>
+<text x="48" y="146" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">FLUX</text>
+<text x="48" y="170" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Qwen-Image-2.1</text>
+<text x="48" y="194" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Z-Image</text>
+<text x="48" y="218" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">LoRA adapters</text>
+<rect x="282" y="92" width="236" height="150" rx="8" fill="#f7e9df" stroke="#b5602b" stroke-width="1.2"/>
+<text x="298" y="118" font-size="15" fill="#1c1e21" font-weight="700" text-anchor="start">Video</text>
+<text x="298" y="146" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Wan</text>
+<text x="298" y="170" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">LTX</text>
+<text x="298" y="194" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">MiniMax-H3</text>
+<text x="298" y="218" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">image→video + audio</text>
+<rect x="532" y="92" width="236" height="150" rx="8" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.2"/>
+<text x="548" y="118" font-size="15" fill="#1c1e21" font-weight="700" text-anchor="start">Audio</text>
+<text x="548" y="146" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">Kokoro TTS</text>
+<text x="548" y="170" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">voice cloning</text>
+<text x="548" y="194" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">music, sound effects</text>
+<text x="548" y="218" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">speaker-labelled transcripts</text>
+<rect x="32" y="262" width="736" height="46" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="48" y="290" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="start">One interface: shared gallery and prompt bar, models suggested for your hardware, OpenAI-compatible endpoints</text>
+<text x="32" y="336" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">macOS</text>
+<text x="32" y="356" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">Apple Silicon, enough memory</text>
+<text x="282" y="336" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">Windows</text>
+<text x="282" y="356" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">Windows 10+, compatible GPU</text>
+<text x="532" y="336" font-size="14" fill="#1c1e21" font-weight="700" text-anchor="start">Linux</text>
+<text x="532" y="356" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">Debian/Ubuntu, compatible GPU</text>
+<text x="32" y="384" font-size="12.5" fill="#1f4e8c" font-weight="700" text-anchor="start">Example: Krea-2-Turbo takes ~15 s per image on a 16 GB RX 9060 XT (Linux)</text>
+<text x="32" y="406" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">Schematic drawn for this site; from AlphaSignal (2026-12-30) and the Unsloth v0.1.944-beta notes</text>
+</svg>

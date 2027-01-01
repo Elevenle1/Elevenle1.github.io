@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>Xiaomi-Robotics-2：一套权重，200 多种任务</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f76"/></marker></defs>
+<rect width="800" height="420" fill="#fbfaf7"/>
+<text x="32" y="44" font-size="20" fill="#1c1e21" font-weight="700" text-anchor="start">Xiaomi-Robotics-2：一套权重，200 多种任务</text>
+<text x="32" y="68" font-size="13.5" fill="#6b6f76" font-weight="400" text-anchor="start">小米 12 月 30 日发布的通用机器人基座模型，计划开源并提供 API</text>
+<text x="32" y="104" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">真实场景</text>
+<rect x="32" y="116" width="300" height="74" rx="8" fill="#e2f1e8" stroke="#2f7a55" stroke-width="1.2"/>
+<text x="46" y="142" font-size="17" fill="#2f7a55" font-weight="700" text-anchor="start">3,294 个周转箱</text>
+<text x="46" y="163" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start"></text>
+<text x="46" y="180" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">汽车工厂，2 台机器人连续自主干 20 小时</text>
+<rect x="32" y="202" width="300" height="74" rx="8" fill="#f3f1ec" stroke="#cfcac0" stroke-width="1.2"/>
+<text x="46" y="228" font-size="17" fill="#1c1e21" font-weight="700" text-anchor="start">25 分钟以上</text>
+<text x="46" y="249" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start"></text>
+<text x="46" y="266" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">家里：收、洗、叠、放衣服，无人干预</text>
+<rect x="32" y="290" width="300" height="80" rx="8" fill="#f7e9df" stroke="#b5602b" stroke-width="1.2"/>
+<text x="46" y="314" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">数据效率</text>
+<text x="46" y="336" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">只用 20% 示范数据：成功率是</text>
+<text x="46" y="356" font-size="12.5" fill="#1c1e21" font-weight="400" text-anchor="start">同等数据下最强基线的 2 倍以上</text>
+<text x="372" y="104" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">48 项开放任务（六类操作）</text>
+<text x="512" y="134" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="end">平均任务进度</text>
+<rect x="522" y="118" width="156.2" height="22" rx="3" fill="#1f4e8c"/>
+<text x="686.2" y="134" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">78.1%</text>
+<text x="512" y="168" font-size="13" fill="#1c1e21" font-weight="700" text-anchor="end">成功率</text>
+<rect x="522" y="152" width="108.4" height="22" rx="3" fill="#1f4e8c"/>
+<text x="638.4" y="168" font-size="13" fill="#1f4e8c" font-weight="700" text-anchor="start">54.2%</text>
+<text x="372" y="212" font-size="13.5" fill="#1c1e21" font-weight="700" text-anchor="start">仿真基准（均排第一）</text>
+<text x="512" y="242" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="end">RoboCasa365</text>
+<rect x="522" y="226" width="138.4" height="22" rx="3" fill="#e6e2da"/>
+<text x="668.4" y="242" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="start">69.2%</text>
+<text x="512" y="276" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="end">Loco-Mani Arena</text>
+<rect x="522" y="260" width="95.8" height="22" rx="3" fill="#e6e2da"/>
+<text x="625.8" y="276" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="start">47.9%</text>
+<text x="512" y="310" font-size="13" fill="#1c1e21" font-weight="400" text-anchor="end">HumanoidDojo</text>
+<rect x="522" y="294" width="61.6" height="22" rx="3" fill="#e6e2da"/>
+<text x="591.6" y="310" font-size="13" fill="#6b6f76" font-weight="400" text-anchor="start">30.8%</text>
+<text x="372" y="350" font-size="12.5" fill="#6b6f76" font-weight="400" text-anchor="start">GitHub 仓库目前只有 README 和许可证，模型「近期」开放</text>
+<text x="32" y="406" font-size="11.5" fill="#6b6f76" font-weight="400" text-anchor="start">示意图，本站自绘；数据来自 Pandaily 2026-12-30（小米公布）</text>
+</svg>
